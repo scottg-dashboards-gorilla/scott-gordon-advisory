@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Safe AI Launch Checklist | C&#8209;Level Advising</title>
+<meta name="description" content="The 12-point checklist Scott Gordon uses before any company turns AI loose on real work: data integrity, guardrails, oversight, and rollout order.">
+<link rel="canonical" href="https://www.c-leveladvising.com/ai-launch-checklist.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="C-Level Advising">
+<meta property="og:title" content="The Safe AI Launch Checklist">
+<meta property="og:description" content="The 12-point checklist used before any company turns AI loose on real work.">
+<meta property="og:url" content="https://www.c-leveladvising.com/ai-launch-checklist.html">
+<meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#E5642A;color:#ECE9E0}
+.fld{width:100%;font:500 14px/1.3 system-ui;color:#15140F;background:#ECE9E0;border:2px solid #15140F;padding:14px 14px;outline:none}
+.fld:focus{border-color:#E5642A}
+@media(max-width:900px){.g2{grid-template-columns:1fr!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"AI","item":"https://www.c-leveladvising.com/ai.html"},{"@type":"ListItem","position":3,"name":"The Safe AI Launch Checklist","item":"https://www.c-leveladvising.com/ai-launch-checklist.html"}]}</script>
+</head>
+<body>
+<header style="border-bottom:2px solid #15140F">
+  <div style="max-width:1080px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;justify-content:space-between">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px;text-decoration:none">
+      <span style="position:relative;width:32px;height:32px;background:#15140F;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#E5642A"></span></span>
+      <span style="display:flex;flex-direction:column"><span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em;color:#15140F">C&#8209;Level</span><span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#2c2a24;margin-top:4px">ADVISING</span></span>
+    </a>
+    <a href="contact.html" style="font:700 12px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:12px 18px;text-decoration:none">BOOK A CALL</a>
+  </div>
+</header>
+
+<section style="position:relative;overflow:hidden">
+  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
+  <div class="g2" style="position:relative;max-width:1080px;margin:0 auto;padding:64px 32px 72px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start">
+    <div>
+      <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.06em">FREE DOWNLOAD</span>
+      <h1 style="font:800 clamp(34px,5vw,64px)/.95 'Archivo',sans-serif;letter-spacing:-.035em;margin:18px 0 20px">The Safe AI Launch Checklist</h1>
+      <p style="font:400 17px/1.6 system-ui;color:#3a382f;max-width:52ch;margin:0 0 26px">The 12 checks I run before any company turns AI loose on real work. Covers data integrity, guardrails, user enablement, and rollout order — the things that separate a safe launch from an expensive mess.</p>
+      <div style="display:flex;flex-direction:column;gap:10px;font:500 14px/1.5 system-ui;color:#3a382f">
+        <div style="display:flex;gap:10px"><span style="color:#E5642A;font-weight:700">&#10003;</span>What to lock down before anyone touches a prompt</div>
+        <div style="display:flex;gap:10px"><span style="color:#E5642A;font-weight:700">&#10003;</span>The 4 questions that decide if your data is AI-ready</div>
+        <div style="display:flex;gap:10px"><span style="color:#E5642A;font-weight:700">&#10003;</span>Which workflow to automate first (and which never to)</div>
+      </div>
+    </div>
+
+    <div id="gate" style="border:2px solid #15140F;background:#15140F;color:#ECE9E0;padding:32px 28px">
+      <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:20px">GET THE CHECKLIST</div>
+      <form id="leadForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" style="display:flex;flex-direction:column;gap:12px">
+        <input class="fld" type="text" name="name" placeholder="Your name" required>
+        <input class="fld" type="email" name="email" placeholder="Work email" required>
+        <input class="fld" type="text" name="company" placeholder="Company (optional)">
+        <input type="hidden" name="_subject" value="Checklist download — new lead">
+        <button type="submit" style="font:700 15px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;border:none;padding:18px;cursor:pointer">SEND ME THE CHECKLIST</button>
+        <div style="font:400 11px/1.5 'JetBrains Mono',monospace;color:#7d786c">No spam. One useful email, and an occasional note worth reading.</div>
+        <div id="formErr" style="display:none;font:500 12px/1.5 system-ui;color:#e0846a"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="checklist" style="display:none;background:#15140F;color:#ECE9E0;padding:80px 0">
+  <div style="max-width:1080px;margin:0 auto;padding:0 32px">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #ECE9E0;padding-bottom:16px;margin-bottom:0">
+      <h2 style="font:800 clamp(26px,3.4vw,42px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:0">The 12 checks</h2>
+      <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.05em">YOURS &middot; PRINT THIS PAGE</span>
+    </div>
+    <div class="g2" style="display:grid;grid-template-columns:1fr 1fr">
+      <div style="padding:30px 28px 30px 0;border-right:2px solid rgba(236,233,224,.2);border-bottom:2px solid rgba(236,233,224,.2)">
+        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">BEFORE ANYTHING · DATA</div>
+        <ol style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
+          <li><b style="color:#ECE9E0">One source of truth exists.</b> If two systems disagree on a number, fix that first. AI amplifies bad data.</li>
+          <li><b style="color:#ECE9E0">You know where sensitive data lives.</b> Client records, payroll, contracts — mapped before any tool touches them.</li>
+          <li><b style="color:#ECE9E0">Access is scoped.</b> The AI sees only what the task requires, never the whole drive.</li>
+        </ol>
+      </div>
+      <div style="padding:30px 0 30px 28px;border-bottom:2px solid rgba(236,233,224,.2)">
+        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">GUARDRAILS</div>
+        <ol start="4" style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
+          <li><b style="color:#ECE9E0">A written usage policy.</b> One page: what's allowed, what's never allowed, who to ask.</li>
+          <li><b style="color:#ECE9E0">Human sign-off on anything outbound.</b> Nothing AI-drafted reaches a client unreviewed, until trust is earned per-workflow.</li>
+          <li><b style="color:#ECE9E0">A kill switch.</b> Someone owns turning any automation off in under a minute.</li>
+        </ol>
+      </div>
+      <div style="padding:30px 28px 30px 0;border-right:2px solid rgba(236,233,224,.2);border-bottom:2px solid rgba(236,233,224,.2)">
+        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">PEOPLE</div>
+        <ol start="7" style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
+          <li><b style="color:#ECE9E0">Users are trained on failure modes,</b> not just features — hallucination, stale data, confident nonsense.</li>
+          <li><b style="color:#ECE9E0">Someone owns AI.</b> A named person accountable for usage, spend, and outcomes. Not a committee.</li>
+          <li><b style="color:#ECE9E0">The team knows why.</b> "This removes your busywork" lands; silent rollouts breed fear and shadow usage.</li>
+        </ol>
+      </div>
+      <div style="padding:30px 0 30px 28px;border-bottom:2px solid rgba(236,233,224,.2)">
+        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">ROLLOUT ORDER</div>
+        <ol start="10" style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
+          <li><b style="color:#ECE9E0">Start internal, low-stakes, high-volume.</b> Reporting, reconciliation, drafting. Never customer-facing first.</li>
+          <li><b style="color:#ECE9E0">Measure before and after.</b> Hours saved, error rates, cycle time — or you'll never know if it worked.</li>
+          <li><b style="color:#ECE9E0">Expand only on evidence.</b> Each new workflow earns its automation with data from the last one.</li>
+        </ol>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-top:32px">
+      <div style="font:700 clamp(18px,2.2vw,26px)/1.25 'Archivo',sans-serif;max-width:36ch">Want this done for you, with someone accountable for the result?</div>
+      <a href="contact.html" style="font:700 14px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;padding:17px 26px;text-decoration:none;flex:none">BOOK A CALL</a>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#15140F;color:#5a564c;padding:22px 0;border-top:1px solid rgba(236,233,224,.12)">
+  <div style="max-width:1080px;margin:0 auto;padding:0 32px;font:500 11px/1 'JetBrains Mono',monospace">&copy; 2026 C&#8209;LEVEL ADVISING &middot; SCOTT GORDON</div>
+</footer>
+
+<script>
+(function(){
+  var form=document.getElementById('leadForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=form.querySelector('button');btn.textContent='SENDING\u2026';btn.disabled=true;
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){return r.ok?r:Promise.reject(r);})
+      .then(function(){
+        document.getElementById('gate').innerHTML='<div style="font:700 11px/1 JetBrains Mono,monospace;color:#39c46a;letter-spacing:.1em;margin-bottom:16px">&#10003; YOU\u2019RE IN</div><div style="font:800 22px/1.2 Archivo,sans-serif;margin-bottom:10px">The checklist is below.</div><div style="font:400 14px/1.6 system-ui;color:#a7a299">A copy is on its way to your inbox too.</div>';
+        var cl=document.getElementById('checklist');cl.style.display='block';
+        cl.scrollIntoView===undefined||window.scrollTo({top:cl.offsetTop-20,behavior:'smooth'});
+      })
+      .catch(function(){
+        btn.textContent='SEND ME THE CHECKLIST';btn.disabled=false;
+        var err=document.getElementById('formErr');err.style.display='block';
+        err.textContent='Hmm, that didn\u2019t go through. Email scottgordon2002@gmail.com and I\u2019ll send it directly.';
+      });
+  });
+})();
+</script>
+</body>
+</html>

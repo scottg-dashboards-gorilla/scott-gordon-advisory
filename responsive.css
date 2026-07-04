@@ -113,3 +113,5 @@
     gap: 6px !important;
   }
 }
+
+@media(max-width:820px){.faq-grid{grid-template-columns:1fr!important}}
