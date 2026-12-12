@@ -12,7 +12,7 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Safe AI Launch Checklist | C&#8209;Level Advising</title>
+<title>The Safe AI Launch Checklist | C-Level Advising</title>
 <meta name="description" content="The 12-point checklist Scott Gordon uses before any company turns AI loose on real work: data integrity, guardrails, oversight, and rollout order.">
 <link rel="canonical" href="https://www.c-leveladvising.com/ai-launch-checklist.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -133,10 +133,12 @@ body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-syst
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var btn=form.querySelector('button');btn.textContent='SENDING\u2026';btn.disabled=true;
-    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
-      .then(function(r){return r.ok?r:Promise.reject(r);})
+    // Until a real Formspree form ID replaces YOUR_FORM_ID in the form's action, skip sending and just show the checklist.
+    var configured=form.action.indexOf('YOUR_FORM_ID')===-1;
+    (configured?fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){return r.ok?r:Promise.reject(r);}):Promise.resolve())
       .then(function(){
-        document.getElementById('gate').innerHTML='<div style="font:700 11px/1 JetBrains Mono,monospace;color:#39c46a;letter-spacing:.1em;margin-bottom:16px">&#10003; YOU\u2019RE IN</div><div style="font:800 22px/1.2 Archivo,sans-serif;margin-bottom:10px">The checklist is below.</div><div style="font:400 14px/1.6 system-ui;color:#a7a299">A copy is on its way to your inbox too.</div>';
+        document.getElementById('gate').innerHTML='<div style="font:700 11px/1 JetBrains Mono,monospace;color:#39c46a;letter-spacing:.1em;margin-bottom:16px">&#10003; YOU\u2019RE IN</div><div style="font:800 22px/1.2 Archivo,sans-serif;margin-bottom:10px">The checklist is below.</div><div style="font:400 14px/1.6 system-ui;color:#a7a299">'+(configured?'A copy is on its way to your inbox too.':'Print it or bookmark this page.')+'</div>';
         var cl=document.getElementById('checklist');cl.style.display='block';
         cl.scrollIntoView===undefined||window.scrollTo({top:cl.offsetTop-20,behavior:'smooth'});
       })
