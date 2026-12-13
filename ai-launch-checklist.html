@@ -63,7 +63,7 @@ body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-syst
 
     <div id="gate" style="border:2px solid #15140F;background:#15140F;color:#ECE9E0;padding:32px 28px">
       <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:20px">GET THE CHECKLIST</div>
-      <form id="leadForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" style="display:flex;flex-direction:column;gap:12px">
+      <form id="leadForm" action="https://formspree.io/f/maejoyqr" method="POST" style="display:flex;flex-direction:column;gap:12px">
         <input class="fld" type="text" name="name" placeholder="Your name" required>
         <input class="fld" type="email" name="email" placeholder="Work email" required>
         <input class="fld" type="text" name="company" placeholder="Company (optional)">
@@ -138,7 +138,7 @@ body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-syst
     (configured?fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
       .then(function(r){return r.ok?r:Promise.reject(r);}):Promise.resolve())
       .then(function(){
-        document.getElementById('gate').innerHTML='<div style="font:700 11px/1 JetBrains Mono,monospace;color:#39c46a;letter-spacing:.1em;margin-bottom:16px">&#10003; YOU\u2019RE IN</div><div style="font:800 22px/1.2 Archivo,sans-serif;margin-bottom:10px">The checklist is below.</div><div style="font:400 14px/1.6 system-ui;color:#a7a299">'+(configured?'A copy is on its way to your inbox too.':'Print it or bookmark this page.')+'</div>';
+        document.getElementById('gate').innerHTML='<div style="font:700 11px/1 JetBrains Mono,monospace;color:#39c46a;letter-spacing:.1em;margin-bottom:16px">&#10003; YOU\u2019RE IN</div><div style="font:800 22px/1.2 Archivo,sans-serif;margin-bottom:10px">The checklist is below.</div><div style="font:400 14px/1.6 system-ui;color:#a7a299">Print it or bookmark this page.</div>';
         var cl=document.getElementById('checklist');cl.style.display='block';
         cl.scrollIntoView===undefined||window.scrollTo({top:cl.offsetTop-20,behavior:'smooth'});
       })
