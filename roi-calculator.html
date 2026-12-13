@@ -23,133 +23,256 @@
 <meta property="og:url" content="https://www.c-leveladvising.com/roi-calculator.html">
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"AI Virtual Employee ROI Calculator","item":"https://www.c-leveladvising.com/roi-calculator.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-::selection{background:#E5642A;color:#ECE9E0}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:#15140F;outline:none;margin:14px 0 6px}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;background:#E5642A;border:2px solid #15140F;cursor:pointer;border-radius:0}
-input[type=range]::-moz-range-thumb{width:18px;height:18px;background:#E5642A;border:2px solid #15140F;cursor:pointer;border-radius:0}
-@media(max-width:900px){.cols{grid-template-columns:1fr!important}}
+.roi__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:2px solid var(--ink);background:var(--card)}
+.roi__in{padding:24px 26px 26px;border-right:2px solid var(--ink)}
+.roi__in > h3{margin-bottom:24px}
+.roi .field{margin-bottom:22px}
+.roi__row{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.roi .field label{font-size:.9375rem;color:var(--ink)}
+.roi__val{font:800 1.75rem/1 var(--display);font-variant-numeric:tabular-nums;color:var(--magenta);white-space:nowrap}
+.roi .field input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-height:44px;margin:0;padding:0;border:0;background:transparent;cursor:pointer;touch-action:manipulation}
+.roi .field input[type=range]:focus{outline:none}
+.roi .field input[type=range]:focus-visible{outline:3px solid var(--magenta);outline-offset:2px}
+.roi input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--ink)}
+.roi input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:30px;height:30px;margin-top:-13px;background:var(--magenta);border:2px solid var(--ink);border-radius:0}
+.roi input[type=range]::-moz-range-track{height:4px;background:var(--ink)}
+.roi input[type=range]::-moz-range-thumb{width:26px;height:26px;background:var(--magenta);border:2px solid var(--ink);border-radius:0}
+.roi input[type=range]:active::-webkit-slider-thumb{background:var(--magenta-deep)}
+.roi__scale{display:flex;justify-content:space-between;font:600 .8125rem/1 var(--display);letter-spacing:.07em;color:var(--ink-3)}
+.roi__note{margin:26px 0 0;padding-top:16px;border-top:1px solid var(--rule-strong);font-size:.9688rem;line-height:1.5;color:var(--ink-2)}
+.roi__note b{color:var(--ink)}
+.roi__out{display:flex;flex-direction:column;min-width:0}
+.roi__rows{margin:0}
+.roi__rows > div{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 16px;padding:16px 22px;border-bottom:1px solid var(--rule-strong)}
+.roi__rows dt{font-weight:500;color:var(--ink-2)}
+.roi__rows dd{margin:0;font:800 2rem/1 var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+.roi__rows .roi__save{background:var(--paper-2);padding-top:20px;padding-bottom:20px}
+.roi__save dt{font-weight:700;color:var(--ink);font-size:1.125rem}
+.roi__save .flag{font-size:clamp(2.25rem,4vw,3rem);padding:6px 10px 4px}
+.roi__cta{padding:22px;margin-top:auto}
+.roi__cta .btn{width:100%;justify-content:center;text-align:center;line-height:1.1;padding-top:10px;padding-bottom:10px}
+.roi__sr{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.roi__worked{margin:22px 0 0;max-width:80ch;color:var(--ink-2)}
+@media (max-width:900px){.roi__grid{grid-template-columns:1fr}.roi__in{border-right:0;border-bottom:2px solid var(--ink)}}
+.roi__out .checklist__top{flex-wrap:wrap;row-gap:4px}
+.roi__out .checklist__top .lbl{display:inline}
+@media (max-width:560px){.roi__row{flex-direction:column;align-items:flex-start;gap:4px}}
+@media (max-width:480px){.roi__in{padding:20px 18px 22px}.roi__rows > div{padding:14px 18px}.roi__cta{padding:18px}.roi__rows dd{font-size:1.75rem}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"AI Virtual Employee ROI Calculator","item":"https://www.c-leveladvising.com/roi-calculator.html"}]}</script>
+<script src="site.js" defer></script>
 </head>
 <body>
-<header style="position:sticky;top:0;z-index:90;background:rgba(236,233,224,.92);backdrop-filter:blur(10px);border-bottom:2px solid #15140F">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;gap:20px">
-    <a href="index.html" style="display:flex;align-items:center;gap:11px;text-decoration:none;flex:none">
-      <span style="position:relative;width:32px;height:32px;background:#15140F;flex:none;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#E5642A"></span></span>
-      <span style="display:flex;flex-direction:column"><span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em;color:#15140F">C&#8209;Level</span><span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#2c2a24;margin-top:4px">ADVISING</span></span>
-    </a>
-    <nav style="margin-left:auto;display:flex;gap:20px;align-items:center">
-      <a href="ai.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#B0431A;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">AI</a>
-      <a href="sample-dashboard.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Sample Dashboard</a>
-      <a href="contact.html" style="font:700 12px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:12px 18px;text-decoration:none;letter-spacing:.02em">BOOK A CALL</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="site-head__row">
+    <a class="mark" href="index.html" aria-label="C-Level Advising, home"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="approach.html">Approach</a>
+      <a href="services.html">Services</a>
+      <a href="problems.html">Problems</a>
+      <a href="ai.html">AI</a>
+      <a href="case-studies.html">Case studies</a>
+      <a href="insights.html">Insights</a>
     </nav>
+    <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
-<section style="position:relative;overflow:hidden;background:#ECE9E0">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1280px;margin:0 auto;padding:64px 32px 48px">
-    <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.06em">ROI CALCULATOR</span>
-    <h1 style="font:800 clamp(36px,5.6vw,80px)/.94 'Archivo',sans-serif;letter-spacing:-.04em;margin:18px 0 20px;max-width:18ch">What would an AI employee <span style="color:#D55D27">save you?</span></h1>
-    <p style="font:400 17px/1.6 system-ui;color:#3a382f;max-width:60ch;margin:0">Move the sliders to match your business. The numbers update live. This is an illustrative estimate; a real deployment starts with your actual workflows and data.</p>
+<main id="main">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="wrap page-head__grid">
+    <div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li>ROI calculator</li></ol>
+      <h1 id="page-h">What would an AI employee save&nbsp;you?</h1>
+      <p class="lede">Move the sliders to match your business. The numbers update live. This is an illustrative estimate; a real deployment starts with your actual workflows and data.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Work week</dt><dd>40 hours</dd></div>
+      <div><dt>AI running cost</dt><dd>About a fifth of labor</dd></div>
+      <div><dt>Coverage</dt><dd>24/7</dd></div>
+      <div><dt>Results</dt><dd>Estimates only</dd></div>
+    </dl>
   </div>
 </section>
 
-<section style="max-width:1280px;margin:0 auto;padding:0 32px 96px">
-  <div class="cols" style="display:grid;grid-template-columns:1fr 1fr;border:2px solid #15140F">
-    <div style="padding:36px 32px;border-right:2px solid #15140F">
-      <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#6b6759;letter-spacing:.1em;margin-bottom:28px">YOUR SITUATION</div>
-
-      <div style="margin-bottom:30px">
-        <div style="display:flex;justify-content:space-between;align-items:baseline"><label for="rCost" style="font:700 15px/1.2 'Archivo',sans-serif">Fully-loaded annual cost of the role</label><span id="vCost" style="font:700 16px/1 'JetBrains Mono',monospace;color:#B0431A">$65,000</span></div>
-        <input id="rCost" type="range" min="40000" max="200000" step="5000" value="65000">
-        <div style="display:flex;justify-content:space-between;font:500 11px/1 'JetBrains Mono',monospace;color:#6b6759"><span>$40K</span><span>$200K</span></div>
-      </div>
-
-      <div style="margin-bottom:30px">
-        <div style="display:flex;justify-content:space-between;align-items:baseline"><label for="rHours" style="font:700 15px/1.2 'Archivo',sans-serif">Hours/week of repetitive work per person</label><span id="vHours" style="font:700 16px/1 'JetBrains Mono',monospace;color:#B0431A">15 hrs</span></div>
-        <input id="rHours" type="range" min="5" max="40" step="1" value="15">
-        <div style="display:flex;justify-content:space-between;font:500 11px/1 'JetBrains Mono',monospace;color:#6b6759"><span>5</span><span>40</span></div>
-      </div>
-
-      <div style="margin-bottom:30px">
-        <div style="display:flex;justify-content:space-between;align-items:baseline"><label for="rPeople" style="font:700 15px/1.2 'Archivo',sans-serif">People doing this kind of work</label><span id="vPeople" style="font:700 16px/1 'JetBrains Mono',monospace;color:#B0431A">3</span></div>
-        <input id="rPeople" type="range" min="1" max="25" step="1" value="3">
-        <div style="display:flex;justify-content:space-between;font:500 11px/1 'JetBrains Mono',monospace;color:#6b6759"><span>1</span><span>25</span></div>
-      </div>
-
-      <div style="font:400 12px/1.6 'JetBrains Mono',monospace;color:#6b6759;border-top:1px solid rgba(21,20,15,.2);padding-top:18px">Assumes a 40-hour week. AI virtual employee estimate covers deployment, oversight, and running costs at roughly a fifth of the equivalent labor cost.</div>
+<section class="sec roi" aria-labelledby="calc-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="calc-h">Your numbers, your estimate.</h2>
+      <p>Set three inputs to match the team doing the repetitive work. The estimate recalculates as you move them, by mouse, touch or arrow keys.</p>
     </div>
+    <div class="roi__grid">
+      <div class="roi__in" role="group" aria-labelledby="in-h">
+        <h3 id="in-h">Your situation</h3>
+        <div class="field">
+          <div class="roi__row"><label for="rCost">Fully loaded annual cost of the role</label><output class="roi__val" id="vCost" for="rCost" aria-hidden="true">$65,000</output></div>
+          <input id="rCost" type="range" min="40000" max="200000" step="5000" value="65000" aria-valuetext="$65,000">
+          <div class="roi__scale" aria-hidden="true"><span>$40K</span><span>$200K</span></div>
+        </div>
+        <div class="field">
+          <div class="roi__row"><label for="rHours">Hours a week of repetitive work, per person</label><output class="roi__val" id="vHours" for="rHours" aria-hidden="true">15 hrs</output></div>
+          <input id="rHours" type="range" min="5" max="40" step="1" value="15" aria-valuetext="15 hours a week">
+          <div class="roi__scale" aria-hidden="true"><span>5</span><span>40</span></div>
+        </div>
+        <div class="field">
+          <div class="roi__row"><label for="rPeople">People doing this kind of work</label><output class="roi__val" id="vPeople" for="rPeople" aria-hidden="true">3</output></div>
+          <input id="rPeople" type="range" min="1" max="25" step="1" value="3" aria-valuetext="3 people">
+          <div class="roi__scale" aria-hidden="true"><span>1</span><span>25</span></div>
+        </div>
+        <p class="roi__note"><b>Assumptions.</b> A 40-hour week. The AI virtual employee estimate covers deployment, oversight and running costs at roughly a fifth of the equivalent labor cost.</p>
+      </div>
 
-    <div style="padding:36px 32px;background:#15140F;color:#ECE9E0;display:flex;flex-direction:column">
-      <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:28px">ILLUSTRATIVE ANNUAL IMPACT</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px">
-        <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px">
-          <div style="font:600 11px/1.3 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px">Cost of that work today</div>
-          <div id="oCurrent" style="font:800 clamp(26px,2.6vw,38px)/1 'Archivo',sans-serif">$0</div>
+      <div class="roi__out" role="group" aria-labelledby="out-h">
+        <div class="checklist__top"><h3 class="checklist__title" id="out-h">Estimated annual impact</h3><span class="lbl">Illustrative estimate</span></div>
+        <dl class="roi__rows">
+          <div><dt>Cost of that work today</dt><dd class="num" id="oCurrent">$73,125</dd></div>
+          <div><dt>With an AI virtual employee</dt><dd class="num" id="oAI">$14,625</dd></div>
+          <div class="roi__save"><dt>Estimated annual savings</dt><dd><span class="flag" id="oSave">$58,500</span></dd></div>
+          <div><dt>Hours handed back a year</dt><dd class="num" id="oHrs">2,340</dd></div>
+          <div><dt>Coverage</dt><dd>24/7</dd></div>
+        </dl>
+        <div class="roi__cta">
+          <a class="btn btn--go" href="contact.html" data-where="roi-results">Get a real number for your business <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
         </div>
-        <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px">
-          <div style="font:600 11px/1.3 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px">With an AI employee</div>
-          <div id="oAI" style="font:800 clamp(26px,2.6vw,38px)/1 'Archivo',sans-serif">$0</div>
-        </div>
+        <p class="roi__sr" id="roiLive" aria-live="polite"></p>
       </div>
-      <div style="border:2px solid #E5642A;background:rgba(229,100,42,.08);padding:24px 22px;margin-bottom:14px">
-        <div style="font:600 11px/1.3 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px">Estimated annual savings</div>
-        <div id="oSave" style="font:800 clamp(38px,4.4vw,60px)/1 'Archivo',sans-serif;color:#E5642A;letter-spacing:-.02em">$0</div>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-        <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px">
-          <div style="font:600 11px/1.3 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px">Hours handed back / year</div>
-          <div id="oHrs" style="font:800 clamp(26px,2.6vw,38px)/1 'Archivo',sans-serif">0</div>
-        </div>
-        <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px">
-          <div style="font:600 11px/1.3 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px">Coverage</div>
-          <div style="font:800 clamp(26px,2.6vw,38px)/1 'Archivo',sans-serif">24/7</div>
-        </div>
-      </div>
-      <a href="contact.html" style="display:block;text-align:center;font:700 15px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;padding:19px 28px;text-decoration:none;margin-top:auto;margin-top:24px">GET A REAL NUMBER FOR YOUR BUSINESS &rarr;</a>
     </div>
   </div>
 </section>
 
-<footer style="background:#15140F;color:#848177;padding:22px 0">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;font:500 11px/1 'JetBrains Mono',monospace">&copy; 2026 C&#8209;LEVEL ADVISING &middot; SCOTT GORDON</div>
+<section class="sec sec--rule sec--sand" aria-labelledby="how-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="how-h">How the estimate works.</h2>
+      <p>Plain arithmetic on your three inputs and the two assumptions above, so you can check every step.</p>
+    </div>
+    <ol class="legs-list">
+      <li><h3>Cost of the work today</h3><p>Annual cost of the role, times the share of a 40-hour week spent on repetitive work, times the number of people doing it.</p></li>
+      <li><h3>Cost with AI</h3><p>Roughly a fifth of today&rsquo;s cost, covering deployment, oversight and running costs.</p></li>
+      <li><h3>Annual savings</h3><p>Today&rsquo;s cost minus the cost with an AI virtual employee.</p></li>
+      <li><h3>Hours handed back</h3><p>Repetitive hours a week, times 52 weeks, times the number of people.</p></li>
+    </ol>
+    <p class="roi__worked">With the starting values: $65,000 &times; 15/40 &times; 3 people = $73,125 a year on that work today. A fifth of that is $14,625, leaving $58,500 in estimated savings. 15 hours &times; 52 weeks &times; 3 people = 2,340 hours handed back.</p>
+  </div>
+</section>
+
+<section class="sec sec--rule" aria-labelledby="more-h">
+  <div class="wrap">
+    <h2 id="more-h" style="margin-bottom:28px">Before you put a number on it</h2>
+    <ul class="index-list">
+      <li><a href="ai.html"><h3>AI virtual employees</h3><p>They run defined workflows around the clock at a fraction of the cost of headcount. I deploy them safely and oversee how they work.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="case-virtual-employee-deployment.html"><h3>Deploying 24/7 AI virtual employees</h3><p>A growing team was capacity-constrained on repetitive, around-the-clock work. Instead of hiring, I deployed AI virtual employees.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="ai-launch-checklist.html"><h3>The Safe AI Launch Checklist</h3><p>The 12 checks I run before any company turns AI loose on real work.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="call" aria-labelledby="call-h">
+  <div class="wrap">
+    <h2 id="call-h">Get a real number for your business.</h2>
+    <div>
+      <p>Thirty minutes, no deck, fully confidential. Bring the work you&rsquo;d hand to an AI virtual employee and I&rsquo;ll tell you honestly whether I can help.</p>
+      <div class="call__acts">
+        <a class="btn btn--white" href="contact.html" data-where="call-band">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+      </div>
+      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band">scott@c-leveladvising.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="mark" href="index.html"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+        <p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p>
+      </div>
+      <div class="foot__col"><h2>Services</h2><ul>
+        <li><a href="service-fractional-coo.html">Fractional COO</a></li>
+        <li><a href="service-ceo-coaching.html">CEO coaching</a></li>
+        <li><a href="service-safe-ai-launch.html">Safe AI launch</a></li>
+        <li><a href="service-dashboards-tools.html">Dashboards and tools</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Explore</h2><ul>
+        <li><a href="approach.html">Approach</a></li>
+        <li><a href="problems.html">Problems I fix</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="ai.html">AI virtual employees</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Tools</h2><ul>
+        <li><a href="roi-calculator.html">ROI calculator</a></li>
+        <li><a href="sample-dashboard.html">Sample dashboard</a></li>
+        <li><a href="ai-launch-checklist.html">Safe AI checklist</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Contact</h2><ul>
+        <li><a href="contact.html">Book a call</a></li>
+        <li><a href="mailto:scott@c-leveladvising.com">scott@c-leveladvising.com</a></li>
+        <li><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="about.html">About Scott</a></li>
+      </ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
+  </div>
 </footer>
-
 <script>
+/* ROI calculator: same inputs, defaults and math as the original page */
 (function(){
-  var cost=document.getElementById('rCost'),hrs=document.getElementById('rHours'),ppl=document.getElementById('rPeople');
-  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US');};
-  var shown={cur:0,ai:0,save:0,h:0};
+  'use strict';
+  var $=function(id){return document.getElementById(id);};
+  var cost=$('rCost'),hrs=$('rHours'),ppl=$('rPeople');
+  if(!cost||!hrs||!ppl)return;
+  var money=function(n){return '$'+Math.round(n).toLocaleString('en-US');};
+  var count=function(n){return Math.round(n).toLocaleString('en-US');};
+  var live=$('roiLive'),liveTimer=null,KEY='cla_roi_calculated',sent=false;
+  try{sent=sessionStorage.getItem(KEY)==='1';}catch(e){}
+
   function calc(){
     var c=+cost.value,h=+hrs.value,p=+ppl.value;
-    document.getElementById('vCost').textContent=fmt(c);
-    document.getElementById('vHours').textContent=h+' hrs';
-    document.getElementById('vPeople').textContent=p;
-    var frac=h/40;
-    var current=c*frac*p;
-    var ai=current*0.2;
-    var save=current-ai;
-    var hours=h*52*p;
-    animate('cur',current,function(v){document.getElementById('oCurrent').textContent=fmt(v);});
-    animate('ai',ai,function(v){document.getElementById('oAI').textContent=fmt(v);});
-    animate('save',save,function(v){document.getElementById('oSave').textContent=fmt(v);});
-    animate('h',hours,function(v){document.getElementById('oHrs').textContent=Math.round(v).toLocaleString('en-US');});
+    var frac=h/40;                 // assumes a 40-hour week
+    var current=c*frac*p;          // cost of that work today
+    var ai=current*0.2;            // AI virtual employee at roughly a fifth of the labor cost
+    var save=current-ai;           // estimated annual savings
+    var hours=h*52*p;              // hours handed back a year
+    $('vCost').textContent=money(c);cost.setAttribute('aria-valuetext',money(c));
+    $('vHours').textContent=h+' hrs';hrs.setAttribute('aria-valuetext',h+' hours a week');
+    $('vPeople').textContent=p;ppl.setAttribute('aria-valuetext',p+(p===1?' person':' people'));
+    $('oCurrent').textContent=money(current);
+    $('oAI').textContent=money(ai);
+    $('oSave').textContent=money(save);
+    $('oHrs').textContent=count(hours);
+    return {c:c,h:h,p:p,current:current,ai:ai,save:save,hours:hours};
   }
-  function animate(key,to,draw){
-    var from=shown[key];shown[key]=to;
-    var t0=null,dur=400;
-    function step(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/dur);var e=1-Math.pow(1-p,3);draw(from+(to-from)*e);if(p<1&&shown[key]===to)requestAnimationFrame(step);}
-    requestAnimationFrame(step);
+
+  function announce(r){
+    if(!live)return;
+    clearTimeout(liveTimer);
+    liveTimer=setTimeout(function(){live.textContent='Estimated annual savings '+money(r.save)+'. '+count(r.hours)+' hours handed back a year.';},800);
   }
-  [cost,hrs,ppl].forEach(function(el){el.addEventListener('input',calc);});
-  calc();
+
+  [cost,hrs,ppl].forEach(function(el){
+    el.addEventListener('input',function(){announce(calc());});
+    el.addEventListener('change',function(){
+      var r=calc();
+      if(sent)return;
+      sent=true;try{sessionStorage.setItem(KEY,'1');}catch(e){}
+      if(window.claTrack)window.claTrack('roi_calculated',{role_cost:r.c,hours_per_week:r.h,people:r.p,annual_savings:Math.round(r.save),hours_per_year:r.hours});
+    });
+  });
+
+  calc(); // match the outputs to any values the browser restored (back button)
 })();
 </script>
 </body>

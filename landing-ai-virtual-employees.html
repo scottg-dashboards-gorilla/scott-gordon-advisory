@@ -19,123 +19,247 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-::selection{background:#E5642A;color:#ECE9E0}
-.qbtn{font:600 14px/1.35 system-ui;color:#15140F;background:transparent;border:2px solid #15140F;padding:15px 18px;cursor:pointer;text-align:left;transition:background .15s,color .15s}
-.qbtn:hover{background:#15140F;color:#ECE9E0}
-@media(max-width:900px){.g3{grid-template-columns:1fr!important}.g2{grid-template-columns:1fr!important}}
+/* landing-ai-virtual-employees.html only */
+.lp-h em{font-style:normal;color:var(--magenta)}
+.lp-acts{margin:30px 0 0}
+.lp-why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--ink);background:var(--card)}
+.lp-why > li{padding:22px 22px 26px;border-right:1px solid var(--rule-strong)}
+.lp-why > li:last-child{border-right:0}
+.lp-why h3{margin:0 0 10px}
+.lp-why p{margin:0;color:var(--ink-2);font-size:1rem}
+@media (max-width:860px){.lp-why{grid-template-columns:1fr}.lp-why > li{border-right:0;border-bottom:1px solid var(--rule-strong)}.lp-why > li:last-child{border-bottom:0}}
+
+.lp-quiz[hidden],.lp-static[hidden],.lp-step[hidden],.lp-result[hidden],.lp-restart[hidden]{display:none}
+.lp-q{margin:0 0 18px;outline-offset:6px}
+.lp-q:focus:not(:focus-visible){outline:0}
+.lp-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:760px}
+.lp-opt{display:flex;align-items:center;min-height:60px;padding:14px 18px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:600 1.0625rem/1.3 var(--text);text-align:left;cursor:pointer;transition:background .2s var(--ease),color .2s var(--ease)}
+.lp-opt:hover{background:var(--ink);color:var(--paper)}
+@media (max-width:640px){.lp-opts{grid-template-columns:1fr}}
+.lp-result{max-width:760px;padding:26px 26px 28px;border:2px solid var(--ink);background:var(--card)}
+.lp-result--fit{border-color:var(--magenta)}
+.lp-result p{margin:0 0 22px;color:var(--ink-2);max-width:56ch}
+.lp-foot{display:flex;align-items:baseline;gap:12px 24px;flex-wrap:wrap;margin-top:22px}
+.lp-progress{margin:0;font:600 .875rem/1.2 var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.lp-progress:empty{display:none}
+.lp-restart{background:none;border:0;padding:0;cursor:pointer}
+
+.lp-static__qs{margin:0 0 22px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--ink);background:var(--card)}
+.lp-static__qs > li{padding:20px 22px 22px;border-right:1px solid var(--rule-strong)}
+.lp-static__qs > li:last-child{border-right:0}
+.lp-static__qs h3{margin:0 0 10px}
+.lp-static__qs ul{margin:0;padding-left:1.1em;color:var(--ink-2)}
+.lp-static__qs ul li::marker{color:var(--magenta)}
+.lp-static__go{max-width:60ch}
+@media (max-width:860px){.lp-static__qs{grid-template-columns:1fr}.lp-static__qs > li{border-right:0;border-bottom:1px solid var(--rule-strong)}.lp-static__qs > li:last-child{border-bottom:0}}
 </style>
+<script src="site.js" defer></script>
 </head>
 <body>
-<header style="border-bottom:2px solid #15140F">
-  <div style="max-width:1080px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;justify-content:space-between">
-    <span style="display:flex;align-items:center;gap:11px">
-      <span style="position:relative;width:32px;height:32px;background:#15140F;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#E5642A"></span></span>
-      <span style="display:flex;flex-direction:column"><span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em">C&#8209;Level</span><span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#2c2a24;margin-top:4px">ADVISING</span></span>
-    </span>
-    <a href="#fit" style="font:700 12px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:12px 18px;text-decoration:none">SEE IF YOU'RE A FIT</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="site-head__row">
+    <a class="mark" href="index.html" aria-label="C-Level Advising, home"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="approach.html">Approach</a>
+      <a href="services.html">Services</a>
+      <a href="problems.html">Problems</a>
+      <a href="ai.html" aria-current="page">AI</a>
+      <a href="case-studies.html">Case studies</a>
+      <a href="insights.html">Insights</a>
+    </nav>
+    <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
-<section style="position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1080px;margin:0 auto;padding:72px 32px 56px">
-    <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.06em">AI VIRTUAL EMPLOYEES</span>
-    <h1 style="font:800 clamp(40px,6.4vw,88px)/.93 'Archivo',sans-serif;letter-spacing:-.04em;margin:18px 0 24px;max-width:16ch">Your next hire works <span style="color:#D55D27">24/7</span> and costs a fraction of one.</h1>
-    <p style="font:400 clamp(16px,1.6vw,19px)/1.6 system-ui;color:#3a382f;max-width:56ch;margin:0 0 32px">AI virtual employees that reconcile invoices, chase AR, compile ops briefs, and flag risk around the clock — deployed safely and overseen by a fractional COO who has actually run companies like yours.</p>
-    <a href="#fit" style="display:inline-block;font:700 15px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:19px 30px;text-decoration:none">SEE IF YOU'RE A FIT &darr;</a>
-  </div>
-</section>
-
-<section style="background:#15140F;color:#ECE9E0;padding:72px 0">
-  <div style="max-width:1080px;margin:0 auto;padding:0 32px">
-    <div class="g3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid #ECE9E0">
-      <div style="padding:28px 26px;border-right:2px solid #ECE9E0"><div style="font:800 26px/1 'Archivo',sans-serif;color:#E5642A;margin-bottom:14px">01</div><h3 style="font:700 19px/1.2 'Archivo',sans-serif;margin:0 0 10px">It does the repetitive work</h3><p style="font:400 14px/1.6 system-ui;color:#a7a299;margin:0">Invoice reconciliation, AR follow-up, reporting, account risk flags — the hours your best people lose every week.</p></div>
-      <div style="padding:28px 26px;border-right:2px solid #ECE9E0"><div style="font:800 26px/1 'Archivo',sans-serif;color:#E5642A;margin-bottom:14px">02</div><h3 style="font:700 19px/1.2 'Archivo',sans-serif;margin:0 0 10px">It's deployed safely</h3><p style="font:400 14px/1.6 system-ui;color:#a7a299;margin:0">Guardrails, data integrity, human oversight, and clear boundaries on what it can and can't touch. No YOLO rollouts.</p></div>
-      <div style="padding:28px 26px"><div style="font:800 26px/1 'Archivo',sans-serif;color:#E5642A;margin-bottom:14px">03</div><h3 style="font:700 19px/1.2 'Archivo',sans-serif;margin:0 0 10px">An operator owns it</h3><p style="font:400 14px/1.6 system-ui;color:#a7a299;margin:0">Not a software vendor. A fractional COO who built and sold an IT services firm and is accountable for the result.</p></div>
+<main id="main">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="wrap page-head__grid">
+    <div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="ai.html">AI</a></li><li>AI virtual employees</li></ol>
+      <h1 id="page-h" class="lp-h">Your next hire works <em>24/7</em> and costs a fraction of one.</h1>
+      <p class="lede">AI virtual employees that reconcile invoices, chase AR, compile ops briefs, and flag risk around the clock, deployed safely and overseen by a fractional COO who has actually run companies like yours.</p>
+      <p class="lp-acts"><a class="btn btn--go" href="#fit">See if you&rsquo;re a fit <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M5 11l5 5 5-5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></p>
     </div>
   </div>
 </section>
 
-<section id="fit" style="padding:80px 0">
-  <div style="max-width:1080px;margin:0 auto;padding:0 32px">
-    <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #15140F;padding-bottom:16px;margin-bottom:28px">
-      <h2 style="font:800 clamp(26px,3.4vw,42px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:0">Is this you?</h2>
-      <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.05em">30-SECOND FIT CHECK</span>
+<section class="sec" aria-labelledby="why-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="why-h">What you get.</h2>
+      <p>The work comes off your team&rsquo;s plate, inside guardrails, with an operator accountable for it.</p>
+    </div>
+    <ul class="lp-why">
+      <li><h3>It does the repetitive work</h3><p>Invoice reconciliation, AR follow-up, reporting, account risk flags: the hours your best people lose every week.</p></li>
+      <li><h3>It&rsquo;s deployed safely</h3><p>Guardrails, data integrity, human oversight, and clear boundaries on what it can and can&rsquo;t touch. No YOLO rollouts.</p></li>
+      <li><h3>An operator owns it</h3><p>Not a software vendor. A fractional COO who built and sold an IT services firm and is accountable for the result.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec sec--rule sec--sand" id="fit" aria-labelledby="fit-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="fit-h">Is this you?</h2>
+      <p>Three quick questions, about 30 seconds.</p>
     </div>
 
-    <div id="quiz">
-      <div data-step="0">
-        <div style="font:700 18px/1.3 'Archivo',sans-serif;margin-bottom:16px">How big is your company?</div>
-        <div class="g2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px">
-          <button class="qbtn" data-pts="0">Under $1M revenue / fewer than 5 people</button>
-          <button class="qbtn" data-pts="2">$1M&ndash;$50M revenue / 5&ndash;250 people</button>
+    <!-- shown when JavaScript is off; the script swaps in the interactive check below -->
+    <div class="lp-static" data-quiz-static>
+      <ol class="lp-static__qs">
+        <li><h3>How big is your company?</h3><ul><li>Under $1M revenue / fewer than 5 people</li><li>$1M&ndash;$50M revenue / 5&ndash;250 people</li></ul></li>
+        <li><h3>Where does the most repetitive work pile up?</h3><ul><li>Finance / AR / reporting</li><li>Operations / service delivery</li><li>Sales admin / CRM hygiene</li><li>Honestly, everywhere</li></ul></li>
+        <li><h3>Have you tried AI tools already?</h3><ul><li>Dabbled, nothing stuck</li><li>Using some, worried about safety and data</li><li>Not yet, don&rsquo;t know where to start</li><li>Yes, want to go further</li></ul></li>
+      </ol>
+      <p class="lp-static__go">Send me your answers and I&rsquo;ll tell you honestly whether a virtual employee fits.</p>
+      <a class="btn btn--go" href="mailto:scott@c-leveladvising.com?subject=AI%20virtual%20employee%20fit%20check" data-where="fit-static">Book the 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+    </div>
+
+    <div class="lp-quiz" id="quiz" data-quiz hidden>
+      <div class="lp-step" data-step>
+        <h3 class="lp-q" tabindex="-1">How big is your company?</h3>
+        <div class="lp-opts">
+          <button class="lp-opt" type="button" data-pts="0">Under $1M revenue / fewer than 5 people</button>
+          <button class="lp-opt" type="button" data-pts="2">$1M&ndash;$50M revenue / 5&ndash;250 people</button>
         </div>
       </div>
-      <div data-step="1" style="display:none">
-        <div style="font:700 18px/1.3 'Archivo',sans-serif;margin-bottom:16px">Where does the most repetitive work pile up?</div>
-        <div class="g2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px">
-          <button class="qbtn" data-pts="2">Finance / AR / reporting</button>
-          <button class="qbtn" data-pts="2">Operations / service delivery</button>
-          <button class="qbtn" data-pts="2">Sales admin / CRM hygiene</button>
-          <button class="qbtn" data-pts="1">Honestly, everywhere</button>
+      <div class="lp-step" data-step hidden>
+        <h3 class="lp-q" tabindex="-1">Where does the most repetitive work pile up?</h3>
+        <div class="lp-opts">
+          <button class="lp-opt" type="button" data-pts="2">Finance / AR / reporting</button>
+          <button class="lp-opt" type="button" data-pts="2">Operations / service delivery</button>
+          <button class="lp-opt" type="button" data-pts="2">Sales admin / CRM hygiene</button>
+          <button class="lp-opt" type="button" data-pts="1">Honestly, everywhere</button>
         </div>
       </div>
-      <div data-step="2" style="display:none">
-        <div style="font:700 18px/1.3 'Archivo',sans-serif;margin-bottom:16px">Have you tried AI tools already?</div>
-        <div class="g2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px">
-          <button class="qbtn" data-pts="2">Dabbled, nothing stuck</button>
-          <button class="qbtn" data-pts="2">Using some, worried about safety and data</button>
-          <button class="qbtn" data-pts="1">Not yet, don't know where to start</button>
-          <button class="qbtn" data-pts="2">Yes, want to go further</button>
+      <div class="lp-step" data-step hidden>
+        <h3 class="lp-q" tabindex="-1">Have you tried AI tools already?</h3>
+        <div class="lp-opts">
+          <button class="lp-opt" type="button" data-pts="2">Dabbled, nothing stuck</button>
+          <button class="lp-opt" type="button" data-pts="2">Using some, worried about safety and data</button>
+          <button class="lp-opt" type="button" data-pts="1">Not yet, don&rsquo;t know where to start</button>
+          <button class="lp-opt" type="button" data-pts="2">Yes, want to go further</button>
         </div>
       </div>
 
-      <div data-result="fit" style="display:none;border:2px solid #15140F;background:#E5642A;padding:36px 32px;max-width:760px">
-        <div style="font:700 11px/1 'JetBrains Mono',monospace;letter-spacing:.1em;margin-bottom:14px">RESULT</div>
-        <div style="font:800 clamp(24px,3vw,38px)/1.05 'Archivo',sans-serif;letter-spacing:-.025em;margin-bottom:14px">You're exactly who this works for.</div>
-        <p style="font:400 15px/1.6 system-ui;color:#3a1c0c;margin:0 0 24px;max-width:52ch">Companies your size, with repetitive work concentrated where you said it is, typically hand 500+ hours a year to an AI virtual employee. Let's spend 30 minutes on where it would start in your business. No deck, no pressure.</p>
-        <a id="ctaFit" href="mailto:scott@c-leveladvising.com?subject=AI%20virtual%20employee%20fit%20check" style="display:inline-block;font:700 15px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:18px 28px;text-decoration:none">BOOK THE 30-MINUTE CALL</a>
+      <div class="lp-result lp-result--fit" data-result="fit" hidden>
+        <h3 class="lp-q" tabindex="-1">You&rsquo;re exactly who this works for.</h3>
+        <p>Companies your size, with repetitive work concentrated where you said it is, typically hand 500+ hours a year to an AI virtual employee. Let&rsquo;s spend 30 minutes on where it would start in your business. No deck, no pressure.</p>
+        <a id="ctaFit" class="btn btn--go" href="mailto:scott@c-leveladvising.com?subject=AI%20virtual%20employee%20fit%20check" data-where="fit-result">Book the 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
       </div>
-      <div data-result="nofit" style="display:none;border:2px solid #15140F;padding:36px 32px;max-width:760px">
-        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.1em;margin-bottom:14px">RESULT</div>
-        <div style="font:800 clamp(24px,3vw,38px)/1.05 'Archivo',sans-serif;letter-spacing:-.025em;margin-bottom:14px">Probably too early — and that's fine.</div>
-        <p style="font:400 15px/1.6 system-ui;color:#3a382f;margin:0 0 24px;max-width:52ch">At your stage, off-the-shelf AI tools will get you further than a deployed virtual employee. When you pass ~$1M in revenue or the repetitive work starts eating whole roles, that's the moment. Reach out then.</p>
-        <a href="mailto:scott@c-leveladvising.com?subject=Keep%20me%20in%20mind" style="display:inline-block;font:700 15px/1 'Archivo',sans-serif;color:#15140F;border:2px solid #15140F;padding:16px 26px;text-decoration:none">STAY IN TOUCH</a>
+      <div class="lp-result" data-result="nofit" hidden>
+        <h3 class="lp-q" tabindex="-1">Probably too early, and that&rsquo;s fine.</h3>
+        <p>At your stage, off-the-shelf AI tools will get you further than a deployed virtual employee. When you pass ~$1M in revenue or the repetitive work starts eating whole roles, that&rsquo;s the moment. Reach out then.</p>
+        <a class="btn btn--line" href="mailto:scott@c-leveladvising.com?subject=Keep%20me%20in%20mind" data-where="fit-result">Stay in touch</a>
       </div>
-      <div id="progress" style="font:600 11px/1 'JetBrains Mono',monospace;color:#6b6759;letter-spacing:.08em;margin-top:22px">QUESTION 1 OF 3</div>
+
+      <div class="lp-foot">
+        <p class="lp-progress" data-progress aria-live="polite">Question 1 of 3</p>
+        <button class="lp-restart textlink" type="button" data-restart hidden>Start over</button>
+      </div>
     </div>
   </div>
 </section>
 
-<footer style="background:#15140F;color:#848177;padding:22px 0">
-  <div style="max-width:1080px;margin:0 auto;padding:0 32px;font:500 11px/1 'JetBrains Mono',monospace">&copy; 2026 C&#8209;LEVEL ADVISING &middot; SCOTT GORDON</div>
+<section class="call" aria-labelledby="call-h">
+  <div class="wrap">
+    <h2 id="call-h">Rather just talk it through?</h2>
+    <div>
+      <p>Thirty minutes, no deck, fully confidential. Tell me where the repetitive work piles up and I&rsquo;ll tell you honestly whether a virtual employee fits.</p>
+      <div class="call__acts">
+        <a class="btn btn--white" href="contact.html" data-where="call-band">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+      </div>
+      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band" style="white-space:nowrap">scott@c-leveladvising.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="mark" href="index.html"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+        <p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p>
+      </div>
+      <div class="foot__col"><h2>Services</h2><ul>
+        <li><a href="service-fractional-coo.html">Fractional COO</a></li>
+        <li><a href="service-ceo-coaching.html">CEO coaching</a></li>
+        <li><a href="service-safe-ai-launch.html">Safe AI launch</a></li>
+        <li><a href="service-dashboards-tools.html">Dashboards and tools</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Explore</h2><ul>
+        <li><a href="approach.html">Approach</a></li>
+        <li><a href="problems.html">Problems I fix</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="ai.html">AI virtual employees</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Tools</h2><ul>
+        <li><a href="roi-calculator.html">ROI calculator</a></li>
+        <li><a href="sample-dashboard.html">Sample dashboard</a></li>
+        <li><a href="ai-launch-checklist.html">Safe AI checklist</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Contact</h2><ul>
+        <li><a href="contact.html">Book a call</a></li>
+        <li><a href="mailto:scott@c-leveladvising.com">scott@c-leveladvising.com</a></li>
+        <li><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="about.html">About Scott</a></li>
+      </ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
+  </div>
 </footer>
-
 <script>
+/* landing-ai-virtual-employees.html: the 30-second fit check (no dependencies).
+   Scoring is unchanged from the original page: points per answer, a total of 5 or more is a fit. */
 (function(){
+  'use strict';
+  var doc=document;
+  var quiz=doc.querySelector('[data-quiz]'),stat=doc.querySelector('[data-quiz-static]');
+  if(!quiz)return;
+  var steps=[].slice.call(quiz.querySelectorAll('[data-step]'));
+  var progress=quiz.querySelector('[data-progress]'),restart=quiz.querySelector('[data-restart]');
+  var results=[].slice.call(quiz.querySelectorAll('[data-result]'));
   var step=0,score=0;
-  var steps=document.querySelectorAll('[data-step]');
-  var progress=document.getElementById('progress');
-  document.querySelectorAll('.qbtn').forEach(function(b){
-    b.addEventListener('click',function(){
-      score+=+b.getAttribute('data-pts');
-      steps[step].style.display='none';
-      step++;
-      if(step<steps.length){
-        steps[step].style.display='block';
-        progress.textContent='QUESTION '+(step+1)+' OF 3';
-      }else{
-        progress.style.display='none';
-        var fit=score>=5;
-        document.querySelector('[data-result="'+(fit?'fit':'nofit')+'"]').style.display='block';
-      }
-    });
+  var focusIn=function(el){var h=el.querySelector('.lp-q');if(h)h.focus();};
+  var show=function(i){
+    steps.forEach(function(s,k){s.hidden=k!==i;});
+    progress.textContent='Question '+(i+1)+' of '+steps.length;
+  };
+  var reset=function(){
+    step=0;score=0;
+    results.forEach(function(r){r.hidden=true;});
+    restart.hidden=true;
+    show(0);
+  };
+  quiz.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('[data-pts]');
+    if(!b||!quiz.contains(b))return;
+    score+=+b.getAttribute('data-pts');
+    step++;
+    if(step<steps.length){show(step);focusIn(steps[step]);return;}
+    steps.forEach(function(s){s.hidden=true;});
+    var fit=score>=5,res=quiz.querySelector('[data-result="'+(fit?'fit':'nofit')+'"]');
+    res.hidden=false;
+    progress.textContent='';
+    restart.hidden=false;
+    focusIn(res);
+    if(window.claTrack)window.claTrack('fit_check_result',{result:fit?'fit':'nofit',score:score});
   });
+  restart.addEventListener('click',function(){reset();focusIn(steps[0]);});
+  if(stat)stat.hidden=true;
+  quiz.hidden=false;
+  reset();
 })();
 </script>
 </body>

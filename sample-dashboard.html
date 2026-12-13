@@ -23,125 +23,212 @@
 <meta property="og:url" content="https://www.c-leveladvising.com/sample-dashboard.html">
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Sample Live Dashboard","item":"https://www.c-leveladvising.com/sample-dashboard.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#0f0e0a;color:#ECE9E0;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-::selection{background:#E5642A;color:#ECE9E0}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-@media(max-width:900px){.kpis{grid-template-columns:1fr 1fr!important}.split{grid-template-columns:1fr!important}}
+.dash__panel{border:2px solid var(--ink);background:var(--card)}
+.dash__panel .checklist__top .dash__status{display:inline-flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;text-align:right}
+.dash__clock{margin-left:12px;font-variant-numeric:tabular-nums;color:rgba(243,245,241,.78);min-width:8ch;text-align:right}
+.dash__clock:empty{display:none}
+.dash__body{padding:22px}
+.dash .dash__gauges{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:20px}
+.dash__gauges > div{padding:14px 16px}
+.dash__gauges .v{font-size:2.5rem}
+.dash__gauges .d{display:block}
+.dash__gauges .dash__n{color:var(--ink-3)}
+.dash__hb{display:none}
+.dash__hb li{grid-template-columns:44px minmax(0,1fr) 44px;padding:7px 0}
+.dash__hb li:last-child{border-bottom:0}
+.dash__hb .dash__now .hbars__t span{background:var(--magenta)}
+.dash__split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:start}
+.dash .dash__bars{margin:0;padding:14px 16px 10px}
+.dash__bh{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap;margin-bottom:10px}
+.dash__bh .d{font:600 .875rem/1.2 var(--text);color:#2E6B2E}
+.dash__flags{border:1.5px solid var(--rule-strong);padding:14px 16px 6px}
+.dash__fh{margin:0 0 10px}
+@media (max-width:1000px){.dash__split{grid-template-columns:1fr}}
+@media (max-width:760px){.dash .dash__gauges{grid-template-columns:1fr 1fr}.dash__gauges > div:nth-child(2){border-right:0}.dash__gauges > div:nth-child(-n+2){border-bottom:1px solid var(--rule)}.dash__gauges .v{font-size:2rem}}
+@media (max-width:560px){.dash__bars svg{display:none}.dash__hb{display:block}.dash__body{padding:14px}.dash__live,.dash__clock{display:none}.dash__gauges > div{padding:10px 12px}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Sample Live Dashboard","item":"https://www.c-leveladvising.com/sample-dashboard.html"}]}</script>
+<script src="site.js" defer></script>
 </head>
 <body>
-<header style="position:sticky;top:0;z-index:90;background:rgba(15,14,10,.92);backdrop-filter:blur(10px);border-bottom:2px solid #ECE9E0">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;gap:20px">
-    <a href="index.html" style="display:flex;align-items:center;gap:11px;text-decoration:none;flex:none">
-      <span style="position:relative;width:32px;height:32px;background:#E5642A;flex:none;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#15140F"></span></span>
-      <span style="display:flex;flex-direction:column"><span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em;color:#ECE9E0">C&#8209;Level</span><span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#a7a299;margin-top:4px">ADVISING</span></span>
-    </a>
-    <nav style="margin-left:auto;display:flex;gap:20px;align-items:center">
-      <a href="roi-calculator.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#ECE9E0;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">ROI Calculator</a>
-      <a href="service-dashboards-tools.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#ECE9E0;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">The Service</a>
-      <a href="contact.html" style="font:700 12px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;padding:12px 18px;text-decoration:none;letter-spacing:.02em">BOOK A CALL</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="site-head__row">
+    <a class="mark" href="index.html" aria-label="C-Level Advising, home"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="approach.html">Approach</a>
+      <a href="services.html">Services</a>
+      <a href="problems.html">Problems</a>
+      <a href="ai.html">AI</a>
+      <a href="case-studies.html">Case studies</a>
+      <a href="insights.html">Insights</a>
     </nav>
+    <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
-<section style="max-width:1280px;margin:0 auto;padding:56px 32px 20px">
-  <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.06em">SAMPLE · ILLUSTRATIVE DATA</span>
-  <h1 style="font:800 clamp(32px,4.8vw,64px)/.95 'Archivo',sans-serif;letter-spacing:-.035em;margin:16px 0 14px;max-width:22ch">This is what your Monday morning could look like.</h1>
-  <p style="font:400 16px/1.6 system-ui;color:#a7a299;max-width:64ch;margin:0">One live view of the business — margin, cash, utilization, pipeline — with an intelligence layer that flags what needs attention before it costs you. Built on your systems, after your data is audited and cleaned.</p>
-</section>
-
-<section style="max-width:1280px;margin:0 auto;padding:28px 32px 80px">
-  <div style="border:2px solid #ECE9E0;background:#15140F">
-    <div style="display:flex;align-items:center;gap:10px;padding:16px 22px;border-bottom:1px solid rgba(236,233,224,.16)">
-      <span style="width:9px;height:9px;border-radius:50%;background:#39c46a;box-shadow:0 0 10px #39c46a;animation:pulse 2s infinite"></span>
-      <span style="font:700 11px/1 'JetBrains Mono',monospace;letter-spacing:.12em">LIVE · ALL SYSTEMS CONNECTED</span>
-      <span id="clock" style="margin-left:auto;font:500 11px/1 'JetBrains Mono',monospace;color:#858074">--:--:--</span>
+<main id="main">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="wrap page-head__grid">
+    <div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Sample dashboard</li></ol>
+      <h1 id="page-h">This is what your Monday morning could look&nbsp;like.</h1>
+      <p class="lede">One live view of the business: margin, cash, utilization and pipeline, with an intelligence layer that flags what needs attention before it costs you. Built on your systems, after your data is audited and cleaned.</p>
     </div>
-
-    <div class="kpis" style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:22px">
-      <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px"><div style="font:600 11px/1 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px">Gross margin</div><div id="kMargin" style="font:800 32px/1 'Archivo',sans-serif;color:#E5642A">38.4%</div><div style="font:500 11px/1 'JetBrains Mono',monospace;color:#39c46a;margin-top:7px">&#9650; 6.1 pts QoQ</div></div>
-      <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px"><div style="font:600 11px/1 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px">Cash days</div><div style="font:800 32px/1 'Archivo',sans-serif">41</div><div style="font:500 11px/1 'JetBrains Mono',monospace;color:#39c46a;margin-top:7px">&#9660; 19 days</div></div>
-      <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px"><div style="font:600 11px/1 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px">Utilization</div><div id="kUtil" style="font:800 32px/1 'Archivo',sans-serif">82%</div><div style="font:500 11px/1 'JetBrains Mono',monospace;color:#39c46a;margin-top:7px">&#9650; on plan</div></div>
-      <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px"><div style="font:600 11px/1 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px">Open AR</div><div id="kAR" style="font:800 32px/1 'Archivo',sans-serif">$284K</div><div style="font:500 11px/1 'JetBrains Mono',monospace;color:#858074;margin-top:7px">12 invoices &middot; oldest 34d</div></div>
-    </div>
-
-    <div class="split" style="display:grid;grid-template-columns:1.5fr 1fr;gap:14px;padding:0 22px 22px">
-      <div style="border:1px solid rgba(236,233,224,.2);padding:18px 20px">
-        <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px"><span style="font:600 11px/1 'JetBrains Mono',monospace;color:#858074;letter-spacing:.08em;text-transform:uppercase">Gross margin $K &middot; by month</span><span style="font:500 11px/1 'JetBrains Mono',monospace;color:#39c46a">&#9650; trending up</span></div>
-        <div id="chart" style="display:flex;align-items:flex-end;gap:10px;height:180px"></div>
-        <div id="chartLabels" style="display:flex;gap:10px;margin-top:8px"></div>
-      </div>
-      <div style="border:1px solid rgba(229,100,42,.4);background:rgba(229,100,42,.06);padding:18px 20px">
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:14px"><span style="font:700 14px/1 'JetBrains Mono',monospace;color:#E5642A">&#10022;</span><span style="font:700 11px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#E5642A">Flagged overnight</span></div>
-        <div id="flags" style="display:flex;flex-direction:column;gap:12px;font:500 12.5px/1.5 system-ui;color:#cfcabc"></div>
-      </div>
-    </div>
-  </div>
-
-  <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;border:2px solid #ECE9E0;border-top:none;background:#0f0e0a;padding:26px 28px">
-    <div style="font:700 clamp(18px,2.2vw,26px)/1.2 'Archivo',sans-serif;max-width:34ch">Want this running on your real numbers?</div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a href="contact.html" style="font:700 14px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;padding:17px 26px;text-decoration:none">BOOK A CALL</a>
-      <a href="service-dashboards-tools.html" style="font:700 14px/1 'Archivo',sans-serif;color:#ECE9E0;border:2px solid rgba(236,233,224,.35);padding:15px 24px;text-decoration:none">HOW IT WORKS</a>
-    </div>
+    <dl class="facts">
+      <div><dt>Data</dt><dd>Illustrative sample</dd></div>
+      <div><dt>Client</dt><dd>Not a real client</dd></div>
+      <div><dt>Built on</dt><dd>Your systems</dd></div>
+      <div><dt>First step</dt><dd>Audit and clean the data</dd></div>
+    </dl>
   </div>
 </section>
 
-<footer style="background:#15140F;color:#848177;padding:22px 0;border-top:1px solid rgba(236,233,224,.12)">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;font:500 11px/1 'JetBrains Mono',monospace">&copy; 2026 C&#8209;LEVEL ADVISING &middot; SCOTT GORDON &middot; SAMPLE DATA, NOT A REAL CLIENT</div>
+<section class="sec dash" aria-labelledby="dash-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="dash-h">The whole business on one screen.</h2>
+      <p>Margin, cash, utilization and receivables at a glance, with what the system flagged overnight. Every figure here is illustrative sample data, not a client&rsquo;s numbers.</p>
+    </div>
+    <div class="dash__panel">
+      <div class="checklist__top"><span class="checklist__title">Sample dashboard</span><span class="lbl dash__status">Illustrative data<span class="dash__live">&nbsp;&middot;&nbsp;all systems connected</span><span class="dash__clock" data-clock aria-hidden="true"></span></span></div>
+      <div class="dash__body">
+        <div class="gauges dash__gauges">
+          <div><span class="lbl">Gross margin</span><span class="v">38.4%</span><span class="d">Up 6.1 pts on the quarter</span></div>
+          <div><span class="lbl">Cash days</span><span class="v">41</span><span class="d">Down 19 days</span></div>
+          <div><span class="lbl">Utilization</span><span class="v">82%</span><span class="d">On plan</span></div>
+          <div><span class="lbl">Open AR</span><span class="v">$284K</span><span class="d dash__n">12 invoices, oldest 34 days</span></div>
+        </div>
+        <div class="dash__split">
+          <div class="bars dash__bars">
+            <div class="dash__bh"><span class="lbl">Gross margin by month, $K</span><span class="d">Trending up</span></div>
+            <svg viewBox="0 0 560 222" role="img" aria-label="Gross margin by month in thousands of dollars, sample data: January 182, February 201, March 176, April 214, May 242, June 271, July 288.">
+              <g stroke="rgba(18,22,26,.12)"><path d="M36 40H560M36 90H560M36 140H560"/></g>
+              <path d="M36 190H560" stroke="#12161A" stroke-width="1.5"/>
+              <g font-family="Barlow, sans-serif" font-size="13" fill="#59636C"><text x="0" y="44">300</text><text x="0" y="94">200</text><text x="0" y="144">100</text></g>
+              <g fill="#2F5FA7">
+                <rect x="48" y="99" width="50" height="91"/>
+                <rect x="120" y="89.5" width="50" height="100.5"/>
+                <rect x="192" y="102" width="50" height="88" fill="#E8A317" stroke="#12161A" stroke-width="1.5"/>
+                <rect x="264" y="83" width="50" height="107"/>
+                <rect x="336" y="69" width="50" height="121"/>
+                <rect x="408" y="54.5" width="50" height="135.5"/>
+                <rect x="480" y="46" width="50" height="144" fill="#A3106E"/>
+              </g>
+              <g font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="15" fill="#12161A" text-anchor="middle" stroke="#FBFCFA" stroke-width="4" paint-order="stroke">
+                <text x="73" y="92">182</text><text x="145" y="82">201</text><text x="217" y="95">176</text><text x="289" y="76">214</text><text x="361" y="62">242</text><text x="433" y="47">271</text><text x="505" y="39">288</text>
+              </g>
+              <g font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="14" fill="#12161A" text-anchor="middle"><text x="73" y="212">JAN</text><text x="145" y="212">FEB</text><text x="217" y="212">MAR</text><text x="289" y="212">APR</text><text x="361" y="212">MAY</text><text x="433" y="212">JUN</text><text x="505" y="212">JUL</text></g>
+            </svg>
+            <ul class="hbars dash__hb" aria-label="Gross margin by month in thousands of dollars, sample data">
+              <li><span class="hbars__k">Jan</span><span class="hbars__t"><span style="width:60.7%"></span></span><span class="hbars__v num">182</span></li>
+              <li><span class="hbars__k">Feb</span><span class="hbars__t"><span style="width:67.0%"></span></span><span class="hbars__v num">201</span></li>
+              <li class="is-flag"><span class="hbars__k">Mar</span><span class="hbars__t"><span style="width:58.7%"></span></span><span class="hbars__v num">176</span></li>
+              <li><span class="hbars__k">Apr</span><span class="hbars__t"><span style="width:71.3%"></span></span><span class="hbars__v num">214</span></li>
+              <li><span class="hbars__k">May</span><span class="hbars__t"><span style="width:80.7%"></span></span><span class="hbars__v num">242</span></li>
+              <li><span class="hbars__k">Jun</span><span class="hbars__t"><span style="width:90.3%"></span></span><span class="hbars__v num">271</span></li>
+              <li class="dash__now"><span class="hbars__k">Jul</span><span class="hbars__t"><span style="width:96.0%"></span></span><span class="hbars__v num">288</span></li>
+            </ul>
+          </div>
+          <div class="dash__flags">
+            <h3 class="lbl dash__fh">Flagged overnight</h3>
+            <ul class="flags">
+              <li><span><b>March dip (&minus;$25K):</b> scope creep on one fixed-fee client. Repriced at renewal.</span></li>
+              <li><span><b>Hardware line:</b> 9% margin against 38% blended. Recommend exit before Q3.</span></li>
+              <li><span><b>Cash freed:</b> 19 fewer AR days, about $310K back in the business.</span></li>
+              <li><span><b>Utilization risk:</b> two senior engineers over 95% for 3 weeks. Burnout watch.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="caveat"><span>Sample data, not a real client.</span><a class="textlink" href="service-dashboards-tools.html">How the dashboards service works</a></div>
+  </div>
+</section>
+
+<section class="sec sec--rule sec--sand" aria-labelledby="take-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="take-h">What it takes to run on your numbers.</h2>
+      <p>A dashboard is only as good as the data underneath it. Before anything goes on screen, your data gets four passes, until there is one source of truth.</p>
+    </div>
+    <ol class="legs-list">
+      <li><h3>Audit</h3><p>Inventory every source, field and owner.</p></li>
+      <li><h3>Reconcile</h3><p>Resolve conflicts, remove duplicates, fill the gaps.</p></li>
+      <li><h3>Validate</h3><p>Check accuracy against the system of record.</p></li>
+      <li><h3>Unify</h3><p>One clean, documented data layer. Then the dashboard goes live on it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="call" aria-labelledby="call-h">
+  <div class="wrap">
+    <h2 id="call-h">Want this running on your real numbers?</h2>
+    <div>
+      <p>Thirty minutes, no deck, fully confidential. Tell me what you need to see on Monday morning and I&rsquo;ll tell you honestly whether I can help.</p>
+      <div class="call__acts">
+        <a class="btn btn--white" href="contact.html" data-where="call-band">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+        <a class="btn btn--clear" href="service-dashboards-tools.html">How it works</a>
+      </div>
+      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band">scott@c-leveladvising.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="mark" href="index.html"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+        <p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p>
+      </div>
+      <div class="foot__col"><h2>Services</h2><ul>
+        <li><a href="service-fractional-coo.html">Fractional COO</a></li>
+        <li><a href="service-ceo-coaching.html">CEO coaching</a></li>
+        <li><a href="service-safe-ai-launch.html">Safe AI launch</a></li>
+        <li><a href="service-dashboards-tools.html">Dashboards and tools</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Explore</h2><ul>
+        <li><a href="approach.html">Approach</a></li>
+        <li><a href="problems.html">Problems I fix</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="ai.html">AI virtual employees</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Tools</h2><ul>
+        <li><a href="roi-calculator.html">ROI calculator</a></li>
+        <li><a href="sample-dashboard.html">Sample dashboard</a></li>
+        <li><a href="ai-launch-checklist.html">Safe AI checklist</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Contact</h2><ul>
+        <li><a href="contact.html">Book a call</a></li>
+        <li><a href="mailto:scott@c-leveladvising.com">scott@c-leveladvising.com</a></li>
+        <li><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="about.html">About Scott</a></li>
+      </ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
+  </div>
 </footer>
-
 <script>
+/* sample dashboard: a running clock in the panel's title bar (decorative) */
 (function(){
-  // clock
-  var clock=document.getElementById('clock');
-  function tick(){var d=new Date();clock.textContent=d.toLocaleTimeString('en-US',{hour12:false});}
+  'use strict';
+  var c=document.querySelector('[data-clock]');if(!c)return;
+  var pad=function(n){return String(n).padStart(2,'0');};
+  var tick=function(){var d=new Date();c.textContent=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());};
   tick();setInterval(tick,1000);
-
-  // chart
-  var vals=[182,201,176,214,242,271,288],labels=['JAN','FEB','MAR','APR','MAY','JUN','JUL'];
-  var max=320,chart=document.getElementById('chart'),labs=document.getElementById('chartLabels');
-  vals.forEach(function(v,i){
-    var col=document.createElement('div');col.style.cssText='flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%';
-    var num=document.createElement('div');num.style.cssText='font:700 11px/1 JetBrains Mono,monospace;text-align:center;margin-bottom:6px;color:'+(i===2?'#CB6761':(i>=5?'#E5642A':'#b8b2a6'));num.textContent=v;
-    var bar=document.createElement('div');bar.style.cssText='width:100%;height:0;background:'+(i===2?'rgba(178,59,42,.62)':(i>=5?'#E5642A':'rgba(229,100,42,.3)'))+';transition:height .9s cubic-bezier(.2,.7,.2,1) '+(i*80)+'ms';
-    col.appendChild(num);col.appendChild(bar);chart.appendChild(col);
-    requestAnimationFrame(function(){requestAnimationFrame(function(){bar.style.height=(v/max*100)+'%';});});
-    var l=document.createElement('div');l.style.cssText='flex:1;text-align:center;font:500 11px/1 JetBrains Mono,monospace;color:#858174';l.textContent=labels[i];labs.appendChild(l);
-  });
-
-  // flags typed in one by one
-  var flags=[
-    ['#CB6761','March dip (&minus;$25K):','scope creep on one fixed-fee client. Repriced at renewal.'],
-    ['#E5642A','Hardware line:','9% margin vs 38% blended. Recommend exit before Q3.'],
-    ['#39c46a','Cash freed:','19 fewer AR days &asymp; $310K back in the business.'],
-    ['#E5642A','Utilization risk:','two senior engineers over 95% for 3 weeks. Burnout watch.']
-  ];
-  var wrap=document.getElementById('flags');
-  flags.forEach(function(f,i){
-    setTimeout(function(){
-      var d=document.createElement('div');
-      d.innerHTML='<span style="color:'+f[0]+';font-weight:700">'+f[1]+'</span> '+f[2];
-      d.style.cssText='opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s';
-      wrap.appendChild(d);
-      requestAnimationFrame(function(){requestAnimationFrame(function(){d.style.opacity='1';d.style.transform='none';});});
-    },600+i*900);
-  });
-
-  // gentle KPI drift so it feels live
-  var margin=38.4,util=82,ar=284;
-  setInterval(function(){
-    margin+=(Math.random()-.5)*.1;util+=(Math.random()-.5)*.6;ar+=(Math.random()-.5)*3;
-    document.getElementById('kMargin').textContent=margin.toFixed(1)+'%';
-    document.getElementById('kUtil').textContent=Math.round(util)+'%';
-    document.getElementById('kAR').textContent='$'+Math.round(ar)+'K';
-  },4000);
 })();
 </script>
 </body>

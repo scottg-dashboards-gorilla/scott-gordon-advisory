@@ -17,39 +17,94 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/site.css">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
-::selection{background:#E5642A;color:#ECE9E0}
+.nf-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 </style>
+<script src="/site.js" defer></script>
 </head>
 <body>
-<header style="border-bottom:2px solid #15140F">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;gap:11px">
-    <a href="/" style="display:flex;align-items:center;gap:11px;text-decoration:none">
-      <span style="position:relative;width:32px;height:32px;background:#15140F;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#E5642A"></span></span>
-      <span style="display:flex;flex-direction:column">
-        <span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em;color:#15140F">C&#8209;Level</span>
-        <span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#2c2a24;margin-top:4px">ADVISING</span>
-      </span>
-    </a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="site-head__row">
+    <a class="mark" href="/index.html" aria-label="C-Level Advising, home"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/about.html">About</a>
+      <a href="/approach.html">Approach</a>
+      <a href="/services.html">Services</a>
+      <a href="/problems.html">Problems</a>
+      <a href="/ai.html">AI</a>
+      <a href="/case-studies.html">Case studies</a>
+      <a href="/insights.html">Insights</a>
+    </nav>
+    <a class="head-book" href="/contact.html">Book <span class="long">a call</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
-<main style="flex:1;display:flex;align-items:center;position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1280px;margin:0 auto;padding:80px 32px;width:100%">
-    <div style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.08em;margin-bottom:18px">ERROR 404</div>
-    <h1 style="font:800 clamp(44px,7vw,104px)/.92 'Archivo',sans-serif;letter-spacing:-.04em;margin:0 0 24px">This page is a<br><span style="color:#D55D27">blind spot.</span></h1>
-    <p style="font:400 17px/1.6 system-ui;color:#3a382f;max-width:48ch;margin:0 0 36px">The page you're looking for doesn't exist or has moved. Let's get you back to solid ground.</p>
-    <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a href="/" style="font:700 14px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:17px 26px;text-decoration:none">BACK TO HOME</a>
-      <a href="/contact.html" style="font:700 14px/1 'Archivo',sans-serif;color:#15140F;border:2px solid #15140F;padding:15px 24px;text-decoration:none">BOOK A CALL</a>
+
+<main id="main">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="wrap page-head__grid">
+    <div>
+      <ol class="crumbs"><li><a href="/">Home</a></li><li>Page not found</li></ol>
+      <h1 id="page-h">This page is a blind&nbsp;spot.</h1>
+      <p class="lede">Error 404. The page you&rsquo;re looking for doesn&rsquo;t exist or has moved. Let&rsquo;s get you back to solid ground.</p>
+      <div class="nf-acts">
+        <a class="btn btn--go" href="/">Back to home <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+        <a class="btn btn--line" href="/contact.html" data-where="404">Book a call</a>
+      </div>
     </div>
   </div>
+</section>
+
+<section class="sec" aria-labelledby="next-h">
+  <div class="wrap">
+    <h2 id="next-h" style="margin-bottom:28px">Where to next</h2>
+    <ul class="index-list">
+      <li><a href="/"><h3>Home</h3><p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="/services.html"><h3>Services</h3><p>Fractional COO, CEO coaching, safe AI launch, and dashboards and tools.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="/contact.html" data-where="404"><h3>Contact</h3><p>Book a 30-minute call. No deck, fully confidential.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
 </main>
-<footer style="background:#15140F;color:#848177;padding:22px 0">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;font:500 11px/1 'JetBrains Mono',monospace">&copy; 2026 C&#8209;LEVEL ADVISING &middot; SCOTT GORDON</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="mark" href="/index.html"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+        <p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p>
+      </div>
+      <div class="foot__col"><h2>Services</h2><ul>
+        <li><a href="/service-fractional-coo.html">Fractional COO</a></li>
+        <li><a href="/service-ceo-coaching.html">CEO coaching</a></li>
+        <li><a href="/service-safe-ai-launch.html">Safe AI launch</a></li>
+        <li><a href="/service-dashboards-tools.html">Dashboards and tools</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Explore</h2><ul>
+        <li><a href="/approach.html">Approach</a></li>
+        <li><a href="/problems.html">Problems I fix</a></li>
+        <li><a href="/case-studies.html">Case studies</a></li>
+        <li><a href="/insights.html">Insights</a></li>
+        <li><a href="/ai.html">AI virtual employees</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Tools</h2><ul>
+        <li><a href="/roi-calculator.html">ROI calculator</a></li>
+        <li><a href="/sample-dashboard.html">Sample dashboard</a></li>
+        <li><a href="/ai-launch-checklist.html">Safe AI checklist</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Contact</h2><ul>
+        <li><a href="/contact.html">Book a call</a></li>
+        <li><a href="mailto:scott@c-leveladvising.com">scott@c-leveladvising.com</a></li>
+        <li><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="/about.html">About Scott</a></li>
+      </ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
+  </div>
 </footer>
 </body>
 </html>

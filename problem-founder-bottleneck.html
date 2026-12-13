@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XJ95CB642V"></script>
 <script>
@@ -20,123 +21,170 @@
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Problems","item":"https://www.c-leveladvising.com/problems.html"},{"@type":"ListItem","position":3,"name":"The business can’t run without you","item":"https://www.c-leveladvising.com/problem-founder-bottleneck.html"}]}</script>
-<script src="./support.js"></script></head>
-<body>
-<x-dc>
-<helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:#E5642A;color:#ECE9E0}
-a{color:inherit}
-@keyframes pivotLoop{0%,8%{transform:rotate(0)}16%,24%{transform:rotate(90deg)}32%,40%{transform:rotate(180deg)}48%,56%{transform:rotate(270deg)}64%,100%{transform:rotate(360deg)}}
+.pb-h{margin-bottom:clamp(28px,3.5vw,44px)}
+.pb-next{margin:28px 0 0}
+.pb-read{font-size:clamp(1.125rem,1.4vw,1.25rem);line-height:1.6;color:var(--ink-2)}
+.pb-read p:last-child{margin-bottom:0}
+.call a[href^="mailto:"]{white-space:nowrap}
+.lede,.pb-read p,.legs-list p,.index-list p,.warnlist li{text-wrap:pretty}
 </style>
-<link rel="stylesheet" href="responsive.css">
-</helmet>
-<header style="position:sticky;top:0;z-index:90;background:rgba(236,233,224,.92);backdrop-filter:blur(10px);border-bottom:2px solid #15140F">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;gap:20px">
-    <a href="index.html" data-logo style="display:flex;align-items:center;gap:11px;text-decoration:none;flex:none">
-      <span style="position:relative;width:32px;height:32px;background:#15140F;flex:none;display:block;overflow:hidden"><span style="position:absolute;inset:0;animation:pivotLoop 6s cubic-bezier(.65,0,.35,1) .4s infinite"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#E5642A"></span></span></span>
-      <span style="display:flex;flex-direction:column"><span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em;color:#15140F">C&#8209;Level</span><span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#2c2a24;margin-top:4px">ADVISING</span></span>
-    </a>
-    <nav style="margin-left:auto;display:flex;gap:20px;align-items:center">
-      <a href="index.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Home</a>
-      <a href="about.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">About</a>
-      <a href="approach.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Approach</a>
-      <a href="services.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Services</a>
-      <a href="problems.html" style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;text-decoration:none;letter-spacing:.04em;text-transform:uppercase;border-bottom:2px solid #E5642A;padding-bottom:3px">Problems</a>
-      <a href="ai.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#B0431A;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">AI</a>
-      <a href="case-studies.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Case Studies</a>
-      <a href="insights.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Insights</a>
-      <a href="contact.html" style="font:700 12px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:12px 18px;text-decoration:none;letter-spacing:.02em;transition:background .15s" style-hover="background:#E5642A">BOOK A CALL</a>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="site-head__row">
+    <a class="mark" href="index.html" aria-label="C-Level Advising, home"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="approach.html">Approach</a>
+      <a href="services.html">Services</a>
+      <a href="problems.html" aria-current="page">Problems</a>
+      <a href="ai.html">AI</a>
+      <a href="case-studies.html">Case studies</a>
+      <a href="insights.html">Insights</a>
     </nav>
+    <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
-<section style="position:relative;overflow:hidden;background:#ECE9E0">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1000px;margin:0 auto;padding:30px 32px 0">
-    <div style="font:600 12px/1 'JetBrains Mono',monospace;color:#6b6759;letter-spacing:.06em"><a href="index.html" style="color:#6b6759;text-decoration:none">HOME</a> / <a href="problems.html" style="color:#6b6759;text-decoration:none">PROBLEMS</a> / FOUNDER BOTTLENECK</div>
-  </div>
-  <div style="position:relative;max-width:1000px;margin:0 auto;padding:46px 32px 60px">
-    <span class="rv" style="opacity:0;transform:translateY(24px);display:inline-block;font:700 11px/1 'JetBrains Mono',monospace;letter-spacing:.05em;color:#15140F;background:#E5642A;padding:7px 11px;margin-bottom:24px">PROBLEM 02</span>
-    <h1 class="rv" style="opacity:0;transform:translateY(24px);font:800 clamp(34px,5.4vw,72px)/.96 'Archivo',sans-serif;letter-spacing:-.035em;margin:0 0 24px;max-width:18ch">The business can’t run without you.</h1>
-    <p class="rv" style="opacity:0;transform:translateY(24px);font:400 clamp(16px,1.5vw,20px)/1.6 system-ui;color:#3a382f;max-width:60ch;margin:0">Every meaningful decision still routes through you. Growth is capped at your personal bandwidth, and you can’t step away without things stalling.</p>
+
+<main id="main">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="wrap page-head__grid">
+    <div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="problems.html">Problems</a></li><li>Founder bottleneck</li></ol>
+      <h1 id="page-h">The business can&rsquo;t run without you.</h1>
+      <p class="lede">Every meaningful decision still routes through you. Growth is capped at your personal bandwidth, and you can&rsquo;t step away without things stalling.</p>
+    </div>
+    <figure class="fixcard draw">
+      <div class="fixcard__top"><span class="lbl">Where you start</span><b>Founder bottleneck</b></div>
+      <svg viewBox="0 0 400 240" role="img" aria-label="Chart: you start off the planned route, short of in control. The magenta line shows the way back onto it.">
+        <rect width="400" height="240" fill="#F3F5F1"/>
+        <path d="M0 0H150C138 34 96 62 0 74Z" fill="#E9DFC4"/>
+        <path d="M0 176C70 160 128 186 196 206C240 219 268 232 282 240H0Z" fill="#D2E2C4"/>
+        <path d="M0 208C60 198 110 216 150 240H0Z" fill="#BFD4AE"/>
+        <path class="c-grid" d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M40 0V240M80 0V240M120 0V240M160 0V240M200 0V240M240 0V240M280 0V240M320 0V240M360 0V240"/>
+        <ellipse class="c-contour" cx="118" cy="118" rx="46" ry="30"/><ellipse class="c-contour" cx="118" cy="118" rx="26" ry="16"/>
+        <circle class="c-ring" cx="334" cy="58" r="64"/><circle class="c-ring2" cx="334" cy="58" r="30"/>
+        <path class="c-plan" d="M46 214L190 136L334 58"/>
+        <path d="M325 63.1L355 46.9" stroke="#12161A" stroke-width="10"/><path d="M327 62L353 48" stroke="#FBFCFA" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <text class="c-txt" x="182" y="30" font-size="16" style="fill:var(--magenta)">IN CONTROL</text>
+        <path class="c-drift" d="M244 194L280 208"/><path d="M288.4 211.3L278.2 212.7L281.8 203.3Z" fill="#12161A"/>
+        <path class="c-course-halo" style="--len:181" d="M244 194L266 94.8L325 63.1"/>
+        <path class="c-course" style="--len:181" d="M244 194L266 94.8L325 63.1"/>
+        <path class="c-fix" d="M266 85.8L274 99.8L258 99.8Z"/>
+        <circle class="c-start" cx="244" cy="194" r="8"/>
+        <text class="c-txt" x="228" y="199" font-size="15" text-anchor="end">YOU ARE HERE</text>
+      </svg>
+      <figcaption><span><b>You are here:</b> decisions wait in your inbox.</span></figcaption>
+    </figure>
   </div>
 </section>
 
-<section style="background:#15140F;color:#ECE9E0;padding:74px 0;position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(236,233,224,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(236,233,224,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1000px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start">
-    <div class="rv" style="opacity:0;transform:translateY(24px)"><span style="font:700 12px/1 'JetBrains Mono';color:#E5642A;letter-spacing:.05em">SIGNS YOU HAVE IT</span><h2 style="font:800 clamp(24px,3vw,36px)/1.05 'Archivo';letter-spacing:-.03em;margin:14px 0 0">Does this sound familiar?</h2></div>
-    <ul class="rv" style="opacity:0;transform:translateY(24px);list-style:none;margin:0;padding:0"><li style="display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(236,233,224,.16)"><span style="color:#E5642A;font:700 14px/1.4 'JetBrains Mono';flex:none">&#10003;</span><span style="font:400 15px/1.5 system-ui;color:#cfcabc">Decisions wait in your inbox</span></li><li style="display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(236,233,224,.16)"><span style="color:#E5642A;font:700 14px/1.4 'JetBrains Mono';flex:none">&#10003;</span><span style="font:400 15px/1.5 system-ui;color:#cfcabc">The team escalates everything to you</span></li><li style="display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(236,233,224,.16)"><span style="color:#E5642A;font:700 14px/1.4 'JetBrains Mono';flex:none">&#10003;</span><span style="font:400 15px/1.5 system-ui;color:#cfcabc">You can’t take a real vacation</span></li><li style="display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(236,233,224,.16)"><span style="color:#E5642A;font:700 14px/1.4 'JetBrains Mono';flex:none">&#10003;</span><span style="font:400 15px/1.5 system-ui;color:#cfcabc">Your calendar is the company’s constraint</span></li></ul>
+<section class="sec" aria-labelledby="signs-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap split">
+    <h2 id="signs-h">Does this sound familiar?</h2>
+    <ul class="warnlist" aria-label="Signs">
+      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>Decisions wait in your inbox</li>
+      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>The team escalates everything to you</li>
+      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>You can&rsquo;t take a real vacation</li>
+      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>Your calendar is the company&rsquo;s constraint</li>
+    </ul>
   </div>
 </section>
 
-<section style="background:#ECE9E0;padding:74px 0">
-  <div style="max-width:1000px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(24px);border-top:2px solid #15140F;padding-top:30px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start">
-      <div><span style="font:700 12px/1 'JetBrains Mono';color:#B0431A;letter-spacing:.05em">WHAT'S REALLY GOING ON</span></div>
-      <div style="display:flex;flex-direction:column;gap:18px"><p style="font:400 17px/1.65 system-ui;color:#2b2822;margin:0">When a founder is the bottleneck, it’s rarely about control — it’s that no one else has the context, the authority, or the guardrails to decide well.</p><p style="font:400 17px/1.65 system-ui;color:#2b2822;margin:0">Scaling means transferring judgment, not just tasks. That requires building the structure that lets others make good calls without you in the room.</p></div>
+<section class="sec sec--rule sec--sand" aria-labelledby="going-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap split">
+    <h2 id="going-h">What&rsquo;s really going on.</h2>
+    <div class="prose pb-read">
+      <p>When a founder is the bottleneck, it&rsquo;s rarely about control. It&rsquo;s that no one else has the context, the authority or the guardrails to decide well.</p>
+      <p>Scaling means transferring judgment, not just tasks. That requires building the structure that lets others make good calls without you in the room.</p>
     </div>
   </div>
 </section>
 
-<section style="background:#ECE9E0;padding:0 0 80px">
-  <div style="max-width:1000px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(24px);display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #15140F;padding-bottom:18px"><h2 style="font:800 clamp(24px,3vw,38px)/1 'Archivo';letter-spacing:-.03em;margin:0">How we fix it</h2><span style="font:700 12px/1 'JetBrains Mono';color:#B0431A;letter-spacing:.05em">THE WORK</span></div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);border:2px solid #15140F;border-top:none"><div class="rv" style="opacity:0;transform:translateY(24px);border-right:2px solid #15140F;transition-delay:0s;padding:30px 26px"><div style="font:800 30px/1 'Archivo';color:#D55D27;margin-bottom:16px">01</div><h3 style="font:700 19px/1.2 'Archivo';margin:0 0 10px">Push decisions down</h3><p style="font:400 14.5px/1.6 system-ui;color:#5a574c;margin:0">Define what others can own, with the guardrails that make it safe.</p></div><div class="rv" style="opacity:0;transform:translateY(24px);border-right:2px solid #15140F;transition-delay:0.07s;padding:30px 26px"><div style="font:800 30px/1 'Archivo';color:#D55D27;margin-bottom:16px">02</div><h3 style="font:700 19px/1.2 'Archivo';margin:0 0 10px">Build the leadership layer</h3><p style="font:400 14.5px/1.6 system-ui;color:#5a574c;margin:0">Coach and equip the team to carry weight you currently hold alone.</p></div><div class="rv" style="opacity:0;transform:translateY(24px);transition-delay:0.14s;padding:30px 26px"><div style="font:800 30px/1 'Archivo';color:#D55D27;margin-bottom:16px">03</div><h3 style="font:700 19px/1.2 'Archivo';margin:0 0 10px">Free you to lead</h3><p style="font:400 14.5px/1.6 system-ui;color:#5a574c;margin:0">Reclaim your time for the few decisions only the CEO should make.</p></div></div>
+<section class="sec sec--rule" aria-labelledby="fix-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <h2 id="fix-h" class="pb-h">How I fix it.</h2>
+    <ol class="legs-list">
+      <li><h3>Push decisions down</h3><p>Define what others can own, with the guardrails that make it safe.</p></li>
+      <li><h3>Build the leadership layer</h3><p>Coach and equip the team to carry weight you currently hold alone.</p></li>
+      <li><h3>Free you to lead</h3><p>Reclaim your time for the few decisions only the CEO should make.</p></li>
+    </ol>
+    <p class="pb-next"><a class="btn btn--line" href="service-ceo-coaching.html">CEO coaching <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></p>
   </div>
 </section>
 
-<section style="background:#E5642A;color:#15140F;padding:78px 0;position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.06) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1000px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(24px);display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:space-between">
-      <h2 style="font:800 clamp(26px,3.6vw,48px)/1 'Archivo';letter-spacing:-.03em;margin:0;max-width:20ch">Become a CEO your business can run without.</h2>
-      <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="contact.html" style="font:700 14px/1 'Archivo';color:#ECE9E0;background:#15140F;padding:18px 28px;text-decoration:none">BOOK A CALL</a><a href="service-ceo-coaching.html" style="font:700 14px/1 'Archivo';color:#15140F;border:2px solid #15140F;padding:16px 26px;text-decoration:none">CEO COACHING</a></div>
-    </div>
+<section class="sec sec--rule sec--sand" aria-labelledby="related-h">
+  <div class="wrap">
+    <h2 id="related-h" class="pb-h">Related problems</h2>
+    <ul class="index-list">
+      <li><a href="problem-no-accountability.html"><h3>No accountability</h3><p>Things slip, owners are fuzzy, and follow-through depends on you chasing.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="problem-ceo-blind-spots.html"><h3>CEO blind spots</h3><p>Something&rsquo;s off but you can&rsquo;t see it from inside, and no one will say.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="problem-scaling-chaos.html"><h3>Scaling chaos</h3><p>Revenue&rsquo;s up but execution is unraveling and nothing&rsquo;s under control.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+    </ul>
+    <p class="pb-next"><a class="textlink" href="problems.html">All problems</a></p>
   </div>
 </section>
-<footer style="background:#15140F;color:#a7a299;padding:48px 0 30px;border-top:1px solid rgba(236,233,224,.12)">
-  <div style="max-width:1000px;margin:0 auto;padding:0 32px">
-    <div style="display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:flex-start;border-bottom:1px solid rgba(236,233,224,.16);padding-bottom:28px">
-      <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none"><span style="position:relative;width:28px;height:28px;background:#E5642A;flex:none;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:14px;height:14px;background:#15140F"></span></span><span style="font:800 16px/1 'Archivo';color:#ECE9E0;letter-spacing:-.01em">C&#8209;Level ADVISING</span></a>
-      <div style="display:flex;gap:44px;flex-wrap:wrap">
-        <div style="display:flex;flex-direction:column;gap:0px"><span style="font:600 11px/1 'JetBrains Mono';color:#848177;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px">Explore</span><a href="problems.html" style="font:500 13px/24px system-ui;color:#a7a299;text-decoration:none">Problems</a><a href="services.html" style="font:500 13px/24px system-ui;color:#a7a299;text-decoration:none">Services</a><a href="case-studies.html" style="font:500 13px/24px system-ui;color:#a7a299;text-decoration:none">Case Studies</a></div>
-        <div style="display:flex;flex-direction:column;gap:0px"><span style="font:600 11px/1 'JetBrains Mono';color:#848177;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px">Contact</span><a href="mailto:scott@c-leveladvising.com" style="font:500 13px/24px system-ui;color:#a7a299;text-decoration:none">scott@c-leveladvising.com</a><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener" style="font:500 13px/24px system-ui;color:#a7a299;text-decoration:none">LinkedIn</a></div>
+
+<section class="call" aria-labelledby="call-h">
+  <div class="wrap">
+    <h2 id="call-h">Become a CEO your business can run without.</h2>
+    <div>
+      <p>Thirty minutes, no deck, fully confidential. Tell me what still routes through you and I&rsquo;ll tell you honestly whether I can help.</p>
+      <div class="call__acts">
+        <a class="btn btn--white" href="contact.html" data-where="call-band">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
       </div>
+      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band">scott@c-leveladvising.com</a></p>
     </div>
-    <div style="font:500 11px/1 'JetBrains Mono';color:#848177;margin-top:22px">&copy; <span data-year>2026</span> C&#8209;LEVEL ADVISING &middot; SCOTT GORDON</div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="mark" href="index.html"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+        <p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p>
+      </div>
+      <div class="foot__col"><h2>Services</h2><ul>
+        <li><a href="service-fractional-coo.html">Fractional COO</a></li>
+        <li><a href="service-ceo-coaching.html">CEO coaching</a></li>
+        <li><a href="service-safe-ai-launch.html">Safe AI launch</a></li>
+        <li><a href="service-dashboards-tools.html">Dashboards and tools</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Explore</h2><ul>
+        <li><a href="approach.html">Approach</a></li>
+        <li><a href="problems.html">Problems I fix</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="ai.html">AI virtual employees</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Tools</h2><ul>
+        <li><a href="roi-calculator.html">ROI calculator</a></li>
+        <li><a href="sample-dashboard.html">Sample dashboard</a></li>
+        <li><a href="ai-launch-checklist.html">Safe AI checklist</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Contact</h2><ul>
+        <li><a href="contact.html">Book a call</a></li>
+        <li><a href="mailto:scott@c-leveladvising.com">scott@c-leveladvising.com</a></li>
+        <li><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="about.html">About Scott</a></li>
+      </ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
   </div>
 </footer>
-</x-dc>
-<script type="text/x-dc" data-dc-script>
-class Component extends DCLogic {
-  componentDidMount(){
-    var els=Array.prototype.slice.call(document.querySelectorAll('.rv'));
-    var shown=new WeakSet(); var self=this;
-    var tween=function(el,delay){ var dur=700,t0=null;
-      var step=function(ts){ if(t0===null)t0=ts; var e2=ts-t0; if(e2<delay){requestAnimationFrame(step);return;} var p=Math.min(1,(e2-delay)/dur); var e=1-Math.pow(1-p,3); el.style.opacity=String(e); el.style.transform='translateY('+(24*(1-e))+'px)'; if(p<1)requestAnimationFrame(step); else{el.style.opacity='1';el.style.transform='none';} }; requestAnimationFrame(step); };
-    var show=function(el){ if(shown.has(el))return; shown.add(el); var d=(parseFloat(getComputedStyle(el).transitionDelay)||0)*1000; el.style.setProperty('transition','none','important'); tween(el,d); };
-    var reveal=function(){ var vh=window.innerHeight; els.forEach(function(el){ if(shown.has(el))return; var r=el.getBoundingClientRect(); if(r.top<vh*0.92&&r.bottom>0)show(el); }); };
-    this._reveal=reveal; requestAnimationFrame(function(){requestAnimationFrame(reveal);});
-    window.addEventListener('scroll',reveal,{passive:true}); window.addEventListener('resize',reveal); document.addEventListener('scroll',reveal,{passive:true,capture:true});
-    var n=0; this._iv=setInterval(function(){reveal(); if(++n>60)clearInterval(self._iv);},130);
-    this._safety=setTimeout(function(){var vh=window.innerHeight;els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<vh&&r.bottom>0){e.style.setProperty('transition','none','important');e.style.opacity='1';e.style.transform='none';}});},1400);
-    document.addEventListener('visibilitychange',function(){if(!document.hidden)reveal();});
-    document.querySelectorAll('[data-year]').forEach(function(y){y.textContent=new Date().getFullYear();});
-    var logo=document.querySelector('[data-logo]');
-    if(logo){ var bars=Array.prototype.slice.call(logo.querySelectorAll('[data-bar]')); var base=[7,12,18]; var hov=false,lr=null;
-      var anim=function(now){ bars.forEach(function(b,i){ b.style.height=(base[i]+(hov?4+5*Math.abs(Math.sin(now/180+i*1.3)):0))+'px'; }); if(hov||bars.some(function(b,i){return Math.abs(parseFloat(b.style.height)-base[i])>0.4;}))lr=requestAnimationFrame(anim); else {bars.forEach(function(b,i){b.style.height=base[i]+'px';});lr=null;} };
-      logo.addEventListener('mouseenter',function(){hov=true;if(!lr)lr=requestAnimationFrame(anim);}); logo.addEventListener('mouseleave',function(){hov=false;}); this._lr=function(){lr&&cancelAnimationFrame(lr);};
-    }
-  }
-  componentWillUnmount(){ if(this._iv)clearInterval(this._iv); if(this._safety)clearTimeout(this._safety); if(this._lr)this._lr();
-    if(this._reveal){window.removeEventListener('scroll',this._reveal);window.removeEventListener('resize',this._reveal);document.removeEventListener('scroll',this._reveal,true);} }
-}
-</script>
-</body></html>
+</body>
+</html>

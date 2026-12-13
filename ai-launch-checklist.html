@@ -23,129 +23,226 @@
 <meta property="og:url" content="https://www.c-leveladvising.com/ai-launch-checklist.html">
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"AI","item":"https://www.c-leveladvising.com/ai.html"},{"@type":"ListItem","position":3,"name":"The Safe AI Launch Checklist","item":"https://www.c-leveladvising.com/ai-launch-checklist.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-::selection{background:#E5642A;color:#ECE9E0}
-.fld{width:100%;font:500 14px/1.3 system-ui;color:#15140F;background:#ECE9E0;border:2px solid #15140F;padding:14px 14px;outline:none}
-.fld:focus{border-color:#E5642A}
-@media(max-width:900px){.g2{grid-template-columns:1fr!important}}
+.ckl-gets{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px;max-width:56ch}
+.ckl-gets li{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:1.0625rem;line-height:1.5}
+.ckl-card .checklist__title{margin:0}
+.ckl-card .field{margin-bottom:14px}
+.ckl-send{width:100%;justify-content:center;margin-top:6px}
+.ckl-send[disabled]{opacity:.7;cursor:progress}
+.ckl-fine{margin:12px 0 0;font-size:.9375rem;line-height:1.45;color:var(--ink-3)}
+.ckl-msg{margin:0}
+.ckl-msg:not(:empty){margin-top:14px}
+.ckl-msg a{color:inherit}
+.ckl #ck-h:focus{outline:none}
+.ckl__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:2px solid var(--ink);background:var(--card)}
+.ckl__grp{padding:24px 26px 26px;border-bottom:1px solid var(--rule-strong)}
+.ckl__grp:nth-child(odd){border-right:1px solid var(--rule-strong)}
+.ckl__grp:nth-last-child(-n+2){border-bottom:0}
+.ckl__grp h3{margin:0 0 16px}
+.ckl__list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ckl__list--1{counter-reset:ck 0}.ckl__list--4{counter-reset:ck 3}.ckl__list--7{counter-reset:ck 6}.ckl__list--10{counter-reset:ck 9}
+.ckl__list li{position:relative;padding-left:46px;color:var(--ink-2);font-size:1.0625rem;line-height:1.55}
+.ckl__list li::before{counter-increment:ck;content:counter(ck);position:absolute;left:0;top:1px;display:grid;place-items:center;width:30px;height:30px;border:2px solid var(--ink);font:800 1rem/1 var(--display);color:var(--ink)}
+.ckl__list b{color:var(--ink);font-weight:700}
+@media (max-width:760px){.ckl__grid{grid-template-columns:1fr}.ckl__grp:nth-child(odd){border-right:0}.ckl__grp:nth-last-child(2){border-bottom:1px solid var(--rule-strong)}.ckl__grp{padding:20px 18px 22px}}
+@media print{.ckl-card,.ckl-more{display:none}.ckl{padding:24px 0}}
+.ckl[hidden] + .ckl-more{border-top:0}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"AI","item":"https://www.c-leveladvising.com/ai.html"},{"@type":"ListItem","position":3,"name":"The Safe AI Launch Checklist","item":"https://www.c-leveladvising.com/ai-launch-checklist.html"}]}</script>
+<script src="site.js" defer></script>
 </head>
 <body>
-<header style="border-bottom:2px solid #15140F">
-  <div style="max-width:1080px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;justify-content:space-between">
-    <a href="index.html" style="display:flex;align-items:center;gap:11px;text-decoration:none">
-      <span style="position:relative;width:32px;height:32px;background:#15140F;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#E5642A"></span></span>
-      <span style="display:flex;flex-direction:column"><span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em;color:#15140F">C&#8209;Level</span><span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#2c2a24;margin-top:4px">ADVISING</span></span>
-    </a>
-    <a href="contact.html" style="font:700 12px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:12px 18px;text-decoration:none">BOOK A CALL</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="site-head__row">
+    <a class="mark" href="index.html" aria-label="C-Level Advising, home"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="approach.html">Approach</a>
+      <a href="services.html">Services</a>
+      <a href="problems.html">Problems</a>
+      <a href="ai.html">AI</a>
+      <a href="case-studies.html">Case studies</a>
+      <a href="insights.html">Insights</a>
+    </nav>
+    <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
-<section style="position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div class="g2" style="position:relative;max-width:1080px;margin:0 auto;padding:64px 32px 72px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start">
+<main id="main">
+<section class="page-head ckl-head" aria-labelledby="page-h">
+  <div class="wrap page-head__grid">
     <div>
-      <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.06em">FREE DOWNLOAD</span>
-      <h1 style="font:800 clamp(34px,5vw,64px)/.95 'Archivo',sans-serif;letter-spacing:-.035em;margin:18px 0 20px">The Safe AI Launch Checklist</h1>
-      <p style="font:400 17px/1.6 system-ui;color:#3a382f;max-width:52ch;margin:0 0 26px">The 12 checks I run before any company turns AI loose on real work. Covers data integrity, guardrails, user enablement, and rollout order — the things that separate a safe launch from an expensive mess.</p>
-      <div style="display:flex;flex-direction:column;gap:10px;font:500 14px/1.5 system-ui;color:#3a382f">
-        <div style="display:flex;gap:10px"><span style="color:#B0431A;font-weight:700">&#10003;</span>What to lock down before anyone touches a prompt</div>
-        <div style="display:flex;gap:10px"><span style="color:#B0431A;font-weight:700">&#10003;</span>The 4 questions that decide if your data is AI-ready</div>
-        <div style="display:flex;gap:10px"><span style="color:#B0431A;font-weight:700">&#10003;</span>Which workflow to automate first (and which never to)</div>
-      </div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="ai.html">AI</a></li><li>Safe AI launch checklist</li></ol>
+      <h1 id="page-h">The Safe AI Launch Checklist</h1>
+      <p class="lede">The 12 checks I run before any company turns AI loose on real work. Covers data integrity, guardrails, user enablement, and rollout order: the things that separate a safe launch from an expensive mess.</p>
+      <ul class="ckl-gets" aria-label="What you get">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true" style="width:18px;height:18px;flex:none;margin-top:4px;stroke:#A3106E;stroke-width:3;fill:none"><path d="M2 8.5l4 4 8-9"/></svg>What to lock down before anyone touches a prompt</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true" style="width:18px;height:18px;flex:none;margin-top:4px;stroke:#A3106E;stroke-width:3;fill:none"><path d="M2 8.5l4 4 8-9"/></svg>The 4 questions that decide if your data is AI-ready</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true" style="width:18px;height:18px;flex:none;margin-top:4px;stroke:#A3106E;stroke-width:3;fill:none"><path d="M2 8.5l4 4 8-9"/></svg>Which workflow to automate first (and which never to)</li>
+      </ul>
     </div>
-
-    <div id="gate" style="border:2px solid #15140F;background:#15140F;color:#ECE9E0;padding:32px 28px">
-      <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:20px">GET THE CHECKLIST</div>
-      <form id="leadForm" action="https://formspree.io/f/maejoyqr" method="POST" style="display:flex;flex-direction:column;gap:12px">
-        <input class="fld" type="text" name="name" placeholder="Your name" required>
-        <input class="fld" type="email" name="email" placeholder="Work email" required>
-        <input class="fld" type="text" name="company" placeholder="Company (optional)">
-        <input type="hidden" name="_subject" value="Checklist download — new lead">
-        <button type="submit" style="font:700 15px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;border:none;padding:18px;cursor:pointer">SEND ME THE CHECKLIST</button>
-        <div style="font:400 11px/1.5 'JetBrains Mono',monospace;color:#858074">No spam. One useful email, and an occasional note worth reading.</div>
-        <div id="formErr" style="display:none;font:500 12px/1.5 system-ui;color:#e0846a"></div>
-      </form>
+    <div class="bookcard ckl-card" id="gate">
+      <div class="checklist__top"><h2 class="checklist__title" id="get-h">Get the checklist</h2><span class="lbl">Free</span></div>
+      <div class="bookcard__body">
+        <form id="leadForm" action="https://formspree.io/f/maejoyqr" method="POST" aria-labelledby="get-h">
+          <div class="field"><label for="ck-name">Your name</label><input id="ck-name" type="text" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="ck-email">Work email</label><input id="ck-email" type="email" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="ck-company">Company (optional)</label><input id="ck-company" type="text" name="company" autocomplete="organization"></div>
+          <input type="hidden" name="_subject" value="Checklist download — new lead">
+          <button class="btn btn--go ckl-send" type="submit">Send me the checklist <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></button>
+          <p class="ckl-fine">No spam. One useful email, and an occasional note worth reading.</p>
+        </form>
+        <p class="form-msg ckl-msg" id="formMsg" aria-live="polite"></p>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="checklist" style="display:none;background:#15140F;color:#ECE9E0;padding:80px 0">
-  <div style="max-width:1080px;margin:0 auto;padding:0 32px">
-    <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #ECE9E0;padding-bottom:16px;margin-bottom:0">
-      <h2 style="font:800 clamp(26px,3.4vw,42px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:0">The 12 checks</h2>
-      <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.05em">YOURS &middot; PRINT THIS PAGE</span>
+<section class="sec ckl" id="checklist" aria-labelledby="ck-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="ck-h" tabindex="-1">The 12 checks.</h2>
+      <p>Yours to keep. Print this page.</p>
     </div>
-    <div class="g2" style="display:grid;grid-template-columns:1fr 1fr">
-      <div style="padding:30px 28px 30px 0;border-right:2px solid rgba(236,233,224,.2);border-bottom:2px solid rgba(236,233,224,.2)">
-        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">BEFORE ANYTHING · DATA</div>
-        <ol style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
-          <li><b style="color:#ECE9E0">One source of truth exists.</b> If two systems disagree on a number, fix that first. AI amplifies bad data.</li>
-          <li><b style="color:#ECE9E0">You know where sensitive data lives.</b> Client records, payroll, contracts — mapped before any tool touches them.</li>
-          <li><b style="color:#ECE9E0">Access is scoped.</b> The AI sees only what the task requires, never the whole drive.</li>
+    <div class="ckl__grid">
+      <div class="ckl__grp">
+        <h3>Before anything: data</h3>
+        <ol class="ckl__list ckl__list--1">
+          <li><b>One source of truth exists.</b> If two systems disagree on a number, fix that first. AI amplifies bad data.</li>
+          <li><b>You know where sensitive data lives.</b> Client records, payroll, contracts: mapped before any tool touches them.</li>
+          <li><b>Access is scoped.</b> The AI sees only what the task requires, never the whole drive.</li>
         </ol>
       </div>
-      <div style="padding:30px 0 30px 28px;border-bottom:2px solid rgba(236,233,224,.2)">
-        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">GUARDRAILS</div>
-        <ol start="4" style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
-          <li><b style="color:#ECE9E0">A written usage policy.</b> One page: what's allowed, what's never allowed, who to ask.</li>
-          <li><b style="color:#ECE9E0">Human sign-off on anything outbound.</b> Nothing AI-drafted reaches a client unreviewed, until trust is earned per-workflow.</li>
-          <li><b style="color:#ECE9E0">A kill switch.</b> Someone owns turning any automation off in under a minute.</li>
+      <div class="ckl__grp">
+        <h3>Guardrails</h3>
+        <ol class="ckl__list ckl__list--4" start="4">
+          <li><b>A written usage policy.</b> One page: what&rsquo;s allowed, what&rsquo;s never allowed, who to ask.</li>
+          <li><b>Human sign-off on anything outbound.</b> Nothing AI-drafted reaches a client unreviewed, until trust is earned per-workflow.</li>
+          <li><b>A kill switch.</b> Someone owns turning any automation off in under a minute.</li>
         </ol>
       </div>
-      <div style="padding:30px 28px 30px 0;border-right:2px solid rgba(236,233,224,.2);border-bottom:2px solid rgba(236,233,224,.2)">
-        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">PEOPLE</div>
-        <ol start="7" style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
-          <li><b style="color:#ECE9E0">Users are trained on failure modes,</b> not just features — hallucination, stale data, confident nonsense.</li>
-          <li><b style="color:#ECE9E0">Someone owns AI.</b> A named person accountable for usage, spend, and outcomes. Not a committee.</li>
-          <li><b style="color:#ECE9E0">The team knows why.</b> "This removes your busywork" lands; silent rollouts breed fear and shadow usage.</li>
+      <div class="ckl__grp">
+        <h3>People</h3>
+        <ol class="ckl__list ckl__list--7" start="7">
+          <li><b>Users are trained on failure modes,</b> not just features: hallucination, stale data, confident nonsense.</li>
+          <li><b>Someone owns AI.</b> A named person accountable for usage, spend, and outcomes. Not a committee.</li>
+          <li><b>The team knows why.</b> &ldquo;This removes your busywork&rdquo; lands; silent rollouts breed fear and shadow usage.</li>
         </ol>
       </div>
-      <div style="padding:30px 0 30px 28px;border-bottom:2px solid rgba(236,233,224,.2)">
-        <div style="font:700 11px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.1em;margin-bottom:18px">ROLLOUT ORDER</div>
-        <ol start="10" style="font:400 14.5px/1.7 system-ui;color:#c9c4b6;margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px">
-          <li><b style="color:#ECE9E0">Start internal, low-stakes, high-volume.</b> Reporting, reconciliation, drafting. Never customer-facing first.</li>
-          <li><b style="color:#ECE9E0">Measure before and after.</b> Hours saved, error rates, cycle time — or you'll never know if it worked.</li>
-          <li><b style="color:#ECE9E0">Expand only on evidence.</b> Each new workflow earns its automation with data from the last one.</li>
+      <div class="ckl__grp">
+        <h3>Rollout order</h3>
+        <ol class="ckl__list ckl__list--10" start="10">
+          <li><b>Start internal, low-stakes, high-volume.</b> Reporting, reconciliation, drafting. Never customer-facing first.</li>
+          <li><b>Measure before and after.</b> Hours saved, error rates, cycle time, or you&rsquo;ll never know if it worked.</li>
+          <li><b>Expand only on evidence.</b> Each new workflow earns its automation with data from the last one.</li>
         </ol>
       </div>
-    </div>
-    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-top:32px">
-      <div style="font:700 clamp(18px,2.2vw,26px)/1.25 'Archivo',sans-serif;max-width:36ch">Want this done for you, with someone accountable for the result?</div>
-      <a href="contact.html" style="font:700 14px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;padding:17px 26px;text-decoration:none;flex:none">BOOK A CALL</a>
     </div>
   </div>
 </section>
 
-<footer style="background:#15140F;color:#848177;padding:22px 0;border-top:1px solid rgba(236,233,224,.12)">
-  <div style="max-width:1080px;margin:0 auto;padding:0 32px;font:500 11px/1 'JetBrains Mono',monospace">&copy; 2026 C&#8209;LEVEL ADVISING &middot; SCOTT GORDON</div>
+<section class="sec sec--rule sec--sand ckl-more" aria-labelledby="more-h">
+  <div class="wrap">
+    <h2 id="more-h" style="margin-bottom:28px">Launching AI the safe way</h2>
+    <ul class="index-list">
+      <li><a href="service-safe-ai-launch.html"><h3>Safe AI launch and oversight</h3><p>Adopt AI the right way: enable your team, protect the business, keep your data clean, and oversee safe, responsible use from pilot to production.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="ai-safe-ai-adoption.html"><h3>How to launch AI safely in your business</h3><p>Most AI initiatives fail on the rollout, not the technology: bad data, no oversight, exposed risk, no adoption.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="case-ai-rollout-services-firm.html"><h3>A safe AI rollout at a services firm</h3><p>The firm knew it needed AI but worried about data exposure and wasted spend. Pilots stalled and nothing reached production.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="call" aria-labelledby="call-h">
+  <div class="wrap">
+    <h2 id="call-h">Want this done for you?</h2>
+    <div>
+      <p>With someone accountable for the result. Thirty minutes, no deck, fully confidential. Tell me where you&rsquo;re stuck and I&rsquo;ll tell you honestly whether I can help.</p>
+      <div class="call__acts">
+        <a class="btn btn--white" href="contact.html" data-where="call-band">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+      </div>
+      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band">scott@c-leveladvising.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="mark" href="index.html"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+        <p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p>
+      </div>
+      <div class="foot__col"><h2>Services</h2><ul>
+        <li><a href="service-fractional-coo.html">Fractional COO</a></li>
+        <li><a href="service-ceo-coaching.html">CEO coaching</a></li>
+        <li><a href="service-safe-ai-launch.html">Safe AI launch</a></li>
+        <li><a href="service-dashboards-tools.html">Dashboards and tools</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Explore</h2><ul>
+        <li><a href="approach.html">Approach</a></li>
+        <li><a href="problems.html">Problems I fix</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="ai.html">AI virtual employees</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Tools</h2><ul>
+        <li><a href="roi-calculator.html">ROI calculator</a></li>
+        <li><a href="sample-dashboard.html">Sample dashboard</a></li>
+        <li><a href="ai-launch-checklist.html">Safe AI checklist</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Contact</h2><ul>
+        <li><a href="contact.html">Book a call</a></li>
+        <li><a href="mailto:scott@c-leveladvising.com">scott@c-leveladvising.com</a></li>
+        <li><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="about.html">About Scott</a></li>
+      </ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
+  </div>
 </footer>
-
 <script>
+/* Safe AI checklist: send the Formspree form without leaving the page, then show the 12 checks.
+   Without JS (or without fetch) the form posts normally and the checks stay visible. */
 (function(){
-  var form=document.getElementById('leadForm');
+  'use strict';
+  var form=document.getElementById('leadForm'),list=document.getElementById('checklist'),msg=document.getElementById('formMsg');
+  if(!form||!list||!msg||!window.fetch||!window.FormData)return;
+  var KEY='cla_checklist',unlocked=false;
+  try{unlocked=localStorage.getItem(KEY)==='1';}catch(e){}
+  if(!unlocked)list.hidden=true;
+  var btn=form.querySelector('button[type="submit"]'),label=btn.innerHTML;
+
   form.addEventListener('submit',function(e){
     e.preventDefault();
-    var btn=form.querySelector('button');btn.textContent='SENDING\u2026';btn.disabled=true;
-    // Until a real Formspree form ID replaces YOUR_FORM_ID in the form's action, skip sending and just show the checklist.
-    var configured=form.action.indexOf('YOUR_FORM_ID')===-1;
-    (configured?fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
-      .then(function(r){return r.ok?r:Promise.reject(r);}):Promise.resolve())
+    btn.disabled=true;btn.textContent='Sending…';
+    msg.className='form-msg ckl-msg';msg.textContent='';
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);})
       .then(function(){
-        document.getElementById('gate').innerHTML='<div style="font:700 11px/1 JetBrains Mono,monospace;color:#39c46a;letter-spacing:.1em;margin-bottom:16px">&#10003; YOU\u2019RE IN</div><div style="font:800 22px/1.2 Archivo,sans-serif;margin-bottom:10px">The checklist is below.</div><div style="font:400 14px/1.6 system-ui;color:#a7a299">Print it or bookmark this page.</div>';
-        var cl=document.getElementById('checklist');cl.style.display='block';
-        cl.scrollIntoView===undefined||window.scrollTo({top:cl.offsetTop-20,behavior:'smooth'});
+        try{localStorage.setItem(KEY,'1');}catch(e){}
+        form.hidden=true;
+        msg.className='form-msg ckl-msg is-ok';
+        msg.innerHTML='You&rsquo;re in. The checklist is below: print it or bookmark this page. <a href="#checklist">Go to the checklist</a>';
+        list.hidden=false;
+        if(window.claTrack)window.claTrack('checklist_submit',{});
+        var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        list.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+        var h=document.getElementById('ck-h');if(h)h.focus({preventScroll:true});
       })
       .catch(function(){
-        btn.textContent='SEND ME THE CHECKLIST';btn.disabled=false;
-        var err=document.getElementById('formErr');err.style.display='block';
-        err.textContent='Hmm, that didn\u2019t go through. Email scott@c-leveladvising.com and I\u2019ll send it directly.';
+        btn.disabled=false;btn.innerHTML=label;
+        msg.className='form-msg ckl-msg is-err';
+        msg.innerHTML='That didn&rsquo;t send. Email <a href="mailto:scott@c-leveladvising.com?subject=Safe%20AI%20Launch%20Checklist">scott@c-leveladvising.com</a> instead and I&rsquo;ll send the checklist directly.';
       });
   });
 })();

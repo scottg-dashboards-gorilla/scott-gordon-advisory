@@ -13,294 +13,325 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Virtual Employees &amp; Safe AI Adoption | C-Level Advising</title>
-<meta name="description" content="AI virtual employees run defined workflows around the clock at a fraction of the cost of headcount. We deploy them safely and oversee how they work.">
+<meta name="description" content="AI virtual employees run defined workflows around the clock at a fraction of the cost of headcount. I deploy them safely and oversee how they work.">
 <link rel="canonical" href="https://www.c-leveladvising.com/ai.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="C-Level Advising">
 <meta property="og:title" content="AI Virtual Employees &amp; Safe AI Adoption | C-Level Advising">
-<meta property="og:description" content="AI virtual employees run defined workflows around the clock at a fraction of the cost of headcount. We deploy them safely and oversee how they work.">
+<meta property="og:description" content="AI virtual employees run defined workflows around the clock at a fraction of the cost of headcount. I deploy them safely and oversee how they work.">
 <meta property="og:url" content="https://www.c-leveladvising.com/ai.html">
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"AI employees that never clock out","item":"https://www.c-leveladvising.com/ai.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an AI virtual employee?","acceptedAnswer":{"@type":"Answer","text":"An AI agent that owns a defined job, such as invoice reconciliation, AR follow-up, report preparation, or account monitoring. It runs around the clock, is supervised by your team, and costs a fraction of traditional headcount."}},{"@type":"Question","name":"Is it safe to give AI access to our data?","acceptedAnswer":{"@type":"Answer","text":"Yes, when it is scoped properly. Access is limited to what the task requires, anything outbound gets human sign-off, and every automation has a kill switch. That deployment discipline is the core of the service."}},{"@type":"Question","name":"What does an AI virtual employee cost?","acceptedAnswer":{"@type":"Answer","text":"Typically about one fifth of the equivalent labor cost, including deployment, oversight, and running costs. The ROI calculator on this site gives an estimate based on your numbers."}},{"@type":"Question","name":"Where should a company start with AI?","acceptedAnswer":{"@type":"Answer","text":"Internal, low-stakes, high-volume work: reporting, reconciliation, and drafting. Prove it there, measure the result, then expand. Never customer-facing first."}}]}</script>
-<script src="./support.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#ECE9E0;color:#15140F;font-family:system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:#E5642A;color:#ECE9E0}
-a{color:inherit}
-@keyframes pivotLoop{0%,8%{transform:rotate(0)}16%,24%{transform:rotate(90deg)}32%,40%{transform:rotate(180deg)}48%,56%{transform:rotate(270deg)}64%,100%{transform:rotate(360deg)}}
-</style>
-<link rel="stylesheet" href="responsive.css">
-</helmet>
+/* ai.html only */
+.ai-acts{margin:30px 0 0}
+.ai-factnote{margin:12px 0 0;font-size:.9375rem;line-height:1.45;color:var(--ink-3)}
+.ai-factnote .textlink{font-size:.9375rem}
+.ai-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-<!-- ================= NAV ================= -->
-<header style="position:sticky;top:0;z-index:90;background:rgba(236,233,224,.9);backdrop-filter:blur(10px);border-bottom:2px solid #15140F">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;height:66px;display:flex;align-items:center;gap:22px">
-    <a href="index.html" style="display:flex;align-items:center;gap:11px;text-decoration:none">
-      <span style="position:relative;width:32px;height:32px;background:#15140F;flex:none;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:16px;height:16px;background:#E5642A"></span></span>
-      <span style="display:flex;flex-direction:column">
-        <span style="font:800 15px/1 'Archivo',sans-serif;letter-spacing:-.01em;color:#15140F">C&#8209;Level</span>
-        <span style="font:700 8.5px/1 'JetBrains Mono',monospace;letter-spacing:.3em;color:#2c2a24;margin-top:4px">ADVISING</span>
-      </span>
-    </a>
-    <span style="width:1px;height:18px;background:#15140F;opacity:.25"></span>
-    <span style="font:600 11px/1.3 'JetBrains Mono',monospace;color:#6b6759;letter-spacing:.08em;text-transform:uppercase">Scott Gordon<br>Fractional COO · AI</span>
-    <nav style="margin-left:auto;display:flex;gap:20px;align-items:center">
-      <a href="index.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Home</a>
-      <a href="about.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">About</a>
-      <a href="approach.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Approach</a>
-      <a href="services.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Services</a>
-      <a href="problems.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Problems</a>
-      <a href="ai.html" style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;text-decoration:none;letter-spacing:.04em;text-transform:uppercase;border-bottom:2px solid #E5642A;padding-bottom:3px">AI</a>
-      <a href="case-studies.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Case Studies</a>
-      <a href="insights.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#15140F;text-decoration:none;letter-spacing:.04em;text-transform:uppercase">Insights</a>
-      <a href="contact.html" style="font:700 12px/1 'Archivo',sans-serif;color:#ECE9E0;background:#15140F;padding:12px 18px;text-decoration:none;letter-spacing:.02em;transition:background .15s" style-hover="background:#E5642A">BOOK A CALL</a>
+/* comparison table */
+.ai-cmp__bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:0 0 16px}
+.ai-cmp__bar[hidden]{display:none}
+.ai-seg{display:flex;border:2px solid var(--ink)}
+.ai-seg button{min-height:44px;padding:0 16px;border:0;background:var(--card);font:700 1rem/1 var(--display);letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+.ai-seg button+button{border-left:2px solid var(--ink)}
+.ai-seg button:hover{color:var(--magenta)}
+.ai-seg button[aria-pressed="true"]{background:var(--magenta);color:#fff}
+.ai-cmp{width:100%;border-collapse:collapse;border:2px solid var(--ink);background:var(--card)}
+.ai-cmp th,.ai-cmp td{padding:16px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule-strong)}
+.ai-cmp thead th{font:700 1.375rem/1.05 var(--display);text-transform:uppercase;letter-spacing:.02em;border-bottom:2px solid var(--ink);background:var(--paper);transition:background .2s var(--ease),color .2s var(--ease)}
+.ai-cmp thead th:first-child{font:600 .8125rem/1.2 var(--display);letter-spacing:.07em;color:var(--ink-3);vertical-align:bottom}
+.ai-cmp tbody th{font-weight:600;width:30%}
+.ai-cmp td{color:var(--ink-2);width:35%;transition:background .2s var(--ease)}
+.ai-cmp tbody tr:last-child > *{border-bottom:0}
+.ai-cmp .c-h,.ai-cmp .c-a{border-left:2px solid var(--ink)}
+.ai-cmp[data-focus="ai"] td.c-a,.ai-cmp[data-focus="human"] td.c-h{background:var(--magenta-tint);color:var(--ink);font-weight:500}
+.ai-cmp[data-focus="ai"] thead .c-a,.ai-cmp[data-focus="human"] thead .c-h{background:var(--magenta);color:#fff}
+.ai-note{margin:16px 0 0;max-width:62ch;color:var(--ink-2)}
+@media (max-width:640px){
+  .ai-cmp thead{display:none}
+  .ai-cmp,.ai-cmp tbody,.ai-cmp tr,.ai-cmp th,.ai-cmp td{display:block;width:100%!important}
+  .ai-cmp tbody tr{padding:14px 16px 16px;border-bottom:1px solid var(--rule-strong)}
+  .ai-cmp tbody tr:last-child{border-bottom:0}
+  .ai-cmp tbody th{padding:0 0 8px;border:0;font:700 1.25rem/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+  .ai-cmp td{padding:6px 10px;border:0!important}
+  .ai-cmp td::before{content:attr(data-label);display:block;font:600 .8125rem/1.2 var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin-bottom:2px}
+}
+
+/* full scope: numbered ruled rows */
+.ai-scope{list-style:none;margin:0;padding:0;counter-reset:scope;border:2px solid var(--ink);background:var(--card)}
+.ai-scope > li{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,2fr);gap:8px 28px;align-items:baseline;padding:20px 22px;border-bottom:1px solid var(--rule-strong)}
+.ai-scope > li:last-child{border-bottom:0}
+.ai-scope > li::before{counter-increment:scope;content:counter(scope,decimal-leading-zero);font:800 1.125rem/1 var(--display);color:var(--magenta)}
+.ai-scope p{margin:0;color:var(--ink-2)}
+.ai-scope > li.is-top{background:var(--ink);color:var(--paper)}
+.ai-scope > li.is-top::before{color:#F08CCB}
+.ai-scope > li.is-top p{color:rgba(243,245,241,.85)}
+.ai-tag{display:inline-block;margin-left:6px;padding:5px 8px 4px;background:var(--magenta);color:#fff;font:700 .875rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:1px}
+@media (max-width:760px){.ai-scope > li{grid-template-columns:36px minmax(0,1fr)}.ai-scope p{grid-column:2}}
+
+/* roles on the dark section */
+.ai-roles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid rgba(243,245,241,.55)}
+.ai-roles > li{padding:24px 24px 28px;border-right:1px solid rgba(243,245,241,.25);border-bottom:1px solid rgba(243,245,241,.25)}
+.ai-roles > li:nth-child(3n){border-right:0}
+.ai-roles > li:nth-last-child(-n+3){border-bottom:0}
+.ai-roles h3{color:#fff;margin:0 0 10px}
+.ai-roles p{margin:0;color:rgba(243,245,241,.8);font-size:1rem}
+@media (max-width:900px){
+  .ai-roles{grid-template-columns:1fr 1fr}
+  .ai-roles > li{border-right:1px solid rgba(243,245,241,.25)!important;border-bottom:1px solid rgba(243,245,241,.25)!important}
+  .ai-roles > li:nth-child(2n){border-right:0!important}
+  .ai-roles > li:nth-last-child(-n+2){border-bottom:0!important}
+}
+@media (max-width:560px){
+  .ai-roles{grid-template-columns:1fr}
+  .ai-roles > li{border-right:0!important;border-bottom:1px solid rgba(243,245,241,.25)!important}
+  .ai-roles > li:last-child{border-bottom:0!important}
+}
+
+/* launch links under the steps */
+.ai-more{margin-top:clamp(36px,4vw,56px)}
+
+/* FAQ */
+.ai-faq{border-top:2px solid var(--ink)}
+.ai-faq details{border-bottom:1px solid var(--rule-strong)}
+.ai-faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;list-style:none;font:700 clamp(1.375rem,2vw,1.625rem)/1.15 var(--display)}
+.ai-faq summary::-webkit-details-marker{display:none}
+.ai-faq summary:hover{color:var(--magenta)}
+.ai-faq summary svg{width:20px;height:20px;flex:none;stroke:var(--magenta);stroke-width:2.6;fill:none;transition:transform .25s var(--ease)}
+.ai-faq details[open] summary .v{display:none}
+.ai-faq details p{margin:0 0 22px;max-width:64ch;color:var(--ink-2)}
+</style>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="site-head__row">
+    <a class="mark" href="index.html" aria-label="C-Level Advising, home"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="approach.html">Approach</a>
+      <a href="services.html">Services</a>
+      <a href="problems.html">Problems</a>
+      <a href="ai.html" aria-current="page">AI</a>
+      <a href="case-studies.html">Case studies</a>
+      <a href="insights.html">Insights</a>
     </nav>
+    <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
-<!-- ================= HERO ================= -->
-<section style="position:relative;overflow:hidden;background:#15140F;color:#ECE9E0">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(236,233,224,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(236,233,224,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1280px;margin:0 auto;padding:30px 32px 0">
-    <a href="index.html" style="font:600 12px/1 'JetBrains Mono',monospace;color:#a7a299;text-decoration:none;letter-spacing:.04em">← BACK TO OVERVIEW</a>
-  </div>
-  <div style="position:relative;max-width:1280px;margin:0 auto;padding:48px 32px 0">
-    <div class="rv" style="opacity:0;transform:translateY(20px);display:flex;align-items:center;gap:14px;margin-bottom:30px;flex-wrap:wrap">
-      <span style="font:700 11px/1 'JetBrains Mono',monospace;letter-spacing:.05em;color:#15140F;background:#E5642A;padding:7px 11px">AI / ALWAYS ON</span>
-      <span style="display:flex;align-items:center;gap:8px"><span data-pulse style="width:8px;height:8px;border-radius:50%;background:#39c46a"></span><span style="font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#a7a299">Running right now · 24/7</span></span>
+<main id="main">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="wrap page-head__grid">
+    <div>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li>AI</li></ol>
+      <h1 id="page-h">AI employees that never clock&nbsp;out.</h1>
+      <p class="lede">I&rsquo;ve become an expert in AI virtual employees: AI agents that run workflows around the clock at a fraction of the cost of traditional headcount. I also help businesses launch them <strong>safely</strong>, enabling users, protecting data integrity, and overseeing the whole project end to end.</p>
+      <p class="ai-acts"><a class="btn btn--go" href="contact.html" data-where="page-head">Book a call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></p>
     </div>
-    <h1 style="font:800 clamp(44px,7.6vw,112px)/.9 'Archivo',sans-serif;letter-spacing:-.045em;margin:0 0 30px">
-      <span class="rv" style="opacity:0;transform:translateY(34px);display:block">AI employees that</span>
-      <span class="rv" style="opacity:0;transform:translateY(34px);display:block"><span style="color:#E5642A">never clock out.</span></span>
-    </h1>
-    <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end;border-top:2px solid #ECE9E0;padding:28px 0 0">
-      <p class="rv" style="opacity:0;transform:translateY(20px);font:400 clamp(16px,1.55vw,20px)/1.55 system-ui;color:#a7a299;max-width:58ch;margin:0 0 40px">We've become experts in AI virtual employees — AI agents that run workflows around the clock at a fraction of the cost of traditional headcount — and in helping businesses launch them <b style="color:#ECE9E0;font-weight:700">safely</b>: enabling users, protecting data integrity, and overseeing the whole project end to end.</p>
-      <div class="rv" style="opacity:0;transform:translateY(20px);display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap;margin-bottom:40px">
-        <a href="contact.html" style="font:700 14px/1 'Archivo',sans-serif;color:#15140F;background:#E5642A;padding:17px 26px;text-decoration:none;transition:transform .12s" style-hover="transform:translateY(-2px)">BOOK A CALL</a>
-      </div>
-    </div>
-  </div>
-  <div style="position:relative;max-width:1280px;margin:0 auto;padding:0 32px 60px">
-    <div class="rv" style="opacity:0;transform:translateY(24px);display:grid;grid-template-columns:repeat(4,1fr);border:2px solid #ECE9E0">
-      <div style="padding:26px;border-right:2px solid #ECE9E0"><div style="font:800 38px/1 'Archivo';color:#E5642A">24/7</div><div style="font:600 11px/1.4 'JetBrains Mono';color:#a7a299;margin-top:8px;letter-spacing:.04em;text-transform:uppercase">Coverage, every day</div></div>
-      <div style="padding:26px;border-right:2px solid #ECE9E0"><div style="font:800 38px/1 'Archivo';color:#ECE9E0">~1/5</div><div style="font:600 11px/1.4 'JetBrains Mono';color:#a7a299;margin-top:8px;letter-spacing:.04em;text-transform:uppercase">The cost of a hire</div></div>
-      <div style="padding:26px;border-right:2px solid #ECE9E0"><div style="font:800 38px/1 'Archivo';color:#ECE9E0">0</div><div style="font:600 11px/1.4 'JetBrains Mono';color:#a7a299;margin-top:8px;letter-spacing:.04em;text-transform:uppercase">Ramp / onboarding time</div></div>
-      <div style="padding:26px"><div style="font:800 38px/1 'Archivo';color:#ECE9E0">100%</div><div style="font:600 11px/1.4 'JetBrains Mono';color:#a7a299;margin-top:8px;letter-spacing:.04em;text-transform:uppercase">Overseen &amp; accountable</div></div>
+    <div>
+      <dl class="facts">
+        <div><dt>Coverage</dt><dd>24/7, every day</dd></div>
+        <div><dt>Cost</dt><dd>~1/5 of a hire</dd></div>
+        <div><dt>Ramp and onboarding time</dt><dd>Zero</dd></div>
+        <div><dt>Overseen and accountable</dt><dd>100%</dd></div>
+      </dl>
+      <p class="ai-factnote">Cost is typical, including deployment, oversight and running costs. <a class="textlink" href="#faq-cost" data-open-faq>See the cost question below</a>.</p>
     </div>
   </div>
 </section>
 
-<!-- ================= COMPARISON (interactive) ================= -->
-<section style="background:#ECE9E0;padding:90px 0">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(20px);display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #15140F;padding-bottom:18px;margin-bottom:26px;flex-wrap:wrap;gap:14px">
-      <h2 style="font:800 clamp(26px,3.4vw,42px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:0">Headcount, reimagined</h2>
-      <div style="display:flex;border:2px solid #15140F">
-        <button data-toggle="human" style="font:700 11px/1 'JetBrains Mono';letter-spacing:.06em;padding:10px 14px;border:none;background:#ECE9E0;color:#15140F;cursor:pointer">HUMAN HIRE</button>
-        <button data-toggle="ai" style="font:700 11px/1 'JetBrains Mono';letter-spacing:.06em;padding:10px 14px;border:none;border-left:2px solid #15140F;background:#E5642A;color:#15140F;cursor:pointer">AI EMPLOYEE</button>
+<section class="sec" aria-labelledby="cmp-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="cmp-h">Headcount, reimagined.</h2>
+      <p>The same job, two ways to staff it.</p>
+    </div>
+    <div class="ai-cmp__bar" data-cmp-bar hidden>
+      <span class="lbl" id="cmp-pick">Highlight</span>
+      <div class="ai-seg" role="group" aria-labelledby="cmp-pick">
+        <button type="button" data-cmp="human" aria-pressed="false">Human hire</button>
+        <button type="button" data-cmp="ai" aria-pressed="true">AI virtual employee</button>
       </div>
     </div>
-    <div class="rv" style="opacity:0;transform:translateY(24px);border:2px solid #15140F">
-      <div style="display:grid;grid-template-columns:1.1fr 1fr 1fr">
-        <div style="padding:16px 20px;border-bottom:2px solid #15140F;font:700 11px/1 'JetBrains Mono';letter-spacing:.08em;color:#6b6759;text-transform:uppercase">Dimension</div>
-        <div data-col="human" style="padding:16px 20px;border-bottom:2px solid #15140F;border-left:2px solid #15140F;font:800 14px/1 'Archivo';transition:background .2s">Human hire</div>
-        <div data-col="ai" style="padding:16px 20px;border-bottom:2px solid #15140F;border-left:2px solid #15140F;font:800 14px/1 'Archivo';background:#E5642A;transition:background .2s">AI virtual employee</div>
-      </div>
-      <div data-rows></div>
-    </div>
-    <p class="rv" style="opacity:0;transform:translateY(16px);font:400 13px/1.6 system-ui;color:#6b6759;margin:16px 0 0;max-width:60ch">AI virtual employees don't replace your team — they take the repetitive, around-the-clock load off it, so your people do the work that actually needs a human.</p>
+    <table class="ai-cmp" data-cmp-table data-focus="ai">
+      <caption class="ai-sr">Human hire compared with an AI virtual employee</caption>
+      <thead>
+        <tr><th scope="col">Dimension</th><th scope="col" class="c-h">Human hire</th><th scope="col" class="c-a">AI virtual employee</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Coverage</th><td class="c-h" data-label="Human hire">8 hrs/day, weekdays</td><td class="c-a" data-label="AI virtual employee">24/7, every day</td></tr>
+        <tr><th scope="row">Cost</th><td class="c-h" data-label="Human hire">Full salary + benefits</td><td class="c-a" data-label="AI virtual employee">A fraction, usage-based</td></tr>
+        <tr><th scope="row">Ramp time</th><td class="c-h" data-label="Human hire">Weeks to months</td><td class="c-a" data-label="AI virtual employee">Live in minutes</td></tr>
+        <tr><th scope="row">Consistency</th><td class="c-h" data-label="Human hire">Varies by day and person</td><td class="c-a" data-label="AI virtual employee">Identical, every time</td></tr>
+        <tr><th scope="row">After-hours and weekends</th><td class="c-h" data-label="Human hire">Overtime, if at all</td><td class="c-a" data-label="AI virtual employee">Always on</td></tr>
+        <tr><th scope="row">Scaling up</th><td class="c-h" data-label="Human hire">Recruit, interview, hire</td><td class="c-a" data-label="AI virtual employee">Clone instantly</td></tr>
+      </tbody>
+    </table>
+    <p class="ai-note">AI virtual employees don&rsquo;t replace your team. They take the repetitive, around-the-clock load off it, so your people do the work that actually needs a human.</p>
   </div>
 </section>
 
-<!-- ================= FULL SCOPE ================= -->
-<section style="background:#ECE9E0;padding:90px 0">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(20px);display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #15140F;padding-bottom:18px;margin-bottom:26px;flex-wrap:wrap;gap:14px">
-      <h2 style="font:800 clamp(26px,3.4vw,42px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:0">More than agents and dashboards</h2>
-      <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.05em">THE FULL SCOPE</span>
+<section class="sec sec--rule sec--sand" aria-labelledby="scope-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="scope-h">More than agents and dashboards.</h2>
+      <p>An AI deployment is rarely just a dashboard or a chatbot. The real wins come from automating the work between your systems, wiring entire processes end to end, and building purpose-built solutions that fill a gap, or <strong>replace a costly service or piece of software, recreated and improved for a fraction of the expense.</strong></p>
     </div>
-    <p class="rv" style="opacity:0;transform:translateY(18px);font:400 17px/1.65 system-ui;color:#3a382f;max-width:78ch;margin:0 0 34px">An AI deployment is rarely just a dashboard or a chatbot. The real wins come from automating the work between your systems, wiring entire processes end-to-end, and building purpose-built solutions that fill a gap — or <b>replace a costly service or piece of software, recreated and improved for a fraction of the expense.</b></p>
-    <div class="rv" style="opacity:0;transform:translateY(22px);border:2px solid #15140F">
-      <div style="display:grid;grid-template-columns:62px 1.25fr 2.5fr;align-items:stretch;border-bottom:2px solid #15140F;">
-        <div style="padding:22px 18px;font:700 13px/1 'JetBrains Mono';color:#B0431A;border-right:2px solid #15140F;display:flex;align-items:center">01</div>
-        <div style="padding:22px 22px;font:800 17px/1.12 'Archivo';color:#15140F;border-right:2px solid #15140F;display:flex;align-items:center">Real-time dashboards</div>
-        <div style="padding:22px 22px;font:400 14px/1.55 system-ui;color:#5a574c;display:flex;align-items:center;flex-wrap:wrap">Scattered data unified into a live view leadership can actually act on.</div>
-      </div>
-      <div style="display:grid;grid-template-columns:62px 1.25fr 2.5fr;align-items:stretch;border-bottom:2px solid #15140F;">
-        <div style="padding:22px 18px;font:700 13px/1 'JetBrains Mono';color:#B0431A;border-right:2px solid #15140F;display:flex;align-items:center">02</div>
-        <div style="padding:22px 22px;font:800 17px/1.12 'Archivo';color:#15140F;border-right:2px solid #15140F;display:flex;align-items:center">AI virtual employees</div>
-        <div style="padding:22px 22px;font:400 14px/1.55 system-ui;color:#5a574c;display:flex;align-items:center;flex-wrap:wrap">Agents that own a repeatable workflow and run it 24/7 at a fraction of a hire.</div>
-      </div>
-      <div style="display:grid;grid-template-columns:62px 1.25fr 2.5fr;align-items:stretch;border-bottom:2px solid #15140F;">
-        <div style="padding:22px 18px;font:700 13px/1 'JetBrains Mono';color:#B0431A;border-right:2px solid #15140F;display:flex;align-items:center">03</div>
-        <div style="padding:22px 22px;font:800 17px/1.12 'Archivo';color:#15140F;border-right:2px solid #15140F;display:flex;align-items:center">Automations</div>
-        <div style="padding:22px 22px;font:400 14px/1.55 system-ui;color:#5a574c;display:flex;align-items:center;flex-wrap:wrap">Kill the manual, repetitive steps and hand-offs that eat hours between systems.</div>
-      </div>
-      <div style="display:grid;grid-template-columns:62px 1.25fr 2.5fr;align-items:stretch;border-bottom:2px solid #15140F;">
-        <div style="padding:22px 18px;font:700 13px/1 'JetBrains Mono';color:#B0431A;border-right:2px solid #15140F;display:flex;align-items:center">04</div>
-        <div style="padding:22px 22px;font:800 17px/1.12 'Archivo';color:#15140F;border-right:2px solid #15140F;display:flex;align-items:center">Workflows</div>
-        <div style="padding:22px 22px;font:400 14px/1.55 system-ui;color:#5a574c;display:flex;align-items:center;flex-wrap:wrap">Whole processes wired end-to-end across your tools — not one task at a time.</div>
-      </div>
-      <div style="display:grid;grid-template-columns:62px 1.25fr 2.5fr;align-items:stretch;;background:#15140F">
-        <div style="padding:22px 18px;font:700 13px/1 'JetBrains Mono';color:#E5642A;border-right:2px solid rgba(236,233,224,.2);display:flex;align-items:center">05</div>
-        <div style="padding:22px 22px;font:800 17px/1.12 'Archivo';color:#ECE9E0;border-right:2px solid rgba(236,233,224,.2);display:flex;align-items:center">Custom solutions</div>
-        <div style="padding:22px 22px;font:400 14px/1.55 system-ui;color:#a7a299;display:flex;align-items:center;flex-wrap:wrap">Purpose-built tools that fill a gap no off-the-shelf product covers — or replace a costly service or software, recreated and improved for a fraction of the expense.<span style="display:inline-block;margin-left:10px;font:700 11px/1 'JetBrains Mono';letter-spacing:.08em;color:#15140F;background:#E5642A;padding:5px 7px;vertical-align:middle">HIGHEST LEVERAGE</span></div>
-      </div>
-    </div>
+    <ol class="ai-scope">
+      <li><h3>Real-time dashboards</h3><p>Scattered data unified into a live view leadership can actually act on.</p></li>
+      <li><h3>AI virtual employees</h3><p>Agents that own a repeatable workflow and run it 24/7 at a fraction of a hire.</p></li>
+      <li><h3>Automations</h3><p>Kill the manual, repetitive steps and hand-offs that eat hours between systems.</p></li>
+      <li><h3>Workflows</h3><p>Whole processes wired end to end across your tools, not one task at a time.</p></li>
+      <li class="is-top"><h3>Custom solutions</h3><p>Purpose-built tools that fill a gap no off-the-shelf product covers, or replace a costly service or software, recreated and improved for a fraction of the expense. <span class="ai-tag">Highest leverage</span></p></li>
+    </ol>
   </div>
 </section>
 
-<!-- ================= ROLES ================= -->
-<section style="background:#15140F;color:#ECE9E0;padding:90px 0;position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(236,233,224,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(236,233,224,.05) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1280px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(20px);display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid #ECE9E0;padding-bottom:18px">
-      <h2 style="font:800 clamp(26px,3.4vw,42px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:0">Roles they quietly fill</h2>
-      <span style="font:700 12px/1 'JetBrains Mono',monospace;color:#E5642A;letter-spacing:.05em">SELECTED</span>
+<section class="sec sec--ink" aria-labelledby="roles-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="roles-h">Roles they quietly fill.</h2>
+      <p>A selection. Each is a defined job that runs around the clock, supervised by your team.</p>
     </div>
-    <div data-roles style="display:grid;grid-template-columns:repeat(3,1fr)"></div>
+    <ul class="ai-roles">
+      <li><h3>Accounts receivable</h3><p>Reconcile invoices, chase past-due accounts, and keep the ledger matched to the bank, daily.</p></li>
+      <li><h3>Operations briefings</h3><p>Pull KPIs from every system overnight and deliver a one-page brief before standup.</p></li>
+      <li><h3>Account health</h3><p>Watch usage, tickets, and sentiment to flag at-risk accounts before they churn.</p></li>
+      <li><h3>Research and prep</h3><p>Compile call prep, market scans, and competitor notes on demand.</p></li>
+      <li><h3>Data hygiene</h3><p>Catch broken mappings and stale records before they poison a dashboard.</p></li>
+      <li><h3>Scheduling and inbox</h3><p>Triage, route, and draft replies so nothing waits for office hours.</p></li>
+    </ul>
   </div>
 </section>
 
-<!-- ================= LAUNCHED SAFELY ================= -->
-<section style="background:#ECE9E0;padding:90px 0">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(20px);max-width:60ch">
-      <span style="font:700 12px/1 'JetBrains Mono';color:#B0431A;letter-spacing:.05em">THE HARD PART</span>
-      <h2 style="font:800 clamp(28px,4vw,52px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:16px 0 16px">Launching them the right way.</h2>
-      <p style="font:400 16px/1.6 system-ui;color:#5a574c;margin:0 0 36px">Most AI projects fail not on the model, but on the rollout — bad data, no oversight, exposed risk. We run the whole thing, with finance-grade discipline.</p>
+<section class="sec" aria-labelledby="launch-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="launch-h">Launching them the right way.</h2>
+      <p>Most AI projects fail not on the model, but on the rollout: bad data, no oversight, exposed risk. I run the whole thing, with finance-grade discipline.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);border:2px solid #15140F">
-      <div class="rv" style="opacity:0;transform:translateY(24px);border-right:2px solid #15140F;padding:30px 26px"><div style="font:800 30px/1 'Archivo';color:#D55D27;margin-bottom:16px">01</div><h3 style="font:700 20px/1.15 'Archivo';margin:0 0 10px">Assess</h3><p style="font:400 14px/1.6 system-ui;color:#5a574c;margin:0">Find the right roles to automate, verify the data underneath them, and define what "good" looks like before a single agent goes live.</p></div>
-      <div class="rv" style="opacity:0;transform:translateY(24px);transition-delay:.08s;border-right:2px solid #15140F;padding:30px 26px"><div style="font:800 30px/1 'Archivo';color:#D55D27;margin-bottom:16px">02</div><h3 style="font:700 20px/1.15 'Archivo';margin:0 0 10px">Build &amp; deploy</h3><p style="font:400 14px/1.6 system-ui;color:#5a574c;margin:0">Build the virtual employee around how your business actually runs, enable your people to work with it, and ship it into real workflows.</p></div>
-      <div class="rv" style="opacity:0;transform:translateY(24px);transition-delay:.16s;padding:30px 26px"><div style="font:800 30px/1 'Archivo';color:#D55D27;margin-bottom:16px">03</div><h3 style="font:700 20px/1.15 'Archivo';margin:0 0 10px">Oversee</h3><p style="font:400 14px/1.6 system-ui;color:#5a574c;margin:0">Keep it safe, accountable, and improving — protecting data integrity and stepping in on the exceptions that need a human.</p></div>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px">
-      <a href="ai-ai-virtual-employees.html" class="rv" style="opacity:0;transform:translateY(24px);text-decoration:none;color:#15140F;border:2px solid #15140F;padding:24px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;transition:background .18s,color .18s" style-hover="background:#15140F;color:#ECE9E0"><span><span style="font:700 11px/1 'JetBrains Mono';color:#B0431A;letter-spacing:.06em">PRIMER</span><span style="display:block;font:700 18px/1.2 'Archivo';margin-top:8px">What is an AI virtual employee?</span></span><span style="font:700 16px/1 'JetBrains Mono';color:#B0431A">→</span></a>
-      <a href="ai-safe-ai-adoption.html" class="rv" style="opacity:0;transform:translateY(24px);transition-delay:.08s;text-decoration:none;color:#15140F;border:2px solid #15140F;padding:24px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;transition:background .18s,color .18s" style-hover="background:#15140F;color:#ECE9E0"><span><span style="font:700 11px/1 'JetBrains Mono';color:#B0431A;letter-spacing:.06em">SAFE ADOPTION</span><span style="display:block;font:700 18px/1.2 'Archivo';margin-top:8px">Launching AI the right way</span></span><span style="font:700 16px/1 'JetBrains Mono';color:#B0431A">→</span></a>
-    </div>
+    <ol class="legs-list">
+      <li><h3>Assess</h3><p>Find the right roles to automate, verify the data underneath them, and define what &ldquo;good&rdquo; looks like before a single agent goes live.</p></li>
+      <li><h3>Build and deploy</h3><p>Build the virtual employee around how your business actually runs, enable your people to work with it, and ship it into real workflows.</p></li>
+      <li><h3>Oversee</h3><p>Keep it safe, accountable, and improving, protecting data integrity and stepping in on the exceptions that need a human.</p></li>
+    </ol>
+    <ul class="index-list ai-more">
+      <li><a href="ai-ai-virtual-employees.html"><h3>What is an AI virtual employee?</h3><p>A practical primer: what AI virtual employees are, what they do well, where humans stay essential, and how I deploy and oversee them.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+      <li><a href="ai-safe-ai-adoption.html"><h3>Launching AI the right way</h3><p>Most AI initiatives fail on the rollout, not the technology. Here&rsquo;s how I make sure yours doesn&rsquo;t.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
-<!-- ================= FAQ ================= -->
-<section id="faq" style="background:#ECE9E0;padding:90px 0;border-top:2px solid #15140F">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px">
-    <div style="display:grid;grid-template-columns:1fr 2fr;gap:48px" class="faq-grid">
-      <div><span style="font:700 11px/1 'JetBrains Mono',monospace;color:#B0431A;letter-spacing:.08em">FAQ</span><h2 style="font:800 clamp(28px,3.6vw,48px)/1 'Archivo',sans-serif;letter-spacing:-.03em;margin:14px 0 0">Common questions</h2></div>
-      <div style="border-top:2px solid #15140F">
-      <details style="border-bottom:1px solid rgba(21,20,15,.25)" open><summary style="font:700 clamp(16px,1.6vw,20px)/1.3 'Archivo',sans-serif;letter-spacing:-.01em;padding:22px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px">What is an AI virtual employee?<span style="font:700 20px/1 'JetBrains Mono',monospace;color:#D55D27;flex:none">+</span></summary><p style="font:400 15px/1.7 system-ui;color:#3a382f;max-width:68ch;margin:0 0 24px">An AI agent that owns a defined job, such as invoice reconciliation, AR follow-up, report preparation, or account monitoring. It runs around the clock, is supervised by your team, and costs a fraction of traditional headcount.</p></details>
-      <details style="border-bottom:1px solid rgba(21,20,15,.25)"><summary style="font:700 clamp(16px,1.6vw,20px)/1.3 'Archivo',sans-serif;letter-spacing:-.01em;padding:22px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px">Is it safe to give AI access to our data?<span style="font:700 20px/1 'JetBrains Mono',monospace;color:#D55D27;flex:none">+</span></summary><p style="font:400 15px/1.7 system-ui;color:#3a382f;max-width:68ch;margin:0 0 24px">Yes, when it is scoped properly. Access is limited to what the task requires, anything outbound gets human sign-off, and every automation has a kill switch. That deployment discipline is the core of the service.</p></details>
-      <details style="border-bottom:1px solid rgba(21,20,15,.25)"><summary style="font:700 clamp(16px,1.6vw,20px)/1.3 'Archivo',sans-serif;letter-spacing:-.01em;padding:22px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px">What does an AI virtual employee cost?<span style="font:700 20px/1 'JetBrains Mono',monospace;color:#D55D27;flex:none">+</span></summary><p style="font:400 15px/1.7 system-ui;color:#3a382f;max-width:68ch;margin:0 0 24px">Typically about one fifth of the equivalent labor cost, including deployment, oversight, and running costs. The ROI calculator on this site gives an estimate based on your numbers.</p></details>
-      <details style="border-bottom:1px solid rgba(21,20,15,.25)"><summary style="font:700 clamp(16px,1.6vw,20px)/1.3 'Archivo',sans-serif;letter-spacing:-.01em;padding:22px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px">Where should a company start with AI?<span style="font:700 20px/1 'JetBrains Mono',monospace;color:#D55D27;flex:none">+</span></summary><p style="font:400 15px/1.7 system-ui;color:#3a382f;max-width:68ch;margin:0 0 24px">Internal, low-stakes, high-volume work: reporting, reconciliation, and drafting. Prove it there, measure the result, then expand. Never customer-facing first.</p></details>
-      </div>
+<section class="sec sec--rule sec--sand" id="faq" aria-labelledby="faq-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap split">
+    <div>
+      <h2 id="faq-h">Common questions.</h2>
+    </div>
+    <div class="ai-faq">
+      <details open><summary>What is an AI virtual employee?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/><path class="v" d="M10 4v12"/></svg></summary><p>An AI agent that owns a defined job, such as invoice reconciliation, AR follow-up, report preparation, or account monitoring. It runs around the clock, is supervised by your team, and costs a fraction of traditional headcount.</p></details>
+      <details><summary>Is it safe to give AI access to our data?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/><path class="v" d="M10 4v12"/></svg></summary><p>Yes, when it is scoped properly. Access is limited to what the task requires, anything outbound gets human sign-off, and every automation has a kill switch. That deployment discipline is the core of the service.</p></details>
+      <details id="faq-cost"><summary>What does an AI virtual employee cost?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/><path class="v" d="M10 4v12"/></svg></summary><p>Typically about one fifth of the equivalent labor cost, including deployment, oversight, and running costs. The <a class="textlink" href="roi-calculator.html">ROI calculator</a> on this site gives an estimate based on your numbers.</p></details>
+      <details><summary>Where should a company start with AI?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/><path class="v" d="M10 4v12"/></svg></summary><p>Internal, low-stakes, high-volume work: reporting, reconciliation, and drafting. Prove it there, measure the result, then expand. Never customer-facing first.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ================= CTA ================= -->
-<section style="background:#E5642A;color:#15140F;padding:84px 0;position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(21,20,15,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(21,20,15,.06) 1px,transparent 1px);background-size:64px 64px;pointer-events:none"></div>
-  <div style="position:relative;max-width:1280px;margin:0 auto;padding:0 32px">
-    <div class="rv" style="opacity:0;transform:translateY(22px);display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between">
-      <h2 style="font:800 clamp(30px,4.6vw,60px)/.98 'Archivo',sans-serif;letter-spacing:-.035em;margin:0;max-width:18ch">Curious where a virtual employee fits in your business?</h2>
-      <a href="contact.html" style="font:700 14px/1 'Archivo';color:#ECE9E0;background:#15140F;padding:18px 30px;text-decoration:none;transition:transform .12s;white-space:nowrap" style-hover="transform:translateY(-2px)">BOOK A CALL</a>
+<section class="call" aria-labelledby="call-h">
+  <div class="wrap">
+    <h2 id="call-h">Curious where a virtual employee fits in your business?</h2>
+    <div>
+      <p>Thirty minutes, no deck, fully confidential. Tell me where the repetitive work piles up and I&rsquo;ll tell you honestly whether a virtual employee fits.</p>
+      <div class="call__acts">
+        <a class="btn btn--white" href="contact.html" data-where="call-band">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+      </div>
+      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band" style="white-space:nowrap">scott@c-leveladvising.com</a></p>
     </div>
   </div>
 </section>
+</main>
 
-<footer style="background:#15140F;color:#a7a299;padding:40px 0">
-  <div style="max-width:1280px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center">
-    <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none"><span style="position:relative;width:28px;height:28px;background:#E5642A;flex:none;display:block;overflow:hidden"><span style="position:absolute;left:0;top:0;width:14px;height:14px;background:#15140F"></span></span><span style="font:800 16px/1 'Archivo';color:#ECE9E0;letter-spacing:-.01em">C&#8209;Level ADVISING</span></a>
-    <div style="display:flex;gap:24px"><a href="index.html" style="font:600 12px/24px 'JetBrains Mono';color:#a7a299;text-decoration:none">HOME</a><a href="mailto:scott@c-leveladvising.com" style="font:600 12px/24px 'JetBrains Mono';color:#a7a299;text-decoration:none">EMAIL</a><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener" style="font:600 12px/24px 'JetBrains Mono';color:#a7a299;text-decoration:none">LINKEDIN</a></div>
-    <div style="font:500 11px/1 'JetBrains Mono';color:#848177">© <span data-year>2026</span> C&#8209;LEVEL ADVISING</div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="mark" href="index.html"><span class="mark__sq" aria-hidden="true"></span><span class="mark__name">C&#8209;Level Advising</span></a>
+        <p>Fractional COO / President, CEO coach and AI advisor for owner-led service and tech firms.</p>
+      </div>
+      <div class="foot__col"><h2>Services</h2><ul>
+        <li><a href="service-fractional-coo.html">Fractional COO</a></li>
+        <li><a href="service-ceo-coaching.html">CEO coaching</a></li>
+        <li><a href="service-safe-ai-launch.html">Safe AI launch</a></li>
+        <li><a href="service-dashboards-tools.html">Dashboards and tools</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Explore</h2><ul>
+        <li><a href="approach.html">Approach</a></li>
+        <li><a href="problems.html">Problems I fix</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="ai.html">AI virtual employees</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Tools</h2><ul>
+        <li><a href="roi-calculator.html">ROI calculator</a></li>
+        <li><a href="sample-dashboard.html">Sample dashboard</a></li>
+        <li><a href="ai-launch-checklist.html">Safe AI checklist</a></li>
+      </ul></div>
+      <div class="foot__col"><h2>Contact</h2><ul>
+        <li><a href="contact.html">Book a call</a></li>
+        <li><a href="mailto:scott@c-leveladvising.com">scott@c-leveladvising.com</a></li>
+        <li><a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="about.html">About Scott</a></li>
+      </ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
   </div>
 </footer>
-</x-dc>
-<script type="text/x-dc" data-dc-script>
-class Component extends DCLogic {
-  componentDidMount(){
-    // ---- shared reveal engine (rAF) ----
-    const els=Array.prototype.slice.call(document.querySelectorAll('.rv'));
-    const shown=new WeakSet();
-    const tween=(el,delay)=>{ const m=(el.style.transform||'').match(/translateY\(([-\d.]+)px\)/); const from=m?parseFloat(m[1]):0; const dur=700; let t0=null;
-      const step=(ts)=>{ if(t0===null)t0=ts; const e2=ts-t0; if(e2<delay){requestAnimationFrame(step);return;} const p=Math.min(1,(e2-delay)/dur); const e=1-Math.pow(1-p,3); el.style.opacity=String(e); el.style.transform='translateY('+(from*(1-e))+'px)'; if(p<1)requestAnimationFrame(step); else{el.style.opacity='1';el.style.transform='none';} }; requestAnimationFrame(step); };
-    const show=(el)=>{ if(shown.has(el))return; shown.add(el); const d=(parseFloat(getComputedStyle(el).transitionDelay)||0)*1000; el.style.setProperty('transition','none','important'); tween(el,d); };
-    const reveal=()=>{ const vh=window.innerHeight; els.forEach(el=>{ if(shown.has(el))return; const r=el.getBoundingClientRect(); if(r.top<vh*0.9&&r.bottom>0)show(el); }); };
-    this._reveal=reveal; requestAnimationFrame(()=>requestAnimationFrame(reveal));
-    window.addEventListener('scroll',reveal,{passive:true}); window.addEventListener('resize',reveal); document.addEventListener('scroll',reveal,{passive:true,capture:true});
-    let n=0; this._iv=setInterval(()=>{reveal(); if(++n>60)clearInterval(this._iv);},130); this._safety=setTimeout(()=>{var vh=window.innerHeight;els.forEach(e=>{var r=e.getBoundingClientRect();if(r.top<vh&&r.bottom>0){e.style.setProperty('transition','none','important');e.style.opacity='1';e.style.transform='none';}});},1400);
-    document.addEventListener('visibilitychange',()=>{if(!document.hidden)reveal();});
+<script>
+/* ai.html: comparison highlight toggle and FAQ deep link (no dependencies) */
+(function(){
+  'use strict';
+  var doc=document;
 
-    // ---- pulse ----
-    const pulses=Array.prototype.slice.call(document.querySelectorAll('[data-pulse]'));
-    const pulse=(now)=>{ const v=0.5+0.5*Math.sin(now/360); pulses.forEach(p=>{p.style.opacity=String(0.45+0.55*v);p.style.transform='scale('+(0.85+0.25*v)+')';}); this._praf=requestAnimationFrame(pulse); };
-    this._praf=requestAnimationFrame(pulse);
-
-    // ---- year ----
-    document.querySelectorAll('[data-year]').forEach(y=>y.textContent=new Date().getFullYear());
-
-    // ---- comparison rows ----
-    const ROWS=[
-      ['Coverage','8 hrs/day, weekdays','24/7, every day'],
-      ['Cost','Full salary + benefits','A fraction — usage-based'],
-      ['Ramp time','Weeks to months','Live in minutes'],
-      ['Consistency','Varies by day & person','Identical, every time'],
-      ['After-hours & weekends','Overtime, if at all','Always on'],
-      ['Scaling up','Recruit, interview, hire','Clone instantly']];
-    const rowsEl=document.querySelector('[data-rows]');
-    if(rowsEl){ rowsEl.innerHTML=ROWS.map((r,i)=>{ const last=i===ROWS.length-1; const bb=last?'':'border-bottom:1px solid rgba(21,20,15,.16)';
-      return '<div style="display:grid;grid-template-columns:1.1fr 1fr 1fr;'+bb+'">'+
-        '<div style="padding:15px 20px;font:600 13.5px/1.35 system-ui;color:#15140F">'+r[0]+'</div>'+
-        '<div data-col="human" style="padding:15px 20px;border-left:2px solid #15140F;font:400 13.5px/1.35 system-ui;color:#5a574c;transition:background .2s">'+r[1]+'</div>'+
-        '<div data-col="ai" style="padding:15px 20px;border-left:2px solid #15140F;font:500 13.5px/1.35 system-ui;color:#15140F;background:rgba(229,100,42,.1);transition:background .2s">'+r[2]+'</div>'+
-        '</div>'; }).join(''); }
-
-    // ---- toggle ----
-    const setCol=(which)=>{
-      document.querySelectorAll('[data-toggle]').forEach(b=>{ const on=b.getAttribute('data-toggle')===which; b.style.background=on?'#E5642A':'#ECE9E0'; });
-      document.querySelectorAll('[data-col="human"]').forEach(c=>{ c.style.background = which==='human' ? 'rgba(229,100,42,.16)' : 'transparent'; });
-      document.querySelectorAll('[data-col="ai"]').forEach(c=>{ const head=c.style.fontWeight==='800'||/Archivo/.test(c.style.font); c.style.background = which==='ai' ? (head?'#E5642A':'rgba(229,100,42,.1)') : (head?'transparent':'rgba(229,100,42,.04)'); });
+  /* Human hire / AI virtual employee: highlight one column of the comparison */
+  var bar=doc.querySelector('[data-cmp-bar]'),table=doc.querySelector('[data-cmp-table]');
+  if(bar&&table){
+    var btns=[].slice.call(bar.querySelectorAll('[data-cmp]'));
+    var set=function(which){
+      table.setAttribute('data-focus',which);
+      btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-cmp')===which?'true':'false');});
     };
-    document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>setCol(b.getAttribute('data-toggle'))));
-    setCol('ai');
+    btns.forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-cmp'));});});
+    bar.hidden=false;
+  }
 
-    // ---- roles ----
-    const ROLES=[
-      ['01','Accounts receivable','Reconcile invoices, chase past-due accounts, and keep the ledger matched to the bank — daily.'],
-      ['02','Operations briefings','Pull KPIs from every system overnight and deliver a one-page brief before standup.'],
-      ['03','Account health','Watch usage, tickets, and sentiment to flag at-risk accounts before they churn.'],
-      ['04','Research & prep','Compile call prep, market scans, and competitor notes on demand.'],
-      ['05','Data hygiene','Catch broken mappings and stale records before they poison a dashboard.'],
-      ['06','Scheduling & inbox','Triage, route, and draft replies so nothing waits for office hours.']];
-    const rolesEl=document.querySelector('[data-roles]');
-    if(rolesEl){ rolesEl.innerHTML=ROLES.map((r,i)=>{ const col=i%3; const row=Math.floor(i/3); const rb=col<2?'border-right:1px solid rgba(236,233,224,.18);':''; const bb=row<1?'border-bottom:1px solid rgba(236,233,224,.18);':'';
-      return '<div class="role rv" style="opacity:0;transform:translateY(24px);transition-delay:'+(i*0.05)+'s;'+rb+bb+'padding:30px 26px;transition:background .18s,opacity .7s,transform .7s">'+
-        '<div style="font:700 12px/1 \'JetBrains Mono\';color:#E5642A;margin-bottom:14px">'+r[0]+'</div>'+
-        '<h3 style="font:700 19px/1.15 \'Archivo\';margin:0 0 9px;color:#ECE9E0">'+r[1]+'</h3>'+
-        '<p style="font:400 13.5px/1.6 system-ui;color:#a7a299;margin:0">'+r[2]+'</p></div>'; }).join('');
-      // re-collect newly added .rv into observer set
-      Array.prototype.slice.call(rolesEl.querySelectorAll('.rv')).forEach(el=>{ if(!els.includes(el)) els.push(el); });
-      reveal();
-    }
-  }
-  componentWillUnmount(){
-    [this._iv].forEach(x=>x&&clearInterval(x)); [this._safety].forEach(x=>x&&clearTimeout(x));
-    if(this._praf)cancelAnimationFrame(this._praf);
-    if(this._reveal){window.removeEventListener('scroll',this._reveal);window.removeEventListener('resize',this._reveal);document.removeEventListener('scroll',this._reveal,true);}
-  }
-}
+  /* open the FAQ answer a link points to */
+  var openFrom=function(hash){
+    if(!hash||hash.length<2)return;
+    var el=doc.getElementById(hash.slice(1));
+    if(el&&el.tagName==='DETAILS')el.open=true;
+  };
+  [].slice.call(doc.querySelectorAll('[data-open-faq]')).forEach(function(a){
+    a.addEventListener('click',function(){openFrom(a.getAttribute('href'));});
+  });
+  openFrom(location.hash);
+  window.addEventListener('hashchange',function(){openFrom(location.hash);});
+})();
 </script>
 </body>
 </html>

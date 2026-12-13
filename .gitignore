@@ -4,3 +4,7 @@ C-Level Advising website guide.zip
 Testimonial Mockups.dc.html
 add-ga4.py
 backend/
+# Design working files (kept local so they are never published)
+PRODUCT.md
+DESIGN.md
+.impeccable/
