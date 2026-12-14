@@ -419,7 +419,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .foot__col h2{font:600 .8125rem/1.2 var(--display);letter-spacing:.08em;text-transform:uppercase;color:rgba(243,245,241,.6);margin:0 0 12px}
 .foot__col ul{list-style:none;margin:0;padding:0}
 .foot__col li{margin:0}
-.foot__col a{display:inline-flex;align-items:center;min-height:44px}
+.foot__col a{display:inline-flex;align-items:center;min-height:44px;padding:6px 0}
 .foot__base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:40px;padding-top:18px;border-top:1px solid rgba(243,245,241,.2);font-size:.9375rem;color:rgba(243,245,241,.62)}
 .site-foot ::selection{background:var(--magenta)}
 .site-foot :focus-visible{outline-color:#F08CCB}
