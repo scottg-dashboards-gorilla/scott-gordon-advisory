@@ -1,17 +1,21 @@
 # C-Level Advising
 
-> Fractional COO/President leadership, CEO coaching, safe AI adoption, and AI virtual employees for growth-stage companies ($1M-$50M revenue). Founded 2021 by Scott Gordon: 25 years as COO and President of DataPrise, an IT services firm, through its sale to private equity.
+> Fractional COO for owner-led service and tech firms ($1M-$50M revenue): real numbers (true profit by client and by employee, one weekly report everyone trusts), AI agents and automation that do real work, and exit readiness. Founded 2021 by Scott Gordon: 30 years running and growing companies, 25 as COO and President of DataPrise, an IT services firm, through its sale to private equity.
 
-C-Level Advising is an operator-led advisory practice. Scott Gordon serves as fractional COO/President for several growth-stage companies and coaches the CEOs who lead them: surfacing what leadership cannot see, finding the gaps in how the business runs, and fixing them. A central specialty is helping companies launch AI safely and deploying AI virtual employees, AI agents that run defined jobs 24/7 at a fraction of the cost of traditional headcount.
+C-Level Advising is an operator-led practice. Scott Gordon works inside a company as its fractional COO/President until it runs on real numbers, not gut feel: he cleans up the data, builds the reporting owners can trust, and deploys agentic AI systems and workflow automations that take routine work off the team, replacing outdated software where it holds the business back. Owners planning to sell get their numbers diligence-ready before a buyer asks.
+
+Operators Eye (https://operatorseye.com/) is Scott's own platform for one set of numbers an owner can trust. When it fits, it is the fastest way there; when a client would rather build on the systems they already use, he does that instead.
 
 Contact: scott@c-leveladvising.com
 LinkedIn: https://www.linkedin.com/in/scott-gordon-7668b12/
 
 ## Services
-- [Fractional COO / President](https://www.c-leveladvising.com/service-fractional-coo.html): embedded operational leadership for growth-stage companies
+- [Fractional COO / President](https://www.c-leveladvising.com/service-fractional-coo.html): embedded operational leadership, with real numbers and AI built in
+- [Real numbers and visibility](https://www.c-leveladvising.com/service-dashboards-tools.html): true profit by client and by employee, one weekly report everyone trusts
+- [AI agents and automation](https://www.c-leveladvising.com/service-safe-ai-launch.html): agentic AI systems, workflow automation, AI virtual employees, replacing outdated software, with guardrails
+- [Exit readiness](https://www.c-leveladvising.com/exit-readiness.html): find lost profit, organize the business, diligence-ready numbers before a sale
 - [CEO coaching and advisory](https://www.c-leveladvising.com/service-ceo-coaching.html): blind spots, growth challenges, culture, scaling leadership
-- [Safe AI launch and oversight](https://www.c-leveladvising.com/service-safe-ai-launch.html): enablement, data integrity, guardrails, responsible usage
-- [Dashboards, tools and AI virtual employees](https://www.c-leveladvising.com/service-dashboards-tools.html): real-time visibility and 24/7 AI agents
+- [For MSPs](https://www.c-leveladvising.com/msp.html): for the right MSP, a setup fee and then a share of the profit found, instead of a monthly fee
 
 ## Key pages
 - [What is an AI virtual employee?](https://www.c-leveladvising.com/ai-ai-virtual-employees.html)
