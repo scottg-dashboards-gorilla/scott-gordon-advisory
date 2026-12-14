@@ -28,6 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="site.css">
+<noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
 .ckl-gets{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px;max-width:56ch}
 .ckl-gets li{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:1.0625rem;line-height:1.5}
@@ -96,6 +97,7 @@
           <div class="field"><label for="ck-name">Your name</label><input id="ck-name" type="text" name="name" autocomplete="name" required></div>
           <div class="field"><label for="ck-email">Work email</label><input id="ck-email" type="email" name="email" autocomplete="email" required></div>
           <div class="field"><label for="ck-company">Company (optional)</label><input id="ck-company" type="text" name="company" autocomplete="organization"></div>
+          <div class="hp" aria-hidden="true"><label for="ck-hp">Leave this field empty</label><input id="ck-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
           <input type="hidden" name="_subject" value="Checklist download — new lead">
           <button class="btn btn--go ckl-send" type="submit">Send me the checklist <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></button>
           <p class="ckl-fine">No spam. One useful email, and an occasional note worth reading.</p>

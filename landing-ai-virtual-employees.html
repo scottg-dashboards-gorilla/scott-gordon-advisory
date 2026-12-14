@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="site.css">
+<noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
 /* landing-ai-virtual-employees.html only */
 .lp-h em{font-style:normal;color:var(--magenta)}
@@ -69,7 +70,7 @@
       <a href="approach.html">Approach</a>
       <a href="services.html">Services</a>
       <a href="problems.html">Problems</a>
-      <a href="ai.html" aria-current="page">AI</a>
+      <a href="ai.html" aria-current="true">AI</a>
       <a href="case-studies.html">Case studies</a>
       <a href="insights.html">Insights</a>
     </nav>
@@ -221,7 +222,9 @@
 </footer>
 <script>
 /* landing-ai-virtual-employees.html: the 30-second fit check (no dependencies).
-   Scoring is unchanged from the original page: points per answer, a total of 5 or more is a fit. */
+   The size answer decides the result: $1M+ is a fit, under $1M is "too early" (the only case that
+   message is true for). The points total is still sent to analytics. Double clicks and quick
+   repeat taps are ignored so one click never also answers the next question. */
 (function(){
   'use strict';
   var doc=document;
@@ -230,14 +233,14 @@
   var steps=[].slice.call(quiz.querySelectorAll('[data-step]'));
   var progress=quiz.querySelector('[data-progress]'),restart=quiz.querySelector('[data-restart]');
   var results=[].slice.call(quiz.querySelectorAll('[data-result]'));
-  var step=0,score=0;
+  var step=0,score=0,size=0,last=0;
   var focusIn=function(el){var h=el.querySelector('.lp-q');if(h)h.focus();};
   var show=function(i){
     steps.forEach(function(s,k){s.hidden=k!==i;});
     progress.textContent='Question '+(i+1)+' of '+steps.length;
   };
   var reset=function(){
-    step=0;score=0;
+    step=0;score=0;size=0;
     results.forEach(function(r){r.hidden=true;});
     restart.hidden=true;
     show(0);
@@ -245,11 +248,16 @@
   quiz.addEventListener('click',function(e){
     var b=e.target.closest&&e.target.closest('[data-pts]');
     if(!b||!quiz.contains(b))return;
-    score+=+b.getAttribute('data-pts');
+    var now=Date.now();
+    if(e.detail>1||now-last<400)return;
+    last=now;
+    var pts=+b.getAttribute('data-pts');
+    if(step===0)size=pts;
+    score+=pts;
     step++;
     if(step<steps.length){show(step);focusIn(steps[step]);return;}
     steps.forEach(function(s){s.hidden=true;});
-    var fit=score>=5,res=quiz.querySelector('[data-result="'+(fit?'fit':'nofit')+'"]');
+    var fit=size>=2,res=quiz.querySelector('[data-result="'+(fit?'fit':'nofit')+'"]');
     res.hidden=false;
     progress.textContent='';
     restart.hidden=false;

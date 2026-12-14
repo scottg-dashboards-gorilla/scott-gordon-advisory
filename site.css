@@ -77,8 +77,8 @@ a[href^="mailto:"]{white-space:nowrap}
 .nav{display:flex;align-items:stretch;margin-left:auto}
 .nav a{display:flex;align-items:center;padding:0 13px;font:600 1rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink-2);position:relative}
 .nav a:hover{color:var(--magenta)}
-.nav a[aria-current="page"]{color:var(--ink)}
-.nav a[aria-current="page"]::after{content:"";position:absolute;left:13px;right:13px;bottom:-2px;height:4px;background:var(--magenta)}
+.nav a[aria-current]{color:var(--ink)}
+.nav a[aria-current]::after{content:"";position:absolute;left:13px;right:13px;bottom:-2px;height:4px;background:var(--magenta)}
 .head-book{display:flex;align-items:center;gap:.3em;margin-left:14px;padding:0 20px;background:var(--magenta);color:#fff;text-decoration:none;font:700 1.125rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;transition:background .2s var(--ease)}
 .head-book:hover{background:var(--magenta-deep);color:#fff}
 .menu-btn{display:none;align-items:center;gap:8px;margin-left:10px;padding:0 4px 0 14px;background:none;border:0;border-left:1px solid var(--rule-strong);cursor:pointer;font:700 1rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase}
@@ -89,7 +89,7 @@ a[href^="mailto:"]{white-space:nowrap}
   .head-book{margin-left:auto}
   .site-head.is-open .nav{display:flex;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--paper);border-bottom:2px solid var(--ink);padding:8px var(--gut) 18px;max-height:calc(100vh - 68px);overflow:auto}
   .site-head.is-open .nav a{padding:15px 0;border-bottom:1px solid var(--rule);font-size:1.25rem}
-  .site-head.is-open .nav a[aria-current="page"]::after{left:auto;right:0;top:50%;bottom:auto;width:12px;height:12px;margin-top:-6px}
+  .site-head.is-open .nav a[aria-current]::after{left:auto;right:0;top:50%;bottom:auto;width:12px;height:12px;margin-top:-6px}
 }
 @media (max-width:560px){
   .site-head__row{height:60px;padding:0 14px}
@@ -510,6 +510,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .bookcard__addr{font:800 clamp(1.6rem,3vw,2.25rem)/1.05 var(--display);margin:6px 0 18px;overflow-wrap:anywhere}
 .bookcard__acts{display:flex;flex-wrap:wrap;gap:12px}
 .bookcard__msg{min-height:1.5em;margin:10px 0 0;font-weight:600;color:#2E6B2E}
+.bookcard__msg.is-err{color:#9B1C1C}
 .bookcard__alt{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:14px;padding-top:16px;border-top:1px solid var(--rule-strong)}
 
 /* blended stale number (before) and live bars by line (after) */
@@ -534,6 +535,8 @@ a[href^="mailto:"]{white-space:nowrap}
 .form-msg{margin-top:12px;font-weight:600}
 .form-msg.is-err{color:#9B1C1C}
 .form-msg.is-ok{color:#2E6B2E}
+/* spam trap: off-screen field that only bots fill in */
+.hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}

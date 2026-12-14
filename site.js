@@ -50,7 +50,7 @@
   [].slice.call(doc.querySelectorAll('[data-copy]')).forEach(function(b){
     b.addEventListener('click',function(){
       var v=b.getAttribute('data-copy'),msg=doc.querySelector('[data-copy-msg]');
-      var done=function(ok){if(msg)msg.textContent=ok?'Copied. Paste it into your email app.':'Copy didn\u2019t work here. Select the address above instead.';};
+      var done=function(ok){if(!msg)return;msg.textContent=ok?'Copied. Paste it into your email app.':'Copy didn\u2019t work here. Select the address above instead.';msg.classList.toggle('is-err',!ok);};
       if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(function(){done(true);track('email_copy',{page_path:location.pathname});},function(){done(false);});
       else done(false);
     });
