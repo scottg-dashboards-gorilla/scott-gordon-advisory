@@ -536,7 +536,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .form-msg.is-err{color:#9B1C1C}
 .form-msg.is-ok{color:#2E6B2E}
 /* spam trap: off-screen field that only bots fill in */
-.hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.hp{display:none}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}

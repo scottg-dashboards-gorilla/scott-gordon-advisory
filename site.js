@@ -14,7 +14,12 @@
       btn.setAttribute('aria-expanded',open?'true':'false');
       var t=btn.querySelector('.t'); if(t)t.textContent=open?'Close':'Menu';
     };
-    btn.addEventListener('click',function(){setOpen(!head.classList.contains('is-open'));});
+    btn.addEventListener('click',function(){
+      var open=!head.classList.contains('is-open');
+      setOpen(open);
+      /* the nav sits before the button in the page, so move focus into it or Tab skips it */
+      if(open){var first=head.querySelector('.nav a');if(first)first.focus();}
+    });
     doc.addEventListener('keydown',function(e){if(e.key==='Escape'&&head.classList.contains('is-open')){setOpen(false);btn.focus();}});
     head.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.nav a'))setOpen(false);});
   }
