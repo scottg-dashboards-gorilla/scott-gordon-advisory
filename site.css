@@ -541,7 +541,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .sc-wrap{overflow-x:auto;margin:1.4em 0 1em;border-top:2px solid var(--ink)}
 .sc-wrap:focus-visible{outline:3px solid var(--magenta);outline-offset:3px}
 .sc-table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.4}
-.sc-table th,.sc-table td{padding:10px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+.sc-table th,.sc-table td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
 .sc-table thead th{font:600 .8125rem/1.2 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);border-bottom:1px solid var(--rule-strong)}
 .sc-table th[scope=rowgroup]{padding-top:20px;font:700 .9375rem/1.2 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--magenta)}
 .sc-table th[scope=row]{font-weight:500;width:46%}
