@@ -65,6 +65,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .btn--onink:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 .textlink{font:600 1.0625rem/1.3 var(--text);color:var(--blue);text-decoration:underline}
 .textlink:hover{color:var(--magenta)}
+.roi__note .textlink{font-size:inherit;line-height:inherit}
 
 /* ---------- header: ruled title block ---------- */
 .site-head{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:2px solid var(--ink)}
@@ -546,6 +547,11 @@ a[href^="mailto:"]{white-space:nowrap}
 .sc-table th[scope=rowgroup]{padding-top:20px;font:700 .9375rem/1.2 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--magenta)}
 .sc-table th[scope=row]{font-weight:500;width:46%}
 .sc-table td{background:var(--card);border-left:1px solid var(--rule)}
+/* AI cost guide table (insight article) */
+.cost-table{min-width:540px}
+.cost-table th[scope=row]{width:auto;font-weight:700}
+.cost-job{font-weight:400;font-size:.9375rem;color:var(--ink-2)}
+.prose .cmp-note{margin-bottom:1.6em}
 /* AI virtual employee explainer: comparison table and example roles */
 .cmp-table{min-width:760px}
 .cmp-table th[scope=row]{width:auto;font-weight:700}
