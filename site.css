@@ -546,6 +546,17 @@ a[href^="mailto:"]{white-space:nowrap}
 .sc-table th[scope=rowgroup]{padding-top:20px;font:700 .9375rem/1.2 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--magenta)}
 .sc-table th[scope=row]{font-weight:500;width:46%}
 .sc-table td{background:var(--card);border-left:1px solid var(--rule)}
+/* AI virtual employee explainer: comparison table and example roles */
+.cmp-table{min-width:760px}
+.cmp-table th[scope=row]{width:auto;font-weight:700}
+.cmp-note{margin:20px 0 0;font-size:1.0625rem;line-height:1.55;color:var(--ink-2);max-width:68ch}
+.roles-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));border:2px solid var(--ink);background:var(--card)}
+.roles-grid > li{padding:20px 20px 24px;border-right:1px solid var(--rule-strong);border-bottom:1px solid var(--rule-strong)}
+.roles-grid h3{margin:0 0 14px}
+.io{margin:0}
+.io dt{margin-top:12px;font:600 .8125rem/1.2 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.io dt:first-child{margin-top:0}
+.io dd{margin:4px 0 0;font-size:1rem;line-height:1.5;color:var(--ink-2)}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}

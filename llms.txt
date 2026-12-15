@@ -18,7 +18,7 @@ LinkedIn: https://www.linkedin.com/in/scott-gordon-7668b12/
 - [For MSPs](https://www.c-leveladvising.com/msp.html): for the right MSP, a setup fee and then a share of the extra profit I add, instead of a monthly fee
 
 ## Key pages
-- [What is an AI virtual employee?](https://www.c-leveladvising.com/ai-ai-virtual-employees.html)
+- [What is an AI virtual employee?](https://www.c-leveladvising.com/ai-ai-virtual-employees.html): what an AI virtual employee is, how it compares with a chatbot or an automation tool, example roles, and how to run one safely
 - [Launching AI the right way](https://www.c-leveladvising.com/ai-safe-ai-adoption.html)
 - [Problems I solve](https://www.c-leveladvising.com/problems.html)
 - [Case studies](https://www.c-leveladvising.com/case-studies.html)
