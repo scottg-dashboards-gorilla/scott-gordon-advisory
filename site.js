@@ -36,6 +36,10 @@
     } else legs.forEach(function(l){l.classList.add('is-lit');});
   }
 
+  /* an article's contents list starts open where it has its own column */
+  var toc=doc.querySelector('.art-side details');
+  if(toc&&window.matchMedia&&window.matchMedia('(min-width:1041px)').matches)toc.open=true;
+
   /* year */
   [].slice.call(doc.querySelectorAll('[data-year]')).forEach(function(y){y.textContent=String(new Date().getFullYear());});
 

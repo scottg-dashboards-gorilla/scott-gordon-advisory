@@ -114,8 +114,8 @@
       <p>No pressure and no pitch deck. Just a clear sense of whether working together makes sense.</p>
     </div>
     <ol class="legs-list">
-      <li><h3>A real conversation</h3><p>You tell me where you&rsquo;re stuck. I ask the questions that surface what&rsquo;s underneath.</p></li>
-      <li><h3>An honest read</h3><p>I&rsquo;ll tell you straight whether I can help, and what I&rsquo;d focus on first if so.</p></li>
+      <li><h3>I reply with times</h3><p>Your request comes straight to me. I write back with a few times, and you pick one.</p></li>
+      <li><h3>A real conversation</h3><p>You tell me where you&rsquo;re stuck. I ask the questions that surface what&rsquo;s underneath, and tell you straight whether I can help.</p></li>
       <li><h3>A clear next step</h3><p>A concrete sense of what working together would look like, and nothing you have to decide on the call.</p></li>
     </ol>
   </div>
@@ -202,7 +202,7 @@
       .then(function(){
         form.hidden=true;
         msg.className='form-msg ask__msg is-ok';
-        msg.innerHTML='<b>Got it. Thank you.</b>I&rsquo;ll reply by email with times that work.';
+        msg.innerHTML='<b>Got it. Thank you.</b>Your request came straight to me. I&rsquo;ll reply by email with a few times, and you pick one.';
         msg.focus();
         if(window.claTrack)window.claTrack('call_request',{page_path:location.pathname});
       })
@@ -212,6 +212,7 @@
         msg.className='form-msg ask__msg is-err';
         msg.innerHTML='That didn&rsquo;t send, and what you typed is still here. <a>Send it by email instead</a>, to scott@c-leveladvising.com.';
         msg.querySelector('a').href='mailto:scott@c-leveladvising.com?subject='+encodeURIComponent('30-minute call request')+'&body='+encodeURIComponent(body);
+        msg.focus();
       });
   });
 })();
