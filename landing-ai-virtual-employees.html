@@ -42,6 +42,7 @@
 .lp-result{max-width:760px;padding:26px 26px 28px;border:2px solid var(--ink);background:var(--card)}
 .lp-result--fit{border-color:var(--magenta)}
 .lp-result p{margin:0 0 22px;color:var(--ink-2);max-width:56ch}
+@media (max-width:380px){.lp-result{padding-inline:16px}.lp-result .btn{padding-inline:12px;font-size:1.125rem}}
 .lp-foot{display:flex;align-items:baseline;gap:12px 24px;flex-wrap:wrap;margin-top:22px}
 .lp-progress{margin:0;font:600 .875rem/1.2 var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
 .lp-progress:empty{display:none}
@@ -153,7 +154,7 @@
 
       <div class="lp-result lp-result--fit" data-result="fit" hidden>
         <h3 class="lp-q" tabindex="-1">You&rsquo;re exactly who this works for.</h3>
-        <p>Companies your size, with repetitive work concentrated where you said it is, typically hand 500+ hours a year to an AI virtual employee. Let&rsquo;s spend 30 minutes on where it would start in your business. No deck, no pressure.</p>
+        <p>For a company your size, with repetitive work where you said it is, I&rsquo;d estimate 500+ hours a year that an AI virtual employee could take on. That&rsquo;s an estimate from experience, not a promise. Let&rsquo;s spend 30 minutes on what the number looks like in your business, and where to start. No deck, no pressure.</p>
         <a id="ctaFit" class="btn btn--go" href="mailto:scott@c-leveladvising.com?subject=AI%20virtual%20employee%20fit%20check" data-where="fit-result">Book the 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
       </div>
       <div class="lp-result" data-result="nofit" hidden>

@@ -659,7 +659,9 @@ a[href^="mailto:"]{white-space:nowrap}
 .hbars__t span{display:block;height:100%;background:var(--blue)}
 .hbars__v{font:800 1.375rem/1 var(--display);text-align:right}
 .hbars li.is-flag .hbars__t span{background:var(--amber);outline:1.5px solid var(--ink)}
+.hbars--plain li{grid-template-columns:110px minmax(0,1fr)}
 .hbars__note{margin:14px 0 0;font-weight:600}
+.hbars__key{margin:6px 0 0;color:var(--ink-2);font-size:.9375rem;line-height:1.45}
 
 /* forms */
 .field{display:grid;gap:6px;margin-bottom:16px}
