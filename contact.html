@@ -24,11 +24,33 @@
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"If something's off, let's talk","item":"https://www.c-leveladvising.com/contact.html"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
+<style>
+.ask{align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.ask h1{font-size:clamp(2.6rem,5vw,4.25rem);max-width:12ch}
+.ask__quote{gap:14px 18px;margin-top:clamp(28px,4vw,48px);padding-top:clamp(24px,3vw,36px);border-top:2px solid var(--ink)}
+.ask__quote svg{width:32px;height:27px}
+.ask__quote blockquote{font-size:clamp(1.375rem,2vw,1.75rem);line-height:1.15}
+.ask .checklist__title{margin:0}
+.ask form{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.ask form[hidden]{display:none}
+.ask .field{align-content:start}
+.ask .field textarea{min-height:116px;resize:vertical;line-height:1.45}
+.ask__wide,.ask__send,.ask form > .ask__tip{grid-column:1/-1}
+.ask__send{justify-content:center;margin-top:4px}
+.ask__send[disabled]{opacity:.7;cursor:progress}
+.ask__tip{margin:0;font-size:.9375rem;line-height:1.45;color:var(--ink-3)}
+.ask__send + .ask__tip{margin-top:12px}
+.ask__msg{margin:0;outline-offset:6px}
+.ask__msg.is-err{margin-top:14px}
+.ask__msg a{color:inherit}
+.ask__msg b{display:block;margin-bottom:6px;font:800 1.75rem/1.1 var(--display);color:var(--ink)}
+@media (max-width:900px){.ask{display:flex;flex-direction:column;align-items:stretch;gap:0}.ask > div:first-child{display:contents}.ask h1{max-width:none}.ask .bookcard{order:1;margin-top:28px}.ask__quote{order:2}}
+@media (max-width:560px){.ask form{grid-template-columns:minmax(0,1fr)}.ask .bookcard__body{padding:18px 16px}}
+</style>
 <script src="site.js" defer></script>
 </head>
 <body>
@@ -47,53 +69,38 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
 <main id="main">
 <section class="page-head" aria-labelledby="page-h">
-  <div class="wrap page-head__grid">
+  <div class="wrap page-head__grid ask">
     <div>
       <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Contact</li></ol>
       <h1 id="page-h">If something&rsquo;s off, let&rsquo;s talk.</h1>
-      <p class="lede">Whether you need an operator inside the business, numbers you can trust, AI that does real work, a coach who&rsquo;ll tell you the truth, or help getting the business ready to sell, I&rsquo;d like to hear what you&rsquo;re working on. Thirty minutes, no deck, fully confidential.</p>
+      <p class="lede">Tell me what isn&rsquo;t working. We&rsquo;ll spend thirty minutes on it, fully confidential and with no deck, and I&rsquo;ll tell you straight whether I can help.</p>
+      <figure class="quote ask__quote">
+        <svg viewBox="0 0 46 38" aria-hidden="true"><path d="M0 38V22C0 9 7 2 19 0l2 6C14 8 11 12 11 18h8v20zm25 0V22C25 9 32 2 44 0l2 6c-7 2-10 6-10 12h8v20z"/></svg>
+        <blockquote>For the first time, we could see exactly where we made money&nbsp;&mdash; and we stopped being the bottleneck.</blockquote>
+        <figcaption>Founder and CEO, regional MSP. <a class="textlink" href="case-regional-msp-turnaround.html">Read the case</a></figcaption>
+      </figure>
     </div>
-    <dl class="facts">
-      <div><dt>First call</dt><dd>30 minutes</dd></div>
-      <div><dt>Confidential</dt><dd>Fully</dd></div>
-      <div><dt>Pressure</dt><dd>None</dd></div>
-      <div><dt>Deck</dt><dd>None</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="sec" id="book" aria-labelledby="book-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap split">
-    <div>
-      <h2 id="book-h">Book a 30&#8209;minute call.</h2>
-      <p class="lede">Email me and I&rsquo;ll reply with times that work. It helps to include:</p>
-      <ul class="prose" style="margin-top:14px">
-        <li>A line about your company: what you do and roughly how big you are</li>
-        <li>What isn&rsquo;t working, in your own words</li>
-        <li>Two or three times that suit you</li>
-      </ul>
-    </div>
-    <div class="bookcard">
-      <div class="checklist__top"><span class="checklist__title">Request a call</span></div>
+    <div class="bookcard" id="book">
+      <div class="checklist__top"><h2 class="checklist__title" id="book-h">Book a 30&#8209;minute call</h2></div>
       <div class="bookcard__body">
-        <span class="lbl">Email</span>
-        <p class="bookcard__addr">scott@c-leveladvising.com</p>
-        <div class="bookcard__acts">
-          <a class="btn btn--go" href="mailto:scott@c-leveladvising.com?subject=30-minute%20call" data-where="contact-card">Email Scott <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
-          <button class="btn btn--line" type="button" data-copy="scott@c-leveladvising.com">Copy address</button>
-        </div>
-        <p class="bookcard__msg" data-copy-msg role="status" aria-live="polite"></p>
-        <div class="bookcard__alt">
-          <span class="lbl">Prefer LinkedIn?</span>
-          <a class="textlink" href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">Message me on LinkedIn</a>
-        </div>
+        <form id="callForm" action="https://formspree.io/f/maejoyqr" method="POST" aria-labelledby="book-h">
+          <div class="field"><label for="c-name">Your name</label><input id="c-name" type="text" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="c-email">Work email</label><input id="c-email" type="email" name="email" autocomplete="email" required></div>
+          <div class="field ask__wide"><label for="c-need">What isn&rsquo;t working?</label><textarea id="c-need" name="message" rows="4" required aria-describedby="c-need-tip"></textarea><p class="ask__tip" id="c-need-tip">In your own words. A sentence is plenty.</p></div>
+          <div class="field"><label for="c-company">Company and rough size (optional)</label><input id="c-company" type="text" name="company" autocomplete="organization"></div>
+          <div class="field"><label for="c-times">Times that suit you (optional)</label><input id="c-times" type="text" name="times"></div>
+          <div class="hp" aria-hidden="true"><label for="c-hp">Leave this field empty</label><input id="c-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+          <input type="hidden" name="_subject" value="30-minute call request">
+          <button class="btn btn--go ask__send" type="submit">Request the call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></button>
+          <p class="ask__tip">This comes straight to me, and I&rsquo;ll reply with times that work.</p>
+        </form>
+        <p class="form-msg ask__msg" id="callMsg" role="status" tabindex="-1"></p>
       </div>
     </div>
   </div>
@@ -111,6 +118,31 @@
       <li><h3>An honest read</h3><p>I&rsquo;ll tell you straight whether I can help, and what I&rsquo;d focus on first if so.</p></li>
       <li><h3>A clear next step</h3><p>A concrete sense of what working together would look like, and nothing you have to decide on the call.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="sec sec--rule" aria-labelledby="mail-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap split">
+    <div>
+      <h2 id="mail-h">Rather just email?</h2>
+      <p class="lede">Whether you need an operator inside the business, numbers you can trust, AI that does real work, a coach who&rsquo;ll tell you the truth, or help getting the business ready to sell, I&rsquo;d like to hear what you&rsquo;re working on.</p>
+    </div>
+    <div class="bookcard">
+      <div class="bookcard__body">
+        <span class="lbl">Email</span>
+        <p class="bookcard__addr">scott@c-leveladvising.com</p>
+        <div class="bookcard__acts">
+          <a class="btn btn--line" href="mailto:scott@c-leveladvising.com?subject=30-minute%20call&amp;body=Company%20and%20rough%20size%3A%0A%0AWhat%20isn%27t%20working%3A%0A%0ATwo%20or%20three%20times%20that%20suit%20me%3A%0A" data-where="contact-card">Email Scott <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+          <button class="btn btn--line" type="button" data-copy="scott@c-leveladvising.com">Copy address</button>
+        </div>
+        <p class="bookcard__msg" data-copy-msg role="status" aria-live="polite"></p>
+        <div class="bookcard__alt">
+          <span class="lbl">Prefer LinkedIn?</span>
+          <a class="textlink" href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 </main>
@@ -152,5 +184,37 @@
     <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
   </div>
 </footer>
+<script>
+/* Call request: send the Formspree form without leaving the page. If it can't send, hand over an email with
+   everything already typed. Without JS (or without fetch) the form posts normally. */
+(function(){
+  'use strict';
+  var form=document.getElementById('callForm'),msg=document.getElementById('callMsg');
+  if(!form||!msg||!window.fetch||!window.FormData)return;
+  var btn=form.querySelector('button[type="submit"]'),label=btn.innerHTML;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=form.elements;
+    btn.disabled=true;btn.textContent='Sending\u2026';
+    msg.className='form-msg ask__msg';msg.textContent='';
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);})
+      .then(function(){
+        form.hidden=true;
+        msg.className='form-msg ask__msg is-ok';
+        msg.innerHTML='<b>Got it. Thank you.</b>I&rsquo;ll reply by email with times that work.';
+        msg.focus();
+        if(window.claTrack)window.claTrack('call_request',{page_path:location.pathname});
+      })
+      .catch(function(){
+        btn.disabled=false;btn.innerHTML=label;
+        var body='Name: '+f.name.value+'\n\nWhat isn\u2019t working: '+f.message.value+'\n\nCompany and rough size: '+f.company.value+'\n\nTimes that suit me: '+f.times.value+'\n';
+        msg.className='form-msg ask__msg is-err';
+        msg.innerHTML='That didn&rsquo;t send, and what you typed is still here. <a>Send it by email instead</a>, to scott@c-leveladvising.com.';
+        msg.querySelector('a').href='mailto:scott@c-leveladvising.com?subject='+encodeURIComponent('30-minute call request')+'&body='+encodeURIComponent(body);
+      });
+  });
+})();
+</script>
 </body>
 </html>
