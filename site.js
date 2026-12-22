@@ -112,12 +112,14 @@
       row.appendChild(t);row.appendChild(x);log.appendChild(row);log.scrollTop=log.scrollHeight;
       return x;
     };
-    var finish=function(o){
+    var finish=function(o,auto){
       out.innerHTML='';
-      var h=doc.createElement('h4');h.textContent=o.head;out.appendChild(h);
+      var h=doc.createElement('h3');h.textContent=o.head;out.appendChild(h);
       var ul=doc.createElement('ul');o.lines.forEach(function(l){var li=doc.createElement('li');li.textContent=l;ul.appendChild(li);});out.appendChild(ul);
       var p=doc.createElement('p');p.textContent=o.cmp;out.appendChild(p);
       out.classList.add('is-on');
+      /* the result can land below the fold: show it, unless the visitor asked for nothing or has moved on */
+      if(!auto&&screenEl.getBoundingClientRect().top<window.innerHeight&&out.getBoundingClientRect().bottom>window.innerHeight)out.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
     };
     var start=function(key,auto){
       var t=TASKS[key];if(!t)return;var me=++run;clearTimeout(timer);
@@ -125,21 +127,20 @@
       btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-task')===key?'true':'false');});
       title.textContent=t.title;out.classList.remove('is-on');log.innerHTML='';
       if(!auto)track('demo_task',{task:key});
-      if(reduce){t.steps.forEach(function(s,i){line(s,i===t.steps.length-1?'ok':'');});finish(t.out);return;}
+      if(reduce){t.steps.forEach(function(s,i){line(s,i===t.steps.length-1?'ok':'');});finish(t.out,auto);return;}
       var i=0,prev=line('Dispatching the virtual employee','now');
       var next=function(){
         if(me!==run)return;
         if(prev)prev.className='';
         if(i<t.steps.length){prev=line(t.steps[i],i===t.steps.length-1?'ok':'now');i++;timer=setTimeout(next,520);}
-        else finish(t.out);
+        else finish(t.out,auto);
       };
       timer=setTimeout(next,380);
     };
     btns.forEach(function(b){b.addEventListener('click',function(){
       start(b.getAttribute('data-task'));
       /* on a phone the screen sits below the buttons: bring it into view */
-      var r=screenEl.getBoundingClientRect();
-      if(r.top>window.innerHeight*.6)screenEl.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+      if(screenEl.getBoundingClientRect().top>window.innerHeight*.6)screenEl.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
     });});
     /* run the first task once on its own when the panel comes into view, so it never sits blank */
     if(btns.length){
