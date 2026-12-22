@@ -21,13 +21,11 @@
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"The work, and what it changed","item":"https://www.c-leveladvising.com/case-studies.html"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
-.cases-idx .flights .eng .lbl{margin-top:10px;font:600 .8125rem/1.3 var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
 </style>
 <script src="site.js" defer></script>
 </head>
@@ -47,7 +45,7 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -58,7 +56,13 @@
       <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Case studies</li></ol>
       <h1 id="page-h">The work, and what it changed.</h1>
       <p class="lede">Anonymized stories from real engagements: the recurring before/after of bringing an operator inside the business. Client quotes are shared with permission.</p>
+      <p class="page-head__acts"><a class="btn btn--go" href="contact.html" data-where="page-head">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></p>
     </div>
+    <figure class="quote quote--side">
+      <svg viewBox="0 0 46 38" aria-hidden="true"><path d="M0 38V22C0 9 7 2 19 0l2 6C14 8 11 12 11 18h8v20zm25 0V22C25 9 32 2 44 0l2 6c-7 2-10 6-10 12h8v20z"/></svg>
+      <blockquote>When the buyers dug in, everything held up. That&rsquo;s exactly what we&rsquo;d built for.</blockquote>
+      <figcaption>Owner, healthcare services</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -67,48 +71,69 @@
   <div class="wrap">
     <div class="sec__head">
       <h2 id="cases-h">Results, start to finish.</h2>
-      <p>Every one is a real client, anonymized, with the numbers as they finished. Open a case for the situation, what I did and the client&rsquo;s own words.</p>
+      <p>Seven real clients, anonymized, with the numbers as they finished. Each line runs for the length of the engagement. Open one for what I did and the client&rsquo;s own words.</p>
     </div>
-    <table class="flights">
-      <thead><tr><th scope="col">Engagement</th><th scope="col">Length</th><th scope="col">Result</th></tr></thead>
-      <tbody>
-        <tr>
-          <td class="eng"><a href="case-regional-msp-turnaround.html">From scaling chaos to operating control</a><span>Revenue had nearly doubled but profit was flat and everything routed through the founder.</span><span class="lbl">Fractional COO &middot; Managed IT services, about $24M revenue</span></td>
-          <td class="dur">14 months</td>
-          <td><div class="result"><span class="flag">+9 pts</span><span>operating margin recovered</span></div></td>
-        </tr>
-        <tr>
-          <td class="eng"><a href="case-margin-recovery.html">Finding the margin leaks in a services firm</a><span>Busier than ever, steadily less profitable, and no view of which work actually paid.</span><span class="lbl">Profitability &middot; Professional services &middot; Fractional COO</span></td>
-          <td class="dur">10 months</td>
-          <td><div class="result"><span class="flag">+11 pts</span><span>gross margin recovered</span></div></td>
-        </tr>
-        <tr>
-          <td class="eng"><a href="case-founder-to-ceo.html">From founder bottleneck to scalable CEO</a><span>The founder was the bottleneck for every decision; the business couldn&rsquo;t run without them.</span><span class="lbl">CEO coaching &middot; B2B technology</span></td>
-          <td class="dur">12 months</td>
-          <td><div class="result"><span class="flag">70%</span><span>fewer decisions to the founder</span></div></td>
-        </tr>
-        <tr>
-          <td class="eng"><a href="case-exit-readiness.html">Building an exit&#8209;ready business</a><span>Strong business, messy operations: not yet ready to withstand buyer scrutiny.</span><span class="lbl">Exit readiness &middot; Healthcare services &middot; Fractional COO</span></td>
-          <td class="dur">14 months</td>
-          <td><div class="result"><span class="flag">Clean</span><span>diligence-ready financials</span></div></td>
-        </tr>
-        <tr>
-          <td class="eng"><a href="case-ai-rollout-services-firm.html">A safe AI rollout at a services firm</a><span>Pressure to adopt AI, real fear of doing it badly, so nothing had shipped.</span><span class="lbl">AI agents and automation &middot; Professional services &middot; AI advisor</span></td>
-          <td class="dur">6 months</td>
-          <td><div class="result"><span class="flag">3</span><span>workflows live in production</span></div></td>
-        </tr>
-        <tr>
-          <td class="eng"><a href="case-virtual-employee-deployment.html">Deploying AI virtual employees that run 24/7</a><span>Capacity was the constraint; hiring was slow and costly. AI employees filled the gap.</span><span class="lbl">AI virtual employees &middot; B2B services &middot; AI advisor</span></td>
-          <td class="dur">5 months</td>
-          <td><div class="result"><span class="flag">24/7</span><span>continuous coverage</span></div></td>
-        </tr>
-        <tr>
-          <td class="eng"><a href="case-visibility-overhaul.html">From manual reporting to real&#8209;time visibility</a><span>Stale spreadsheets, six weeks behind, replaced with dashboards leadership acts on now.</span><span class="lbl">Real numbers and visibility &middot; Managed IT services &middot; Fractional COO</span></td>
-          <td class="dur">8 months</td>
-          <td><div class="result"><span class="flag">6 wks &rarr; live</span><span>reporting lag eliminated</span></div></td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="landed landed--all">
+      <ol class="landed__list">
+        <li style="--m:14">
+          <div class="landed__who"><a href="case-regional-msp-turnaround.html">From scaling chaos to operating control</a><span>Revenue had nearly doubled but profit was flat and everything routed through the founder.</span><b class="lbl">Fractional COO &middot; Managed IT services, about $24M revenue</b></div>
+          <div class="landed__track">
+            <div class="landed__call"><span class="flag">+9 pts</span><span class="landed__what">operating margin recovered</span></div>
+            <div class="landed__route" aria-hidden="true"><i class="landed__course"></i><i class="landed__fix"></i></div>
+            <span class="landed__mo">14 months</span>
+          </div>
+        </li>
+        <li style="--m:10">
+          <div class="landed__who"><a href="case-margin-recovery.html">Finding the margin leaks in a services firm</a><span>Busier than ever, steadily less profitable, and no view of which work actually paid.</span><b class="lbl">Profitability &middot; Professional services &middot; Fractional COO</b></div>
+          <div class="landed__track">
+            <div class="landed__call"><span class="flag">+11 pts</span><span class="landed__what">gross margin recovered</span></div>
+            <div class="landed__route" aria-hidden="true"><i class="landed__course"></i><i class="landed__fix"></i></div>
+            <span class="landed__mo">10 months</span>
+          </div>
+        </li>
+        <li style="--m:12">
+          <div class="landed__who"><a href="case-founder-to-ceo.html">From founder bottleneck to scalable CEO</a><span>The founder was the bottleneck for every decision; the business couldn&rsquo;t run without them.</span><b class="lbl">CEO coaching &middot; B2B technology</b></div>
+          <div class="landed__track">
+            <div class="landed__call"><span class="flag">70%</span><span class="landed__what">fewer decisions to the founder</span></div>
+            <div class="landed__route" aria-hidden="true"><i class="landed__course"></i><i class="landed__fix"></i></div>
+            <span class="landed__mo">12 months</span>
+          </div>
+        </li>
+        <li style="--m:14">
+          <div class="landed__who"><a href="case-exit-readiness.html">Building an exit&#8209;ready business</a><span>Strong business, messy operations: not yet ready to withstand buyer scrutiny.</span><b class="lbl">Exit readiness &middot; Healthcare services &middot; Fractional COO</b></div>
+          <div class="landed__track">
+            <div class="landed__call"><span class="flag">Clean</span><span class="landed__what">diligence-ready financials</span></div>
+            <div class="landed__route" aria-hidden="true"><i class="landed__course"></i><i class="landed__fix"></i></div>
+            <span class="landed__mo">14 months</span>
+          </div>
+        </li>
+        <li class="is-early" style="--m:6">
+          <div class="landed__who"><a href="case-ai-rollout-services-firm.html">A safe AI rollout at a services firm</a><span>Pressure to adopt AI, real fear of doing it badly, so nothing had shipped.</span><b class="lbl">AI agents and automation &middot; Professional services &middot; AI advisor</b></div>
+          <div class="landed__track">
+            <div class="landed__call"><span class="flag">3</span><span class="landed__what">workflows live in production</span></div>
+            <div class="landed__route" aria-hidden="true"><i class="landed__course"></i><i class="landed__fix"></i></div>
+            <span class="landed__mo">6 months</span>
+          </div>
+        </li>
+        <li class="is-early" style="--m:5">
+          <div class="landed__who"><a href="case-virtual-employee-deployment.html">Deploying AI virtual employees that run 24/7</a><span>Capacity was the constraint; hiring was slow and costly. AI employees filled the gap.</span><b class="lbl">AI virtual employees &middot; B2B services &middot; AI advisor</b></div>
+          <div class="landed__track">
+            <div class="landed__call"><span class="flag">24/7</span><span class="landed__what">continuous coverage</span></div>
+            <div class="landed__route" aria-hidden="true"><i class="landed__course"></i><i class="landed__fix"></i></div>
+            <span class="landed__mo">5 months</span>
+          </div>
+        </li>
+        <li style="--m:8">
+          <div class="landed__who"><a href="case-visibility-overhaul.html">From manual reporting to real&#8209;time visibility</a><span>Stale spreadsheets, six weeks behind, replaced with dashboards leadership acts on now.</span><b class="lbl">Real numbers and visibility &middot; Managed IT services &middot; Fractional COO</b></div>
+          <div class="landed__track">
+            <div class="landed__call"><span class="flag">6 wks <svg class="arr" viewBox="0 0 20 20" role="img" aria-label="to"><path d="M2 10h14M11 4.5l5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="3" fill="none"/></svg> live</span><span class="landed__what">reporting lag eliminated</span></div>
+            <div class="landed__route" aria-hidden="true"><i class="landed__course"></i><i class="landed__fix"></i></div>
+            <span class="landed__mo">8 months</span>
+          </div>
+        </li>
+      </ol>
+      <div class="landed__axis" aria-hidden="true"><span class="lbl">Months from the first week</span><div class="landed__scale"><i class="k" style="left:0.00%"></i><i style="left:7.14%"></i><i style="left:14.29%"></i><i style="left:21.43%"></i><i style="left:28.57%"></i><i style="left:35.71%"></i><i style="left:42.86%"></i><i style="left:50.00%"></i><i style="left:57.14%"></i><i style="left:64.29%"></i><i style="left:71.43%"></i><i style="left:78.57%"></i><i style="left:85.71%"></i><i style="left:92.86%"></i><i class="k" style="left:100.00%"></i><span style="left:0">0</span><span style="left:21.43%">3</span><span style="left:42.86%">6</span><span style="left:64.29%">9</span><span style="left:85.71%">12</span><span style="left:100%">14</span></div></div>
+    </div>
   </div>
 </section>
 

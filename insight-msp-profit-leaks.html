@@ -22,9 +22,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","datePublished":"2026-12-14","dateModified":"2026-12-14","headline":"Where MSPs lose profit, and how to find it","description":"Where MSPs lose margin: unbilled work, agreements that stopped billing, prices that drifted from the quote, and clients that cost more than they pay.","url":"https://www.c-leveladvising.com/insight-msp-profit-leaks.html","author":{"@id":"https://www.c-leveladvising.com/#scott","name":"Scott Gordon"},"publisher":{"@id":"https://www.c-leveladvising.com/#org","name":"C-Level Advising"},"image":"https://www.c-leveladvising.com/og-image.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.c-leveladvising.com/insights.html"},{"@type":"ListItem","position":3,"name":"Where MSPs lose profit, and how to find it","item":"https://www.c-leveladvising.com/insight-msp-profit-leaks.html"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
@@ -49,7 +48,7 @@
       <a href="insights.html" aria-current="true">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -67,28 +66,32 @@
 
 <section class="sec" aria-label="Article">
   <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
+  <div class="wrap art">
     <div class="prose">
       <p>An MSP can grow revenue every year and still keep less of each dollar. When I look inside one, the gap rarely comes from one big mistake. It comes from small leaks in four places, each too small to show up in a monthly P&amp;L and too spread out for anyone to own.</p>
-      <h2>1. Work done, never billed</h2>
+      <h2 id="leak-1-work-done-never-billed">1. Work done, never billed</h2>
       <p>A ticket gets closed as billable and never reaches an invoice. Project hours run over the estimate, and nobody writes a change order. A tech sets up an add-on during a visit and never tells billing. Each one is small. Together they repeat every month.</p>
       <p><strong>How to check:</strong> take one month of billable tickets and project time from your PSA and match each line to an invoice line. Anything without a match is either a write-off someone chose or revenue nobody chose to give away. You only find out which by looking.</p>
-      <h2>2. Agreements that stopped billing</h2>
+      <h2 id="leak-2-agreements-that-stopped-billing">2. Agreements that stopped billing</h2>
       <p>A client adds seats and the agreement never changes. A contract auto-renews, but its billing schedule ends with the original term. A recurring line drops off when you move from one billing system to another. Your team keeps doing the work. The invoice quietly stops asking for it.</p>
       <p><strong>How to check:</strong> list every active agreement with what it should bill (seats, devices, services and rate) and compare it to what you actually invoiced last month. Then compare the seat and device counts in your RMM and licensing portals to what each agreement charges for.</p>
-      <h2>3. Prices that drifted from the quote</h2>
+      <h2 id="leak-3-prices-that-drifted-from-the-quote">3. Prices that drifted from the quote</h2>
       <p>The quote said one price and the invoice says another. A discount given to win the deal never expired. A vendor raised your cost and the client&rsquo;s price never moved. Nothing looks wrong on any single invoice.</p>
       <p><strong>How to check:</strong> compare the price and quantity on each recurring invoice line to the signed quote or contract. Look at what different clients pay for the same service. Then check which of last year&rsquo;s vendor increases made it into your prices.</p>
-      <h2>4. Clients and techs that cost more than they bring in</h2>
+      <h2 id="leak-4-clients-and-techs-that-cost-more-than-they-bri">4. Clients and techs that cost more than they bring in</h2>
       <p>Some clients generate far more tickets than their agreement pays for. Some techs spend much of their week on work that doesn&rsquo;t bill. A blended margin hides both: the profitable clients carry the unprofitable ones, and nobody can say which is which.</p>
       <p><strong>How to check:</strong> work out true profit by client, with labor allocated from actual time rather than an average, then look at the same numbers by tech. It is the slowest of the four to do by hand, and the one that changes the most decisions: what to reprice, what to restructure, and where your best people should spend their week.</p>
-      <h2>Why the leaks last</h2>
+      <h2 id="why-the-leaks-last">Why the leaks last</h2>
       <p>Nobody owns them. Billing assumes service will flag changes. Service assumes billing has it. Finance closes the month from the invoices it has, not the ones it should have. And by the time a monthly P&amp;L shows margin slipping, the work that caused it is weeks old.</p>
       <p>The fix isn&rsquo;t a one-time cleanup. It&rsquo;s a weekly check that ties tickets, agreements, quotes and invoices together, with someone accountable for every line that doesn&rsquo;t match. I check the numbers with <a class="textlink" href="https://operatorseye.com/">Operators Eye</a>, my own platform, or with the systems you already run, whichever fits your shop.</p>
-      <h2>What it looked like at one MSP</h2>
+      <h2 id="what-it-looked-like-at-one-msp">What it looked like at one MSP</h2>
       <p>At a regional MSP with about $24M in revenue, the first step was rebuilding the P&amp;L so margin could be read by service line, client and team. Over 14 months, operating margin recovered 9 points. That was a fractional COO engagement, not the profit-share offer. <a class="textlink" href="case-regional-msp-turnaround.html">Read the case study</a>.</p>
       <p>For the right MSP, I can also skip the monthly fee: a setup fee covers an opening audit, then I&rsquo;m paid a share of the extra profit I add. <a class="textlink" href="msp.html">See the MSP profit-share offer</a>.</p>
     </div>
+    <aside class="art-side">
+      <nav aria-label="On this page"><span class="lbl">On this page</span><ol><li><a href="#leak-1-work-done-never-billed">1. Work done, never billed</a></li><li><a href="#leak-2-agreements-that-stopped-billing">2. Agreements that stopped billing</a></li><li><a href="#leak-3-prices-that-drifted-from-the-quote">3. Prices that drifted from the quote</a></li><li><a href="#leak-4-clients-and-techs-that-cost-more-than-they-bri">4. Clients and techs that cost more than they bring in</a></li><li><a href="#why-the-leaks-last">Why the leaks last</a></li><li><a href="#what-it-looked-like-at-one-msp">What it looked like at one MSP</a></li></ol></nav>
+      <div class="art-side__call"><p>Want this in your business? Thirty minutes, no deck.</p><a class="btn btn--go" href="contact.html" data-where="article-side">Book a call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></div>
+    </aside>
   </div>
 </section>
 

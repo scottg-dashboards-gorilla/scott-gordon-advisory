@@ -24,9 +24,8 @@
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Case Studies","item":"https://www.c-leveladvising.com/case-studies.html"},{"@type":"ListItem","position":3,"name":"From scaling chaos to operating control","item":"https://www.c-leveladvising.com/case-regional-msp-turnaround.html"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <script src="site.js" defer></script>
@@ -47,7 +46,7 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -96,7 +95,7 @@
     <div class="outcomes">
       <div><span class="flag">+9 pts</span><p>Operating margin recovered</p></div>
       <div><span class="flag">70%</span><p>Fewer decisions routed to the founder</p></div>
-      <div><span class="flag">6 wks &rarr; live</span><p>Reporting lag eliminated</p></div>
+      <div><span class="flag">6 wks <svg class="arr" viewBox="0 0 20 20" role="img" aria-label="to"><path d="M2 10h14M11 4.5l5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="3" fill="none"/></svg> live</span><p>Reporting lag eliminated</p></div>
     </div>
 
     <div class="ba" style="margin-top:40px">
@@ -115,10 +114,10 @@
       <div class="ba__side ba__after">
         <div class="ba__tag"><b>After</b><span class="lbl">Live margin by service line</span></div>
         <ul class="hbars" aria-label="Margin by service line">
-          <li><span class="hbars__k">Managed IT</span><span class="hbars__t"><span style="width:84%"></span></span><span class="hbars__v num">42%</span></li>
-          <li><span class="hbars__k">Support</span><span class="hbars__t"><span style="width:76%"></span></span><span class="hbars__v num">38%</span></li>
-          <li><span class="hbars__k">Projects</span><span class="hbars__t"><span style="width:62%"></span></span><span class="hbars__v num">31%</span></li>
-          <li class="is-flag"><span class="hbars__k">Hardware</span><span class="hbars__t"><span style="width:18%"></span></span><span class="hbars__v num">9%</span></li>
+          <li><span class="hbars__k">Managed IT</span><span class="hbars__t"><span style="width:42%"></span></span><span class="hbars__v num">42%</span></li>
+          <li><span class="hbars__k">Support</span><span class="hbars__t"><span style="width:38%"></span></span><span class="hbars__v num">38%</span></li>
+          <li><span class="hbars__k">Projects</span><span class="hbars__t"><span style="width:31%"></span></span><span class="hbars__v num">31%</span></li>
+          <li class="is-flag"><span class="hbars__k">Hardware</span><span class="hbars__t"><span style="width:9%"></span></span><span class="hbars__v num">9%</span></li>
         </ul>
         <p class="hbars__note">An owner assigned to each line, reviewed weekly.</p>
       </div>

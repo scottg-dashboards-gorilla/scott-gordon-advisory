@@ -25,14 +25,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"AI employees that never clock out","item":"https://www.c-leveladvising.com/ai.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an AI virtual employee?","acceptedAnswer":{"@type":"Answer","text":"An AI agent that owns a defined job, such as invoice reconciliation, AR follow-up, report preparation, or account monitoring. It runs around the clock, is supervised by your team, and costs a fraction of traditional headcount."}},{"@type":"Question","name":"Is it safe to give AI access to our data?","acceptedAnswer":{"@type":"Answer","text":"Yes, when it is scoped properly. Access is limited to what the task requires, anything outbound gets human sign-off, and every automation has a kill switch. That deployment discipline is the core of the service."}},{"@type":"Question","name":"What does an AI virtual employee cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on the job and the data. For one client, it came to about a fifth of the cost of a hire, including deployment, oversight, and running costs. That is one result, not a promise. The ROI calculator on this site gives a first estimate based on your numbers."}},{"@type":"Question","name":"Where should a company start with AI?","acceptedAnswer":{"@type":"Answer","text":"Internal, low-stakes, high-volume work: reporting, reconciliation, and drafting. Prove it there, measure the result, then expand. Never customer-facing first."}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
 /* ai.html only */
-.ai-acts{margin:30px 0 0}
 .ai-factnote{margin:12px 0 0;font-size:.9375rem;line-height:1.45;color:var(--ink-3)}
 .ai-factnote .textlink{font-size:.9375rem}
 .ai-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -129,7 +127,7 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -139,17 +137,45 @@
     <div>
       <ol class="crumbs"><li><a href="index.html">Home</a></li><li>AI</li></ol>
       <h1 id="page-h">AI employees that never clock&nbsp;out.</h1>
-      <p class="lede">I&rsquo;ve become an expert in AI virtual employees: AI agents that run workflows around the clock at a fraction of the cost of traditional headcount. I also help businesses launch them <strong>safely</strong>, enabling users, protecting data integrity, and overseeing the whole project end to end.</p>
-      <p class="ai-acts"><a class="btn btn--go" href="contact.html" data-where="page-head">Book a call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></p>
+      <p class="lede">AI virtual employees are AI agents that run a defined job around the clock, at a fraction of the cost of a hire. I build them, launch them <strong>safely</strong>, train your people to work with them, and stay accountable for the whole project.</p>
+      <p class="page-head__acts"><a class="btn btn--go" href="contact.html" data-where="page-head">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></p>
     </div>
     <div>
       <dl class="facts">
         <div><dt>Coverage</dt><dd>24/7, every day</dd></div>
         <div><dt>Cost</dt><dd>~1/5 of a hire</dd></div>
         <div><dt>Time to set up</dt><dd>Weeks</dd></div>
-        <div><dt>Overseen and accountable</dt><dd>100%</dd></div>
+        <div><dt>Overseen by</dt><dd>A person, always</dd></div>
       </dl>
       <p class="ai-factnote">Cost and setup time are client results, not promises. Cost includes deployment, oversight and running costs. <a class="textlink" href="#faq-cost" data-open-faq>See the cost question below</a>, or <a class="textlink" href="insight-ai-virtual-employee-cost.html">read the cost guide</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--ink" id="demo" aria-labelledby="demo-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="demo-h">Watch one work.</h2>
+      <p>Pick a task. You&rsquo;ll see each step it takes, what it finishes, and what it hands to a person.</p>
+    </div>
+    <div class="mfd" data-mfd>
+      <div class="mfd__ctl">
+        <div class="mfd__status"><span class="mfd__dot" aria-hidden="true"></span>Online, 24/7<span class="mfd__clock" data-clock aria-hidden="true">--:--:--</span></div>
+        <p class="mfd__ask" id="ask">Assign a task</p>
+        <div class="tasks" role="group" aria-labelledby="ask">
+          <button class="task" type="button" data-task="invoices" aria-pressed="false">Reconcile open invoices <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+          <button class="task" type="button" data-task="followups" aria-pressed="false">Draft collection follow-ups <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+          <button class="task" type="button" data-task="risk" aria-pressed="false">Flag at-risk accounts <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+          <button class="task" type="button" data-task="brief" aria-pressed="false">Compile the daily ops brief <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+        </div>
+        <p class="mfd__note">Illustrative, with sample data. Real deployments run against your own systems. <a href="ai-ai-virtual-employees.html">What a virtual employee is</a> &middot; <a href="roi-calculator.html">Estimate the savings</a></p>
+      </div>
+      <div class="mfd__screen">
+        <div class="mfd__bar"><span>Virtual employee:</span><span data-title>Operations</span></div>
+        <div class="mfd__log" data-log aria-live="polite"><div><span class="t">--:--</span><span>Idle. Pick a task to dispatch the virtual employee.</span></div></div>
+        <div class="mfd__out" data-out aria-live="polite"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -158,7 +184,7 @@
   <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
   <div class="wrap">
     <div class="sec__head">
-      <h2 id="cmp-h">Headcount, reimagined.</h2>
+      <h2 id="cmp-h">A hire and an AI employee, side by side.</h2>
       <p>The same job, two ways to staff it.</p>
     </div>
     <div class="ai-cmp__bar" data-cmp-bar hidden>
@@ -177,9 +203,9 @@
         <tr><th scope="row">Coverage</th><td class="c-h" data-label="Human hire">8 hrs/day, weekdays</td><td class="c-a" data-label="AI virtual employee">24/7, every day</td></tr>
         <tr><th scope="row">Cost</th><td class="c-h" data-label="Human hire">Full salary + benefits</td><td class="c-a" data-label="AI virtual employee">A fraction, usage-based</td></tr>
         <tr><th scope="row">Time to get going</th><td class="c-h" data-label="Human hire">Weeks to months</td><td class="c-a" data-label="AI virtual employee">Weeks to set up, depending on the job and the data</td></tr>
-        <tr><th scope="row">Consistency</th><td class="c-h" data-label="Human hire">Varies by day and person</td><td class="c-a" data-label="AI virtual employee">Identical, every time</td></tr>
+        <tr><th scope="row">Consistency</th><td class="c-h" data-label="Human hire">Varies by day and person</td><td class="c-a" data-label="AI virtual employee">Follows the same steps every time</td></tr>
         <tr><th scope="row">After-hours and weekends</th><td class="c-h" data-label="Human hire">Overtime, if at all</td><td class="c-a" data-label="AI virtual employee">Always on</td></tr>
-        <tr><th scope="row">Scaling up</th><td class="c-h" data-label="Human hire">Recruit, interview, hire</td><td class="c-a" data-label="AI virtual employee">Clone instantly</td></tr>
+        <tr><th scope="row">Scaling up</th><td class="c-h" data-label="Human hire">Recruit, interview, hire</td><td class="c-a" data-label="AI virtual employee">Set up another from the same build</td></tr>
       </tbody>
     </table>
     <p class="ai-note">AI virtual employees don&rsquo;t replace your team. They take the repetitive, around-the-clock load off it, so your people do the work that actually needs a human.</p>

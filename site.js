@@ -100,7 +100,7 @@
     };
     var log=mfd.querySelector('[data-log]'),out=mfd.querySelector('[data-out]'),title=mfd.querySelector('[data-title]'),clock=mfd.querySelector('[data-clock]');
     var btns=[].slice.call(mfd.querySelectorAll('[data-task]'));
-    var reduce=reduceMotion;
+    var screenEl=log.parentNode,reduce=reduceMotion;
     var pad=function(n){return String(n).padStart(2,'0');};
     var stamp=function(){var d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());};
     if(clock){clock.textContent=stamp();setInterval(function(){clock.textContent=stamp();},1000);}
@@ -135,13 +135,18 @@
       };
       timer=setTimeout(next,380);
     };
-    btns.forEach(function(b){b.addEventListener('click',function(){start(b.getAttribute('data-task'));});});
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      start(b.getAttribute('data-task'));
+      /* on a phone the screen sits below the buttons: bring it into view */
+      var r=screenEl.getBoundingClientRect();
+      if(r.top>window.innerHeight*.6)screenEl.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+    });});
     /* run the first task once on its own when the panel comes into view, so it never sits blank */
     if(btns.length){
       var first=btns[0].getAttribute('data-task');
       if('IntersectionObserver' in window){
         var dio=new IntersectionObserver(function(en){if(en[0].isIntersecting){dio.disconnect();if(run===0)start(first,true);}},{threshold:.35});
-        dio.observe(mfd);
+        dio.observe(screenEl);
       } else start(first,true);
     }
   }

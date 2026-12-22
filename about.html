@@ -24,9 +24,8 @@
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://www.c-leveladvising.com/#scott","name":"Scott Gordon","jobTitle":"Fractional COO / President and CEO Coach","worksFor":{"@id":"https://www.c-leveladvising.com/#org"},"description":"Founder of C-Level Advising. 25 years as COO and President of DataPrise, through its sale to private equity; fractional COO to owner-led firms since 2021. Puts companies on real numbers and deploys AI agents and automation safely. Built Operators Eye, a platform for one set of numbers an owner can trust.","email":"scott@c-leveladvising.com","url":"https://www.c-leveladvising.com/about.html","sameAs":["https://www.linkedin.com/in/scott-gordon-7668b12/"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
@@ -54,7 +53,7 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -65,17 +64,16 @@
       <ol class="crumbs"><li><a href="index.html">Home</a></li><li>About</li></ol>
       <h1 id="page-h">Seeing what leadership can&rsquo;t, then fixing it.</h1>
       <p class="lede">I&rsquo;m Scott Gordon. I step inside growing businesses, find what&rsquo;s holding them back, and stay to fix it.</p>
+      <p class="page-head__acts"><a class="btn btn--go" href="contact.html" data-where="page-head">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></p>
     </div>
     <div>
-      <div class="crew">
-        <div class="crew__photo" aria-hidden="true">
-          <span class="crew__mono">SG</span>
-          <span class="lbl">Operator</span>
-        </div>
+      <div class="crew crew--stack">
+        <!-- headshot: drop a .crew__photo block with the portrait in here, before .crew__body -->
         <div class="crew__body">
           <div class="crew__name">Scott Gordon</div>
-          <div class="crew__role">Fractional COO / President. 25 years as COO and President of DataPrise, through its sale to private equity; founded C&#8209;Level Advising in 2021.</div>
+          <div class="crew__role">Fractional COO / President, and founder of C&#8209;Level Advising</div>
         </div>
+        <div class="career" role="img" aria-label="30 years to scale: 25 as COO and President of DataPrise, through its sale to private equity, then C-Level Advising since 2021."><div class="career__bar" aria-hidden="true"><i></i><i></i></div><div class="career__who" aria-hidden="true"><span><b>DataPrise</b> COO and President, 25 years, through its sale to private equity</span><span><b>C&#8209;Level Advising</b> since 2021</span></div></div>
         <ul class="logbook" aria-label="Track record">
           <li><b class="num">30</b> years operating and scaling</li>
           <li><b class="num">20+</b> companies advised since 2021</li>

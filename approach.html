@@ -24,9 +24,8 @@
 <meta property="og:image" content="https://www.c-leveladvising.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Find the gaps. Fill them. Build a business that runs better","item":"https://www.c-leveladvising.com/approach.html"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
@@ -56,7 +55,7 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -67,7 +66,9 @@
       <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Approach</li></ol>
       <h1 id="page-h">Find the gaps. Fill them. Build a business that runs better.</h1>
       <p class="lede">Most CEOs sense something&rsquo;s off but can&rsquo;t pinpoint it. I bring an operator&rsquo;s eye to find the real issue, then stay to fix it. Not a diagnosis and a slide deck: an embedded partner who owns the outcome.</p>
+      <p class="page-head__acts"><a class="btn btn--go" href="contact.html" data-where="page-head">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a><a class="textlink" href="case-studies.html">See the results</a></p>
     </div>
+    <figure class="draw-card"><svg viewBox="0 0 360 292" role="img" aria-label="After: each area has an owner, and one weekly report reaches you."><path d="M62 196V214M30 238V214H94V238M62 214V238M180 196V214M148 238V214H212V238M180 214V238M298 196V214M266 238V214H330V238M298 214V238" fill="none" stroke="#12161A" stroke-width="1.6"/><path d="M23.5 237.5h13v13h-13zM55.5 237.5h13v13h-13zM87.5 237.5h13v13h-13zM141.5 237.5h13v13h-13zM173.5 237.5h13v13h-13zM205.5 237.5h13v13h-13zM259.5 237.5h13v13h-13zM291.5 237.5h13v13h-13zM323.5 237.5h13v13h-13z" fill="#12161A"/><path class="c-course c-live" pathLength="1" d="M62 154V112H180V56"/><path class="c-course c-live" pathLength="1" d="M298 154V112H180"/><path class="c-course c-live" pathLength="1" d="M180 154V112"/><path d="M62 144l10 18h-20zM180 144l10 18h-20zM298 144l10 18h-20z" fill="#12161A"/><text class="c-txt" x="62" y="185" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#FBFCFA" stroke-width="5" stroke-linejoin="round">SALES</text><text class="c-txt" x="180" y="185" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#FBFCFA" stroke-width="5" stroke-linejoin="round">DELIVERY</text><text class="c-txt" x="298" y="185" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#FBFCFA" stroke-width="5" stroke-linejoin="round">FINANCE</text><circle class="c-start" cx="180" cy="38" r="19"/><text class="c-txt" x="180" y="43.5" font-size="15" text-anchor="middle">YOU</text><rect x="212" y="66" width="140" height="30" fill="#FBFCFA" stroke="#12161A" stroke-width="1.5"/><path class="c-leader" d="M184 81H212"/><text class="c-sub" x="282" y="86.5" font-size="14.5" text-anchor="middle">One weekly report</text><text class="c-sub" x="180" y="278" font-size="14.5" text-anchor="middle">An owner on every number</text></svg><figcaption>What we&rsquo;re building toward: an owner on every number, and one report that reaches you.</figcaption></figure>
   </div>
 </section>
 
@@ -80,18 +81,7 @@
     </div>
     <div class="profile">
       <div class="profile__art" aria-hidden="true">
-        <svg viewBox="0 0 1200 236">
-          <path d="M0 200C140 186 260 214 400 204C560 192 700 216 860 206C990 198 1090 212 1200 204V236H0Z" fill="#D2E2C4"/>
-          <path d="M0 196H1200" stroke="#12161A" stroke-width="1.5"/>
-          <path d="M0 52H1200M0 92H1200M0 128H1200M0 160H1200" stroke="rgba(47,95,167,.22)" stroke-width="1" stroke-dasharray="6 6"/>
-          <path d="M0 52H40L120 92H340L420 128H640L720 160H940L1100 196" fill="none" stroke="#A3106E" stroke-width="5" stroke-linejoin="round"/>
-          <path d="M40 42L50 60H30Z" fill="#12161A"/><path d="M340 82L350 100H330Z" fill="#12161A"/><path d="M640 118L650 136H630Z" fill="#12161A"/><path d="M940 150L950 168H930Z" fill="#12161A"/>
-          <g font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="22" letter-spacing="1" fill="#12161A">
-            <text x="58" y="40">SEE</text><text x="358" y="80">FIND</text><text x="658" y="116">FIX</text><text x="958" y="148">SCALE</text>
-          </g>
-          <rect x="1100" y="192" width="100" height="8" fill="#12161A"/>
-          <text x="1196" y="226" text-anchor="end" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="22" letter-spacing="1" fill="#A3106E">IN CONTROL</text>
-        </svg>
+        <svg viewBox="0 0 1200 250"><path class="c-grid" d="M60 0V250M120 0V250M180 0V250M240 0V250M300 0V250M360 0V250M420 0V250M480 0V250M540 0V250M600 0V250M660 0V250M720 0V250M780 0V250M840 0V250M900 0V250M960 0V250M1020 0V250M1080 0V250M1140 0V250M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200"/><path d="M0 214C140 200 260 222 400 210C560 196 700 222 860 210C990 200 1090 216 1200 206V250H0Z" fill="#D2E2C4"/><path class="c-contour" d="M690 188C690 172 712 164 734 168C758 172 768 184 762 194C754 206 716 208 702 202C694 198 690 194 690 188Z"/><circle class="c-ring2" cx="1112" cy="36" r="40"/><circle class="c-ring" cx="1112" cy="36" r="70"/><path d="M36 204V250M336 158V250M636 112V250M936 70V250" stroke="#12161A" stroke-width="1.5" stroke-dasharray="4 5" fill="none"/><path class="c-plan" d="M0 201L36 196L336 150L636 104L936 62L1092 40"/><path class="c-course-halo c-live" pathLength="1" d="M0 201L36 196L336 150L636 104L936 62L1092 40"/><path class="c-course c-live" pathLength="1" d="M0 201L36 196L336 150L636 104L936 62L1092 40"/><path class="c-fix" d="M36 186l10 18h-20zM336 140l10 18h-20zM636 94l10 18h-20zM936 52l10 18h-20z"/><text class="c-txt" x="50" y="180" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">SEE</text><text class="c-txt" x="352" y="134" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">FIND</text><text class="c-txt" x="652" y="88" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">FIX</text><text class="c-txt" x="952" y="46" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">SCALE</text><g transform="translate(1116 36) rotate(-8)"><rect x="-32" y="-8" width="68" height="16" fill="#12161A"/><path d="M-24 0h10M-8 0h10M8 0h10M22 0h6" stroke="#F3F5F1" stroke-width="2"/></g><text class="c-txt" x="1184" y="136" font-size="27" text-anchor="end" style="fill:#A3106E" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">IN CONTROL</text></svg>
       </div>
       <ol class="profile__legs">
         <li><h3>See clearly</h3><p>I dig into how the business actually runs: not the org chart, the real flows of work, money, and decisions. The goal is to surface the blind spots leadership genuinely can&rsquo;t see from inside, and name them plainly.</p></li>

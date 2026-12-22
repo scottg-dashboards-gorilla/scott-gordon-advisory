@@ -25,29 +25,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://www.c-leveladvising.com/#org","name":"C-Level Advising","url":"https://www.c-leveladvising.com/","image":"https://www.c-leveladvising.com/og-image.png","logo":"https://www.c-leveladvising.com/og-image.png","description":"Fractional COO who puts owner-led service and tech firms on real numbers, with profitability by client and by employee, AI agents and automation, and exit readiness.","foundingDate":"2021","email":"scott@c-leveladvising.com","areaServed":"United States","serviceType":["Fractional COO","Real numbers and visibility","AI agents and automation","Exit readiness","CEO coaching"],"founder":{"@type":"Person","@id":"https://www.c-leveladvising.com/#scott","name":"Scott Gordon","jobTitle":"Founder, Fractional COO and CEO Coach","sameAs":["https://www.linkedin.com/in/scott-gordon-7668b12/"]},"sameAs":["https://www.linkedin.com/in/scott-gordon-7668b12/"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"C-Level Advising","url":"https://www.c-leveladvising.com/","publisher":{"@id":"https://www.c-leveladvising.com/#org"}}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
-/* home: Operators Eye or your own systems (same cards as the service pages) */
-.svc-fit{border:2px solid var(--ink);background:var(--card)}
-.svc-fit .checklist__title{margin:0}
-.svc-acts{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin:24px 0 0}
-.two-ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
-.two-ways .svc-fit p{margin:0;padding:16px 18px 0;color:var(--ink-2);font-size:1.0625rem;line-height:1.55}
-.two-ways .svc-acts{margin:0;padding:16px 18px 20px}
-.two-ways .first .checklist__top{background:var(--magenta)}
-.see-also,.svc-also{margin:22px 0 0;max-width:72ch;font-size:1.0625rem;line-height:1.55;color:var(--ink-2)}
-#selling .sec__head{margin-bottom:0}
-/* home: the short MSP strip */
-.strip{padding:clamp(36px,4.5vw,56px) 0}
-.strip .leg__fix{top:clamp(36px,4.5vw,56px)}
-.caveat__links{display:flex;flex-wrap:wrap;gap:8px 24px}
-.strip__row{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px clamp(24px,4vw,56px)}
-.strip__row h2{margin:0}
-.strip__row p{margin:0;max-width:62ch;font-size:1.1875rem;line-height:1.55;color:var(--ink-2)}
+.svc-also{margin:22px 0 0;font-size:1.0625rem;line-height:1.55;color:var(--ink-2)}
+.caveat__links{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px}
 </style>
 <script src="site.js" defer></script>
 </head>
@@ -67,7 +51,7 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -78,10 +62,11 @@
   <div class="wrap hero__grid">
     <div class="hero__copy">
       <h1 id="hero-h">From busy everywhere to <em>in&nbsp;control</em>.</h1>
-      <p class="hero__sub">I&rsquo;m a fractional COO for owner-led service and tech firms. I build the data, dashboards, AI and automations that show you how the business really runs, and I stay until it runs on real numbers, not gut feel.</p>
+      <p class="hero__pain">Revenue is up. Profit isn&rsquo;t. And every decision still runs through you.</p>
+      <p class="hero__sub">I&rsquo;m Scott Gordon, a fractional COO for owner-led service, IT and tech firms. I step inside your company, get it onto real numbers, put AI and automation to work, and stay until the problem is fixed.</p>
       <div class="hero__acts">
         <a class="btn btn--go" href="contact.html" data-where="hero">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
-        <a class="textlink" href="#approach">See how I work</a>
+        <a class="textlink" href="#cases">See the results</a>
       </div>
 
     </div>
@@ -125,22 +110,22 @@
           <g>
             <path class="c-fix" d="M210 389L220 407H200Z"/>
             <text class="c-txt" x="228" y="424" font-size="24" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">SEE</text>
-            <text class="c-sub" x="228" y="443" font-size="15" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">See clearly</text>
+            <text class="c-sub" x="228" y="443" font-size="15" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Profit by client</text>
           </g>
           <g>
             <path class="c-fix" d="M330 319L340 337H320Z"/>
             <text class="c-txt" x="348" y="354" font-size="24" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">FIND</text>
-            <text class="c-sub" x="348" y="373" font-size="15" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Find the gaps</text>
+            <text class="c-sub" x="348" y="373" font-size="15" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">What&rsquo;s leaking</text>
           </g>
           <g>
             <path class="c-fix" d="M450 239L460 257H440Z"/>
             <text class="c-txt" x="430" y="230" font-size="24" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">FIX</text>
-            <text class="c-sub" x="430" y="248" font-size="15" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Fix and build</text>
+            <text class="c-sub" x="430" y="248" font-size="15" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">With your team</text>
           </g>
           <g>
             <path class="c-fix" d="M545 159L555 177H535Z"/>
             <text class="c-txt" x="564" y="196" font-size="24" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">SCALE</text>
-            <text class="c-sub" x="564" y="215" font-size="15" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Scale safely</text>
+            <text class="c-sub" x="564" y="215" font-size="15" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">AI and automation</text>
           </g>
           <g>
             <g transform="translate(614 104) rotate(-40)"><rect x="-36" y="-8" width="72" height="16" fill="#12161A"/><path d="M-28 0H-18M-10 0H0M8 0H18M26 0H30" stroke="#F3F5F1" stroke-width="2"/></g>
@@ -175,16 +160,16 @@
           </g>
           <g><path class="c-fix" d="M130 394L139 410H121Z"/>
             <text class="c-txt" x="114" y="400" font-size="20" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">SEE</text>
-            <text class="c-sub" x="114" y="417" font-size="13.5" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">See clearly</text></g>
+            <text class="c-sub" x="114" y="417" font-size="13.5" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Profit by client</text></g>
           <g><path class="c-fix" d="M200 320L209 336H191Z"/>
             <text class="c-txt" x="216" y="342" font-size="20" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">FIND</text>
-            <text class="c-sub" x="216" y="359" font-size="13.5" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Find the gaps</text></g>
+            <text class="c-sub" x="216" y="359" font-size="13.5" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">What&rsquo;s leaking</text></g>
           <g><path class="c-fix" d="M150 234L159 250H141Z"/>
             <text class="c-txt" x="134" y="240" font-size="20" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">FIX</text>
-            <text class="c-sub" x="134" y="257" font-size="13.5" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Fix and build</text></g>
+            <text class="c-sub" x="134" y="257" font-size="13.5" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">With your team</text></g>
           <g><path class="c-fix" d="M220 150L229 166H211Z"/>
             <text class="c-txt" x="236" y="172" font-size="20" paint-order="stroke" stroke="#F3F5F1" stroke-width="5">SCALE</text>
-            <text class="c-sub" x="236" y="189" font-size="13.5" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">Scale safely</text></g>
+            <text class="c-sub" x="236" y="189" font-size="13.5" paint-order="stroke" stroke="#F3F5F1" stroke-width="4">AI and automation</text></g>
           <g>
             <g transform="translate(294 72) rotate(-48)"><rect x="-30" y="-7" width="60" height="14" fill="#12161A"/><path d="M-22 0H-14M-6 0H2M10 0H18" stroke="#F3F5F1" stroke-width="2"/></g>
             <text class="c-txt" x="262" y="44" font-size="22" text-anchor="end" style="fill:#A3106E" paint-order="stroke" stroke="#F3F5F1" stroke-width="6">IN CONTROL</text>
@@ -207,15 +192,13 @@
         <span class="lbl">+9 pts: anonymized client engagement</span>
       </figcaption>
     </figure>
-    <div class="crew">
-      <div class="crew__photo" aria-hidden="true">
-        <span class="crew__mono">SG</span>
-        <span class="lbl">Operator</span>
-      </div>
+    <!-- headshot: drop a .crew__photo block with the portrait in here, before .crew__body -->
+    <div class="crew crew--wide">
       <div class="crew__body">
         <div class="crew__name">Scott Gordon</div>
-        <div class="crew__role">Fractional COO / President. 25 years as COO and President of DataPrise, through its sale to private equity; founded C&#8209;Level Advising in 2021.</div>
+        <div class="crew__role">Fractional COO / President. I&rsquo;ve sat in the operator&rsquo;s chair for 30 years, and I do the work myself.</div>
       </div>
+      <div class="career" role="img" aria-label="30 years to scale: 25 as COO and President of DataPrise, through its sale to private equity, then C-Level Advising since 2021."><div class="career__bar" aria-hidden="true"><i></i><i></i></div><div class="career__who" aria-hidden="true"><span><b>DataPrise</b> COO and President, 25 years, through its sale to private equity</span><span><b>C&#8209;Level Advising</b> since 2021</span></div></div>
       <ul class="logbook" aria-label="Track record">
         <li><b class="num">30</b> years operating and scaling</li>
         <li><b class="num">20+</b> companies advised since 2021</li>
@@ -225,277 +208,57 @@
   </div>
 </section>
 
-<!-- ============ WHAT I DO ============ -->
+<!-- ============ WHAT OWNERS CALL ABOUT, AND WHAT I DO ============ -->
 <section class="sec sec--rule" id="what" aria-labelledby="what-h">
   <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
   <div class="wrap">
     <div class="sec__head">
-      <h2 id="what-h">What I do.</h2>
-      <p>Four things, built inside your company and run with your team.</p>
+      <h2 id="what-h">What&rsquo;s going wrong, and what I do about it.</h2>
+      <p>Four problems bring owners to me. Most engagements start with one and grow into a second once the first is under control.</p>
     </div>
-    <ul class="index-list">
-      <li><a href="service-dashboards-tools.html"><h3>True profit by client and by employee</h3><p>See which clients, services and people make you money, and which ones cost you.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
-      <li><a href="service-dashboards-tools.html"><h3>One weekly report everyone trusts</h3><p>One set of numbers, every week, that finance, sales and operations agree on.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
-      <li><a href="service-safe-ai-launch.html"><h3>AI agents and automations that do real work</h3><p>Routine work taken off your team, deployed with guardrails and someone accountable.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
-      <li><a href="service-safe-ai-launch.html"><h3>Replacing outdated software</h3><p>When the old system is the problem, I replace it with one that fits how you work now.</p><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ HOW YOU'LL SEE IT ============ -->
-<section class="sec sec--rule sec--sand" id="see-it" aria-labelledby="see-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
-    <div class="sec__head">
-      <h2 id="see-h">How you&rsquo;ll see it.</h2>
-      <p>One set of numbers you can trust, built the way that fits your company.</p>
-    </div>
-    <div class="two-ways">
-      <div class="svc-fit first">
-        <div class="checklist__top"><h3 class="checklist__title">Operators Eye, my own platform</h3></div>
-        <p>The fastest way there. It brings together your accountant&rsquo;s monthly package, billing, agreements and ticket data, and checks every figure against its source. Set up and run for you.</p>
-        <div class="svc-acts"><a class="btn btn--line" href="https://operatorseye.com/see-it/">See it work <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></div>
-      </div>
-      <div class="svc-fit">
-        <div class="checklist__top"><h3 class="checklist__title">Or the systems you already use</h3></div>
-        <p>Already invested in tools you like? I build the same visibility on your accounting system, PSA or CRM, and reporting tool.</p>
-        <div class="svc-acts"><a class="textlink" href="service-dashboards-tools.html">How I build it</a></div>
-      </div>
-    </div>
-    <p class="see-also">Only want the platform? <a class="textlink" href="https://operatorseye.com/">Go straight to operatorseye.com</a></p>
-  </div>
-</section>
-
-<!-- ============ SELLING? ============ -->
-<section class="sec sec--rule" id="selling" aria-labelledby="selling-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
-    <div class="sec__head">
-      <h2 id="selling-h">Selling in the next two years? Bring me in now.</h2>
-      <div>
-        <p>A buyer will test every number you show them. Start now and there&rsquo;s time to find the lost profit, organize the business and get diligence-ready numbers before anyone asks.</p>
-        <div class="svc-acts"><a class="btn btn--line" href="exit-readiness.html">How exit readiness works <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ RUN AN MSP? ============ -->
-<section class="sec sec--rule sec--sand strip" id="msp" aria-labelledby="msp-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap strip__row">
-    <h2 id="msp-h">Run an MSP?</h2>
-    <p>For the right MSP, I skip the monthly fee: a setup fee, then a share of the extra profit I add. <a class="textlink" href="msp.html">See the MSP offer</a></p>
-  </div>
-</section>
-
-<!-- ============ HOW I WORK: approach profile ============ -->
-<section class="sec sec--rule" id="approach" aria-labelledby="approach-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
-    <div class="sec__head">
-      <h2 id="approach-h">How I work: four steps, one plan.</h2>
-      <p>I don&rsquo;t hand you a report and leave. I get inside how the business actually runs, find the problems that are hard to see from inside, and stay until they&rsquo;re fixed.</p>
-    </div>
-    <div class="profile">
-      <div class="profile__art" aria-hidden="true">
-        <svg viewBox="0 0 1200 222">
-          <path d="M0 200C140 186 260 214 400 204C560 192 700 216 860 206C990 198 1090 212 1200 204V222H0Z" fill="#D2E2C4"/>
-          <path d="M0 196H1200" stroke="#12161A" stroke-width="1.5"/>
-          <path d="M0 52H1200M0 92H1200M0 128H1200M0 160H1200" stroke="rgba(47,95,167,.22)" stroke-width="1" stroke-dasharray="6 6"/>
-          <path d="M0 52H40L120 92H340L420 128H640L720 160H940L1100 196" fill="none" stroke="#A3106E" stroke-width="5" stroke-linejoin="round"/>
-          <path d="M40 42L50 60H30Z" fill="#12161A"/><path d="M340 82L350 100H330Z" fill="#12161A"/><path d="M640 118L650 136H630Z" fill="#12161A"/><path d="M940 150L950 168H930Z" fill="#12161A"/>
-          <g font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="22" letter-spacing="1" fill="#12161A">
-            <text x="58" y="40">SEE</text><text x="358" y="80">FIND</text><text x="658" y="116">FIX</text><text x="958" y="148">SCALE</text>
-          </g>
-          <rect x="1100" y="192" width="100" height="8" fill="#12161A"/>
-          <text x="1196" y="182" text-anchor="end" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="22" letter-spacing="1" fill="#A3106E">IN CONTROL</text>
-        </svg>
-      </div>
-      <ol class="profile__legs">
-        <li><h3>See clearly</h3><p>I dig into how the business actually runs and surface the blind spots leadership can&rsquo;t see from inside.</p></li>
-        <li><h3>Find the gaps</h3><p>I pinpoint the core problems in visibility, data integrity and execution that are holding growth back.</p></li>
-        <li><h3>Fix and build</h3><p>I close the gaps, drive accountability, and put the right people, process and tools in place, with an owner on every number.</p></li>
-        <li><h3>Scale safely</h3><p>I launch the dashboards, tools and AI that let the business run leaner and decide faster.</p></li>
-      </ol>
-    </div>
-    <p style="margin:22px 0 0"><a class="textlink" href="approach.html">Read the full approach</a></p>
-  </div>
-</section>
-
-<!-- ============ SERVICES: the checklist ============ -->
-<section class="sec sec--rule sec--sand" id="services" aria-labelledby="services-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
-    <div class="sec__head">
-      <h2 id="services-h">Where I can help</h2>
-      <p>Four ways I work with owners. Most engagements start with one and grow into a second once the first is under control.</p>
-    </div>
-    <div class="checklist">
-      <div class="checklist__top"><span class="checklist__title">Owner&rsquo;s checklist</span><span class="lbl">Problem &middot; How I help</span></div>
-      <ol>
-        <li>
-          <span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>
-          <div>
-            <div class="cl-line"><span class="cl-chal">Execution slipping, and nobody owns it</span><span class="cl-dots" aria-hidden="true"></span><a class="cl-resp" href="service-fractional-coo.html">Fractional COO / President</a></div>
-          </div>
-        </li>
-        <li>
-          <span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>
-          <div>
-            <div class="cl-line"><span class="cl-chal">Nobody can say which clients make money</span><span class="cl-dots" aria-hidden="true"></span><a class="cl-resp" href="service-dashboards-tools.html">Real numbers and visibility</a></div>
-          </div>
-        </li>
-        <li>
-          <span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>
-          <div>
-            <div class="cl-line"><span class="cl-chal">Repetitive work and software that&rsquo;s holding you back</span><span class="cl-dots" aria-hidden="true"></span><a class="cl-resp" href="service-safe-ai-launch.html">AI agents and automation</a></div>
-          </div>
-        </li>
-        <li>
-          <span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>
-          <div>
-            <div class="cl-line"><span class="cl-chal">Planning to sell in the next two years</span><span class="cl-dots" aria-hidden="true"></span><a class="cl-resp" href="exit-readiness.html">Exit readiness</a></div>
-          </div>
-        </li>
-      </ol>
-    </div>
-    <p class="svc-also">Also: <a class="textlink" href="service-ceo-coaching.html">CEO coaching and advisory</a>, a trusted partner to the CEO as the company grows.</p>
-  </div>
-</section>
-
-<!-- ============ CLEAN DATA FIRST ============ -->
-<section class="sec sec--rule" id="data" aria-labelledby="data-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
-    <div class="sec__head">
-      <h2 id="data-h">Fix the numbers first.</h2>
-      <p>Your numbers live in systems that don&rsquo;t agree. No dashboard or AI is trustworthy until that data is cleaned. <b>So that&rsquo;s where I start.</b></p>
-    </div>
-    <div class="calib">
-      <div>
-        <h3>Six systems, six answers</h3>
-        <ul class="sources"><li>Financial systems</li><li>HR</li><li>Sales reports</li><li>Databases</li><li>Operations</li><li>CRMs</li></ul>
-        <p>Each with its own gaps and duplicates.</p>
-      </div>
-      <div>
-        <h3>Four passes to clean it</h3>
-        <ul class="steps4">
-          <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h11M9 4l5 5-5 5"/></svg><div><b>Audit</b><span>Inventory every source, field and owner.</span></div></li>
-          <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h11M9 4l5 5-5 5"/></svg><div><b>Reconcile</b><span>Resolve conflicts, remove duplicates, fill the gaps.</span></div></li>
-          <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h11M9 4l5 5-5 5"/></svg><div><b>Validate</b><span>Check accuracy against the system of record.</span></div></li>
-          <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h11M9 4l5 5-5 5"/></svg><div><b>Unify</b><span>One clean, documented data layer.</span></div></li>
-        </ul>
-      </div>
-      <div>
-        <p class="truth">One source of truth</p>
-        <div class="truth-tags"><span>Accurate</span><span>Current</span><span>Trusted</span></div>
-        <p>Now dashboards, analytics and AI actually work, because the numbers underneath them are right.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ GUT FEEL vs INSTRUMENTS ============ -->
-<section class="sec sec--rule sec--sand" id="work" aria-labelledby="work-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
-    <div class="sec__head">
-      <h2 id="work-h">From gut feel to real numbers.</h2>
-      <p>Once the data is clean, stale manual reporting becomes a live picture leadership can act on the same day.</p>
-    </div>
-    <div class="ba">
-      <div class="ba__side ba__before">
-        <div class="ba__tag"><b>Before</b><span class="lbl">Manual reporting</span></div>
-        <table class="sheet" aria-label="A typical manual report">
-          <thead><tr><th scope="col">Acct</th><th scope="col">Last mo</th><th scope="col">Margin</th><th scope="col">Status</th></tr></thead>
-          <tbody>
-            <tr><td>#4471</td><td>12,400</td><td class="err">#REF!</td><td>stale</td></tr>
-            <tr><td>#4472</td><td>&mdash;</td><td class="err">?</td><td>missing</td></tr>
-            <tr><td>#4473</td><td>9,1??</td><td class="err">#REF!</td><td>stale</td></tr>
-          </tbody>
-        </table>
-        <div class="inbox">
-          <div class="inbox__top lbl">Your inbox</div>
-          <ul>
-            <li><b>Finance</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 5.5L6.2 10.3a1.6 1.6 0 0 0 2.3 2.3l5-5a3 3 0 0 0-4.3-4.3l-5.2 5.2a4.3 4.3 0 0 0 6.1 6.1"/></svg><span>Q2 margin FINAL.xlsx</span></li>
-            <li><b>Ops</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 5.5L6.2 10.3a1.6 1.6 0 0 0 2.3 2.3l5-5a3 3 0 0 0-4.3-4.3l-5.2 5.2a4.3 4.3 0 0 0 6.1 6.1"/></svg><span>RE: Q2 margin FINAL (2).xlsx</span></li>
-            <li><b>Sales</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 5.5L6.2 10.3a1.6 1.6 0 0 0 2.3 2.3l5-5a3 3 0 0 0-4.3-4.3l-5.2 5.2a4.3 4.3 0 0 0 6.1 6.1"/></svg><span>FW: use this one! Q2 margin FINAL_v3.xlsx</span></li>
-          </ul>
+    <div class="work">
+      <article class="work__item work__item--lead">
+        <div class="work__art work__duo">
+          <div class="work__now"><span class="lbl">Now</span><svg viewBox="0 0 360 292" role="img" aria-label="Now: every question from every person runs straight to you."><path d="M44 66Q98 97 180 152M128 38Q168 105 180 152M238 40Q195 106 180 152M322 74Q265 101 180 152M338 156Q245 164 180 152M312 236Q260 204 180 152M226 262Q189 195 180 152M118 262Q163 217 180 152M40 226Q96 199 180 152M22 146Q115 137 180 152" fill="none" stroke="#12161A" stroke-width="1.6"/><path d="M37.5 59.5h13v13h-13zM121.5 31.5h13v13h-13zM231.5 33.5h13v13h-13zM315.5 67.5h13v13h-13zM331.5 149.5h13v13h-13zM305.5 229.5h13v13h-13zM219.5 255.5h13v13h-13zM111.5 255.5h13v13h-13zM33.5 219.5h13v13h-13zM15.5 139.5h13v13h-13z" fill="#12161A"/><circle class="c-start" cx="180" cy="152" r="19"/><text class="c-txt" x="180" y="157.5" font-size="15" text-anchor="middle">YOU</text><text class="c-sub" x="128" y="22" font-size="14.5" text-anchor="middle" paint-order="stroke" stroke="#ECE7DA" stroke-width="5" stroke-linejoin="round">Can I discount this?</text><text class="c-sub" x="352" y="56" font-size="14.5" text-anchor="end" paint-order="stroke" stroke="#ECE7DA" stroke-width="5" stroke-linejoin="round">Who owns this?</text><text class="c-sub" x="8" y="128" font-size="14.5" paint-order="stroke" stroke="#ECE7DA" stroke-width="5" stroke-linejoin="round">Approve this?</text><text class="c-sub" x="100" y="285" font-size="14.5" text-anchor="middle" paint-order="stroke" stroke="#ECE7DA" stroke-width="5" stroke-linejoin="round">Which number is right?</text><text class="c-sub" x="352" y="264" font-size="14.5" text-anchor="end" paint-order="stroke" stroke="#ECE7DA" stroke-width="5" stroke-linejoin="round">Can we hire?</text></svg></div>
+          <div><span class="lbl">After</span><svg viewBox="0 0 360 292" role="img" aria-label="After: each area has an owner, and one weekly report reaches you."><path d="M62 196V214M30 238V214H94V238M62 214V238M180 196V214M148 238V214H212V238M180 214V238M298 196V214M266 238V214H330V238M298 214V238" fill="none" stroke="#12161A" stroke-width="1.6"/><path d="M23.5 237.5h13v13h-13zM55.5 237.5h13v13h-13zM87.5 237.5h13v13h-13zM141.5 237.5h13v13h-13zM173.5 237.5h13v13h-13zM205.5 237.5h13v13h-13zM259.5 237.5h13v13h-13zM291.5 237.5h13v13h-13zM323.5 237.5h13v13h-13z" fill="#12161A"/><path class="c-course c-live" pathLength="1" d="M62 154V112H180V56"/><path class="c-course c-live" pathLength="1" d="M298 154V112H180"/><path class="c-course c-live" pathLength="1" d="M180 154V112"/><path d="M62 144l10 18h-20zM180 144l10 18h-20zM298 144l10 18h-20z" fill="#12161A"/><text class="c-txt" x="62" y="185" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#FBFCFA" stroke-width="5" stroke-linejoin="round">SALES</text><text class="c-txt" x="180" y="185" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#FBFCFA" stroke-width="5" stroke-linejoin="round">DELIVERY</text><text class="c-txt" x="298" y="185" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#FBFCFA" stroke-width="5" stroke-linejoin="round">FINANCE</text><circle class="c-start" cx="180" cy="38" r="19"/><text class="c-txt" x="180" y="43.5" font-size="15" text-anchor="middle">YOU</text><rect x="212" y="66" width="140" height="30" fill="#FBFCFA" stroke="#12161A" stroke-width="1.5"/><path class="c-leader" d="M184 81H212"/><text class="c-sub" x="282" y="86.5" font-size="14.5" text-anchor="middle">One weekly report</text><text class="c-sub" x="180" y="278" font-size="14.5" text-anchor="middle">An owner on every number</text></svg></div>
         </div>
-        <ul class="warns">
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>Three versions of this file in email</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>Numbers six weeks behind</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>No one agrees which one is right</li>
-        </ul>
-      </div>
-      <div class="ba__side ba__after">
-        <div class="ba__tag"><b>After</b><span class="lbl">Live dashboard, updated 2 min ago</span></div>
-        <div class="gauges">
-          <div><span class="lbl">Gross margin</span><span class="v">38.4%</span><span class="d">Up 6.1 pts on the quarter</span></div>
-          <div><span class="lbl">Cash days</span><span class="v">41</span><span class="d">Down 19 days</span></div>
-          <div><span class="lbl">Utilization</span><span class="v">82%</span><span class="d">On plan</span></div>
+        <div class="work__txt">
+          <h3>Everything runs through you, and things still slip.</h3>
+          <p>I step in as your operator. I run the weekly rhythm, put an owner on every number, and hold people to it, so the business stops waiting on you.</p>
+          <a class="work__go" href="service-fractional-coo.html">Fractional COO / President <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a>
         </div>
-        <div class="bars">
-          <svg class="b-wide" viewBox="0 0 520 194" role="img" aria-label="Gross margin by month in thousands of dollars: January 182, February 201, March 176, April 214, May 242, June 271, July 288.">
-            <g stroke="rgba(18,22,26,.12)"><path d="M30 10H520M30 60H520M30 110H520"/></g>
-            <path d="M30 160H520" stroke="#12161A" stroke-width="1.5"/>
-            <g font-family="Barlow, sans-serif" font-size="15" fill="#59636C"><text x="0" y="14">300</text><text x="0" y="64">200</text><text x="0" y="114">100</text></g>
-            <g fill="#2F5FA7">
-              <rect x="44" y="69" width="44" height="91"/><rect x="112" y="59.5" width="44" height="100.5"/><rect x="180" y="72" width="44" height="88" fill="#E8A317" stroke="#12161A" stroke-width="1.5"/><rect x="248" y="53" width="44" height="107"/><rect x="316" y="39" width="44" height="121"/><rect x="384" y="24.5" width="44" height="135.5"/><rect x="452" y="16" width="44" height="144" fill="#A3106E"/>
-            </g>
-            <g font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="16" fill="#12161A" text-anchor="middle"><text x="66" y="184">JAN</text><text x="134" y="184">FEB</text><text x="202" y="184">MAR</text><text x="270" y="184">APR</text><text x="338" y="184">MAY</text><text x="406" y="184">JUN</text><text x="474" y="184">JUL</text></g>
-          </svg>
-          <svg class="b-narrow" viewBox="0 0 300 190" role="img" aria-label="Gross margin by month in thousands of dollars: January 182, February 201, March 176, April 214, May 242, June 271, July 288.">
-            <g stroke="rgba(18,22,26,.12)"><path d="M32 10H300M32 60H300M32 110H300"/></g>
-            <path d="M32 160H300" stroke="#12161A" stroke-width="1.5"/>
-            <g font-family="Barlow, sans-serif" font-size="13" fill="#59636C"><text x="0" y="14">300</text><text x="0" y="64">200</text><text x="0" y="114">100</text></g>
-            <g fill="#2F5FA7"><rect x="42.9" y="69" width="24" height="91"/><rect x="80.6" y="59.5" width="24" height="100.5"/><rect x="118.3" y="72" width="24" height="88" fill="#E8A317" stroke="#12161A" stroke-width="1.5"/><rect x="156.0" y="53" width="24" height="107"/><rect x="193.7" y="39" width="24" height="121"/><rect x="231.4" y="24.5" width="24" height="135.5"/><rect x="269.1" y="16" width="24" height="144" fill="#A3106E"/></g>
-            <g font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="13" fill="#12161A" text-anchor="middle"><text x="54.9" y="182">JAN</text><text x="92.6" y="182">FEB</text><text x="130.3" y="182">MAR</text><text x="168" y="182">APR</text><text x="205.7" y="182">MAY</text><text x="243.4" y="182">JUN</text><text x="281.1" y="182">JUL</text></g>
-          </svg>
+      </article>
+      <article class="work__item">
+        <div class="work__art"><svg viewBox="0 0 380 236" role="img" aria-label="Sample chart of profit by client: five clients make money and two cost you money."><rect x="128" y="14" width="214" height="19" fill="#2F5FA7"/><text class="c-sub" x="119" y="28.5" font-size="14.5" text-anchor="end">Client A</text><rect x="128" y="42" width="176" height="19" fill="#2F5FA7"/><text class="c-sub" x="119" y="56.5" font-size="14.5" text-anchor="end">Client B</text><rect x="128" y="70" width="138" height="19" fill="#2F5FA7"/><text class="c-sub" x="119" y="84.5" font-size="14.5" text-anchor="end">Client C</text><rect x="128" y="98" width="92" height="19" fill="#2F5FA7"/><text class="c-sub" x="119" y="112.5" font-size="14.5" text-anchor="end">Client D</text><rect x="128" y="126" width="46" height="19" fill="#2F5FA7"/><text class="c-sub" x="119" y="140.5" font-size="14.5" text-anchor="end">Client E</text><rect x="76" y="154" width="52" height="19" fill="#E8A317" stroke="#12161A" stroke-width="1.5"/><text class="c-sub" x="137" y="168.5" font-size="14.5">Client F costs you money</text><rect x="36" y="182" width="92" height="19" fill="#E8A317" stroke="#12161A" stroke-width="1.5"/><text class="c-sub" x="137" y="196.5" font-size="14.5">Client G costs you money</text><path d="M128 6V214" stroke="#12161A" stroke-width="2"/><text class="c-txt" x="138" y="229" font-size="14">PROFIT</text><text class="c-txt" x="118" y="229" font-size="14" text-anchor="end">LOSS</text></svg></div>
+        <div class="work__txt">
+          <h3>Nobody can say which clients make money.</h3>
+          <p>True profit by client and by employee, and one weekly report everyone trusts.</p>
+          <a class="work__go" href="service-dashboards-tools.html">Real numbers and visibility <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a>
         </div>
-        <ul class="flags">
-          <li><span><b>March dip ($25K):</b> traced to one client&rsquo;s scope creep on fixed-fee work, repriced at renewal.</span></li>
-          <li><span><b>Hardware line losing money:</b> 9% margin against 38% blended, flagged for exit before it dragged the quarter.</span></li>
-          <li><span><b>Cash freed:</b> 19 fewer days outstanding, about $470K back in the business, caught by automated AR follow-up.</span></li>
-        </ul>
-      </div>
+      </article>
+      <article class="work__item">
+        <div class="work__art"><svg viewBox="0 0 380 236" role="img" aria-label="An AI agent finishes three routine tasks and stops at a sensitive account to wait for your approval."><rect width="380" height="236" fill="#0B0E11"/><path d="M0 38H380" stroke="#F3F5F1" stroke-opacity=".22"/><text class="c-txt" x="20" y="25" font-size="14.5" style="fill:#F3F5F1">AI AGENT</text><circle cx="356" cy="20" r="5" fill="#7FD18B"/><path d="M21 63l5 5 9-11" fill="none" stroke="#7FD18B" stroke-width="2.6"/><text class="c-sub" x="48" y="68" font-size="16" style="fill:#D9DEE3">Match payments to invoices</text><path d="M21 95l5 5 9-11" fill="none" stroke="#7FD18B" stroke-width="2.6"/><text class="c-sub" x="48" y="100" font-size="16" style="fill:#D9DEE3">Flag what doesn’t match</text><path d="M21 127l5 5 9-11" fill="none" stroke="#7FD18B" stroke-width="2.6"/><text class="c-sub" x="48" y="132" font-size="16" style="fill:#D9DEE3">Draft the follow-ups</text><rect x="14" y="158" width="352" height="60" fill="#A3106E" fill-opacity=".34" stroke="#E57BBE" stroke-width="1.5"/><path d="M33 179l9 16h-18z" fill="#F08CCB"/><text class="c-sub" x="54" y="184" font-size="16" style="fill:#FFFFFF">Sensitive account</text><text class="c-txt" x="54" y="205" font-size="15" style="fill:#F7A8D6">WAITING FOR YOUR OK</text></svg></div>
+        <div class="work__txt">
+          <h3>Your team is buried in work a machine should do.</h3>
+          <p>AI agents that do real work, with guardrails and a person accountable. I replace outdated software too.</p>
+          <a class="work__go" href="service-safe-ai-launch.html">AI agents and automation <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="work__item">
+        <div class="work__art"><svg viewBox="0 0 380 236" role="img" aria-label="A buyer’s list of questions with every one already answered."><path d="M34 10H372V222H34z" fill="#E8ECE4" stroke="#12161A" stroke-width="1.5"/><path d="M22 18H360V230H22z" fill="#FBFCFA" stroke="#12161A" stroke-width="2"/><path d="M22 18H360V54H22z" fill="#12161A"/><text class="c-txt" x="38" y="42" font-size="17" style="fill:#F3F5F1">THE BUYER WILL ASK FOR</text><text class="c-sub" x="38" y="81.5" font-size="16" style="fill:#12161A">Profit tied to your statements</text><path d="M324 76l6 6 12-14" fill="none" stroke="#A3106E" stroke-width="3.4"/><path d="M22 98H360" stroke="#12161A" stroke-opacity=".28"/><text class="c-sub" x="38" y="125.5" font-size="16" style="fill:#12161A">Add-backs with the evidence</text><path d="M324 120l6 6 12-14" fill="none" stroke="#A3106E" stroke-width="3.4"/><path d="M22 142H360" stroke="#12161A" stroke-opacity=".28"/><text class="c-sub" x="38" y="169.5" font-size="16" style="fill:#12161A">Runs without the owner</text><path d="M324 164l6 6 12-14" fill="none" stroke="#A3106E" stroke-width="3.4"/><path d="M22 186H360" stroke="#12161A" stroke-opacity=".28"/><text class="c-sub" x="38" y="213.5" font-size="16" style="fill:#12161A">The risk list, already written</text><path d="M324 208l6 6 12-14" fill="none" stroke="#A3106E" stroke-width="3.4"/></svg></div>
+        <div class="work__txt">
+          <h3>You want to sell, and the books aren&rsquo;t ready.</h3>
+          <p>Lost profit found, the business running without you, and diligence-ready numbers before a buyer asks.</p>
+          <a class="work__go" href="exit-readiness.html">Exit readiness <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11h14M12 5l6 6-6 6"/></svg></a>
+        </div>
+      </article>
     </div>
-    <div class="caveat"><span>Illustrative sample, not a client&rsquo;s numbers or an Operators Eye screen.</span><span class="caveat__links"><a class="textlink" href="https://operatorseye.com/see-it/">See Operators Eye work</a><a class="textlink" href="sample-dashboard.html">Open the sample dashboard</a></span></div>
+    <p class="svc-also">Drawings are illustrative. I also offer <a class="textlink" href="service-ceo-coaching.html">CEO coaching and advisory</a>. Not sure which one is yours? <a class="textlink" href="problems.html">Start from the problem</a>.</p>
   </div>
 </section>
 
-<!-- ============ AI VIRTUAL EMPLOYEES: glass cockpit ============ -->
-<section class="sec sec--ink" id="demo" aria-labelledby="demo-h">
-  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
-    <div class="sec__head">
-      <h2 id="demo-h">AI virtual employees, launched the right way.</h2>
-      <p>They work around the clock, and I deploy and oversee them so they stay safe and accountable. Pick a task and watch one work it.</p>
-    </div>
-    <div class="mfd" data-mfd>
-      <div class="mfd__ctl">
-        <div class="mfd__status"><span class="mfd__dot" aria-hidden="true"></span>Online, 24/7<span class="mfd__clock" data-clock aria-hidden="true">--:--:--</span></div>
-        <p class="mfd__ask" id="ask">Assign a task</p>
-        <div class="tasks" role="group" aria-labelledby="ask">
-          <button class="task" type="button" data-task="invoices" aria-pressed="false">Reconcile open invoices <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
-          <button class="task" type="button" data-task="followups" aria-pressed="false">Draft collection follow-ups <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
-          <button class="task" type="button" data-task="risk" aria-pressed="false">Flag at-risk accounts <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
-          <button class="task" type="button" data-task="brief" aria-pressed="false">Compile the daily ops brief <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
-        </div>
-        <p class="mfd__note">Illustrative, with sample data. Real deployments run against your own systems. <a href="ai-ai-virtual-employees.html">What a virtual employee is</a> &middot; <a href="ai.html">How I deploy them</a> &middot; <a href="roi-calculator.html">Estimate the savings</a></p>
-      </div>
-      <div class="mfd__screen">
-        <div class="mfd__bar"><span>Virtual employee:</span><span data-title>Operations</span></div>
-        <div class="mfd__log" data-log aria-live="polite"><div><span class="t">--:--</span><span>Idle. Pick a task to dispatch the virtual employee.</span></div></div>
-        <div class="mfd__out" data-out aria-live="polite"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ WHERE IT LANDED: logbook ============ -->
-<section class="sec" id="cases" aria-labelledby="cases-h">
+<!-- ============ RESULTS ============ -->
+<section class="sec sec--rule sec--sand" id="cases" aria-labelledby="cases-h">
   <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
   <div class="wrap">
     <div class="sec__head">
@@ -537,6 +300,157 @@
   </div>
 </section>
 
+<!-- ============ HOW I WORK ============ -->
+<section class="sec sec--rule" id="approach" aria-labelledby="approach-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="approach-h">How I work: four steps, in order.</h2>
+      <p>I don&rsquo;t hand you a report and leave. I get inside how the business actually runs, find the problems that are hard to see from inside, and stay until they&rsquo;re fixed.</p>
+    </div>
+    <div class="profile">
+      <div class="profile__art" aria-hidden="true">
+        <svg viewBox="0 0 1200 250"><path class="c-grid" d="M60 0V250M120 0V250M180 0V250M240 0V250M300 0V250M360 0V250M420 0V250M480 0V250M540 0V250M600 0V250M660 0V250M720 0V250M780 0V250M840 0V250M900 0V250M960 0V250M1020 0V250M1080 0V250M1140 0V250M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200"/><path d="M0 214C140 200 260 222 400 210C560 196 700 222 860 210C990 200 1090 216 1200 206V250H0Z" fill="#D2E2C4"/><path class="c-contour" d="M690 188C690 172 712 164 734 168C758 172 768 184 762 194C754 206 716 208 702 202C694 198 690 194 690 188Z"/><circle class="c-ring2" cx="1112" cy="36" r="40"/><circle class="c-ring" cx="1112" cy="36" r="70"/><path d="M36 204V250M336 158V250M636 112V250M936 70V250" stroke="#12161A" stroke-width="1.5" stroke-dasharray="4 5" fill="none"/><path class="c-plan" d="M0 201L36 196L336 150L636 104L936 62L1092 40"/><path class="c-course-halo c-live" pathLength="1" d="M0 201L36 196L336 150L636 104L936 62L1092 40"/><path class="c-course c-live" pathLength="1" d="M0 201L36 196L336 150L636 104L936 62L1092 40"/><path class="c-fix" d="M36 186l10 18h-20zM336 140l10 18h-20zM636 94l10 18h-20zM936 52l10 18h-20z"/><text class="c-txt" x="50" y="180" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">SEE</text><text class="c-txt" x="352" y="134" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">FIND</text><text class="c-txt" x="652" y="88" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">FIX</text><text class="c-txt" x="952" y="46" font-size="27" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">SCALE</text><g transform="translate(1116 36) rotate(-8)"><rect x="-32" y="-8" width="68" height="16" fill="#12161A"/><path d="M-24 0h10M-8 0h10M8 0h10M22 0h6" stroke="#F3F5F1" stroke-width="2"/></g><text class="c-txt" x="1184" y="136" font-size="27" text-anchor="end" style="fill:#A3106E" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">IN CONTROL</text></svg>
+      </div>
+      <ol class="profile__legs">
+        <li><h3>See clearly</h3><p>I dig into how the business actually runs and surface the blind spots leadership can&rsquo;t see from inside.</p></li>
+        <li><h3>Find the gaps</h3><p>I pinpoint the core problems in visibility, data integrity and execution that are holding growth back.</p></li>
+        <li><h3>Fix and build</h3><p>I close the gaps, drive accountability, and put the right people, process and tools in place, with an owner on every number.</p></li>
+        <li><h3>Scale safely</h3><p>I launch the dashboards, tools and AI that let the business run leaner and decide faster.</p></li>
+      </ol>
+    </div>
+    <p style="margin:22px 0 0"><a class="textlink" href="approach.html">Read the full approach</a></p>
+  </div>
+</section>
+
+<!-- ============ GUT FEEL TO REAL NUMBERS ============ -->
+<section class="sec sec--rule sec--sand" id="work" aria-labelledby="work-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="work-h">From gut feel to real numbers.</h2>
+      <p>Your numbers live in systems that don&rsquo;t agree, and no dashboard or AI is trustworthy until that&rsquo;s fixed. <b>So that&rsquo;s where I start.</b></p>
+    </div>
+    <div class="ba ba--pipe">
+      <div class="pipe"><svg class="pipe__wide" viewBox="0 0 1236 232" role="img" aria-label="Six systems that disagree pass through four checks, audit, reconcile, validate and unify, and come out as one set of numbers."><path class="c-grid" d="M60 0V232M120 0V232M180 0V232M240 0V232M300 0V232M360 0V232M420 0V232M480 0V232M540 0V232M600 0V232M660 0V232M720 0V232M780 0V232M840 0V232M900 0V232M960 0V232M1020 0V232M1080 0V232M1140 0V232M1200 0V232M0 40H1236M0 80H1236M0 120H1236M0 160H1236M0 200H1236"/><path d="M168 36C209 36 209 126 250 126C295 126 295 156 340 156C386 156 386 66 432 66C502 66 502 61 572 61C642 61 642 86 712 86C782 86 782 111 852 111" fill="none" stroke="#2F5FA7" stroke-width="2.6"/><text class="c-sub" x="156" y="41" font-size="16" text-anchor="end" style="fill:#2F5FA7">Accounting</text><path d="M168 66C209 66 209 36 250 36C295 36 295 36 340 36C386 36 386 36 432 36C502 36 502 81 572 81C642 81 642 96 712 96C782 96 782 111 852 111" fill="none" stroke="#2F5FA7" stroke-width="2.6"/><text class="c-sub" x="156" y="71" font-size="16" text-anchor="end" style="fill:#2F5FA7">CRM</text><path d="M168 96C209 96 209 186 250 186C295 186 295 96 340 96C386 96 386 126 432 126C502 126 502 101 572 101C642 101 642 106 712 106C782 106 782 111 852 111" fill="none" stroke="#2F5FA7" stroke-width="2.6" stroke-dasharray="9 6"/><text class="c-sub" x="156" y="101" font-size="16" text-anchor="end" style="fill:#2F5FA7">Ticketing</text><path d="M168 126C209 126 209 66 250 66C295 66 295 186 340 186C386 186 386 96 432 96C502 96 502 121 572 121C642 121 642 116 712 116C782 116 782 111 852 111" fill="none" stroke="#2F5FA7" stroke-width="2.6"/><text class="c-sub" x="156" y="131" font-size="16" text-anchor="end" style="fill:#2F5FA7">HR and payroll</text><path d="M168 156C209 156 209 156 250 156C295 156 295 66 340 66C386 66 386 156 432 156C502 156 502 141 572 141C642 141 642 126 712 126C782 126 782 111 852 111" fill="none" stroke="#2F5FA7" stroke-width="2.6"/><text class="c-sub" x="156" y="161" font-size="16" text-anchor="end" style="fill:#2F5FA7">Sales reports</text><path d="M168 186C209 186 209 96 250 96C295 96 295 126 340 126C386 126 386 186 432 186C502 186 502 161 572 161C642 161 642 136 712 136C782 136 782 111 852 111" fill="none" stroke="#2F5FA7" stroke-width="2.6" stroke-dasharray="9 6"/><text class="c-sub" x="156" y="191" font-size="16" text-anchor="end" style="fill:#2F5FA7">Spreadsheets</text><path class="c-course-halo c-live" pathLength="1" d="M852 111H1010"/><path class="c-course c-live" pathLength="1" d="M852 111H1010"/><path d="M432 20V184" stroke="#12161A" stroke-width="2"/><path d="M432 6l8 14h-16z" fill="#12161A"/><text class="c-txt" x="432" y="204" font-size="17" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">AUDIT</text><text class="c-sub" x="432" y="223" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">List every source</text><path d="M572 20V184" stroke="#12161A" stroke-width="2"/><path d="M572 6l8 14h-16z" fill="#12161A"/><text class="c-txt" x="572" y="204" font-size="17" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">RECONCILE</text><text class="c-sub" x="572" y="223" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">Settle conflicts</text><path d="M712 20V184" stroke="#12161A" stroke-width="2"/><path d="M712 6l8 14h-16z" fill="#12161A"/><text class="c-txt" x="712" y="204" font-size="17" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">VALIDATE</text><text class="c-sub" x="712" y="223" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">Check the record</text><path d="M852 20V184" stroke="#12161A" stroke-width="2"/><path d="M852 6l8 14h-16z" fill="#12161A"/><text class="c-txt" x="852" y="204" font-size="17" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">UNIFY</text><text class="c-sub" x="852" y="223" font-size="15" text-anchor="middle" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">One clean layer</text><rect x="1010" y="58" width="226" height="106" fill="#12161A"/><text class="c-txt" x="1030" y="104" font-size="30" style="fill:#F3F5F1">ONE SOURCE</text><text class="c-txt" x="1030" y="138" font-size="30" style="fill:#F3F5F1">OF TRUTH</text></svg><svg class="pipe__tall" viewBox="0 0 360 440" role="img" aria-label="Six systems that disagree pass through four checks, audit, reconcile, validate and unify, and come out as one set of numbers."><path class="c-grid" d="M60 0V440M120 0V440M180 0V440M240 0V440M300 0V440M0 60H360M0 120H360M0 180H360M0 240H360M0 300H360M0 360H360M0 420H360"/><path d="M32 56C32 84 212 84 212 112C212 144 100 144 100 176C100 204 74 204 74 232C74 260 88 260 88 288C88 316 118 316 118 344" fill="none" stroke="#2F5FA7" stroke-width="2.4"/><text class="c-sub" x="32" y="42" font-size="15" text-anchor="middle" style="fill:#2F5FA7">Books</text><path d="M90 56C90 84 32 84 32 112C32 144 70 144 70 176C70 204 93 204 93 232C93 260 100 260 100 288C100 316 118 316 118 344" fill="none" stroke="#2F5FA7" stroke-width="2.4"/><text class="c-sub" x="90" y="42" font-size="15" text-anchor="middle" style="fill:#2F5FA7">CRM</text><path d="M150 56C150 84 330 84 330 112C330 144 160 144 160 176C160 204 112 204 112 232C112 260 112 260 112 288C112 316 118 316 118 344" fill="none" stroke="#2F5FA7" stroke-width="2.4" stroke-dasharray="8 6"/><text class="c-sub" x="150" y="42" font-size="15" text-anchor="middle" style="fill:#2F5FA7">Tickets</text><path d="M212 56C212 84 90 84 90 112C90 144 130 144 130 176C130 204 131 204 131 232C131 260 124 260 124 288C124 316 118 316 118 344" fill="none" stroke="#2F5FA7" stroke-width="2.4"/><text class="c-sub" x="212" y="42" font-size="15" text-anchor="middle" style="fill:#2F5FA7">HR</text><path d="M272 56C272 84 272 84 272 112C272 144 190 144 190 176C190 204 150 204 150 232C150 260 136 260 136 288C136 316 118 316 118 344" fill="none" stroke="#2F5FA7" stroke-width="2.4"/><text class="c-sub" x="272" y="42" font-size="15" text-anchor="middle" style="fill:#2F5FA7">Sales</text><path d="M330 56C330 84 150 84 150 112C150 144 220 144 220 176C220 204 169 204 169 232C169 260 148 260 148 288C148 316 118 316 118 344" fill="none" stroke="#2F5FA7" stroke-width="2.4" stroke-dasharray="8 6"/><text class="c-sub" x="330" y="42" font-size="15" text-anchor="middle" style="fill:#2F5FA7">Sheets</text><path class="c-course-halo c-live" pathLength="1" d="M118 344V384"/><path class="c-course c-live" pathLength="1" d="M118 344V384"/><path d="M20 176H236" stroke="#12161A" stroke-width="2"/><path d="M20 168.5l7 13h-14z" fill="#12161A"/><text class="c-txt" x="248" y="182" font-size="18" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">AUDIT</text><path d="M20 232H236" stroke="#12161A" stroke-width="2"/><path d="M20 224.5l7 13h-14z" fill="#12161A"/><text class="c-txt" x="248" y="238" font-size="18" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">RECONCILE</text><path d="M20 288H236" stroke="#12161A" stroke-width="2"/><path d="M20 280.5l7 13h-14z" fill="#12161A"/><text class="c-txt" x="248" y="294" font-size="18" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">VALIDATE</text><path d="M20 344H236" stroke="#12161A" stroke-width="2"/><path d="M20 336.5l7 13h-14z" fill="#12161A"/><text class="c-txt" x="248" y="350" font-size="18" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">UNIFY</text><rect x="20" y="384" width="320" height="46" fill="#12161A"/><text class="c-txt" x="180" y="415" font-size="24" text-anchor="middle" style="fill:#F3F5F1">ONE SOURCE OF TRUTH</text></svg></div>
+      <div class="ba__side ba__before">
+        <div class="ba__tag"><b>Before</b><span class="lbl">Manual reporting</span></div>
+        <table class="sheet" aria-label="A typical manual report">
+          <thead><tr><th scope="col">Acct</th><th scope="col">Last mo</th><th scope="col">Margin</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>#4471</td><td>12,400</td><td class="err">#REF!</td><td>stale</td></tr>
+            <tr><td>#4472</td><td>&mdash;</td><td class="err">?</td><td>missing</td></tr>
+            <tr><td>#4473</td><td>9,1??</td><td class="err">#REF!</td><td>stale</td></tr>
+          </tbody>
+        </table>
+        <div class="inbox">
+          <div class="inbox__top lbl">Your inbox</div>
+          <ul>
+            <li><b>Finance</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 5.5L6.2 10.3a1.6 1.6 0 0 0 2.3 2.3l5-5a3 3 0 0 0-4.3-4.3l-5.2 5.2a4.3 4.3 0 0 0 6.1 6.1"/></svg><span>Q2 margin FINAL.xlsx</span></li>
+            <li><b>Ops</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 5.5L6.2 10.3a1.6 1.6 0 0 0 2.3 2.3l5-5a3 3 0 0 0-4.3-4.3l-5.2 5.2a4.3 4.3 0 0 0 6.1 6.1"/></svg><span>RE: Q2 margin FINAL (2).xlsx</span></li>
+            <li><b>Sales</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 5.5L6.2 10.3a1.6 1.6 0 0 0 2.3 2.3l5-5a3 3 0 0 0-4.3-4.3l-5.2 5.2a4.3 4.3 0 0 0 6.1 6.1"/></svg><span>FW: use this one! Q2 margin FINAL_v3.xlsx</span></li>
+          </ul>
+        </div>
+        <ul class="warns">
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>Three versions of this file in email</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>Numbers six weeks behind</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2L19 18H1Z" fill="#E8A317" stroke="#12161A" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4.5M10 14.6v.4" stroke="#12161A" stroke-width="2" stroke-linecap="round"/></svg>No one agrees which one is right</li>
+        </ul>
+      </div>
+      <div class="ba__side ba__after">
+        <div class="ba__tag"><b>After</b><span class="lbl">Live dashboard, sample data</span></div>
+        <div class="gauges">
+          <div><span class="lbl">Gross margin</span><span class="v">38.4%</span><span class="d">Up 6.1 pts on the quarter</span></div>
+          <div><span class="lbl">Cash days</span><span class="v">41</span><span class="d">Down 19 days</span></div>
+          <div><span class="lbl">Utilization</span><span class="v">82%</span><span class="d">On plan</span></div>
+        </div>
+        <div class="bars">
+          <span class="lbl">Gross margin by month</span>
+          <svg class="b-wide" viewBox="0 0 520 194" role="img" aria-label="Gross margin by month in thousands of dollars: January 182, February 201, March 176, April 214, May 242, June 271, July 288.">
+            <g stroke="rgba(18,22,26,.12)"><path d="M46 10H520M30 60H520M30 110H520"/></g>
+            <path d="M30 160H520" stroke="#12161A" stroke-width="1.5"/>
+            <g font-family="Barlow, sans-serif" font-size="15" fill="#59636C"><text x="0" y="14">$300K</text><text x="0" y="64">200</text><text x="0" y="114">100</text></g>
+            <g fill="#2F5FA7">
+              <rect x="44" y="69" width="44" height="91"/><rect x="112" y="59.5" width="44" height="100.5"/><rect x="180" y="72" width="44" height="88" fill="#E8A317" stroke="#12161A" stroke-width="1.5"/><rect x="248" y="53" width="44" height="107"/><rect x="316" y="39" width="44" height="121"/><rect x="384" y="24.5" width="44" height="135.5"/><rect x="452" y="16" width="44" height="144" fill="#A3106E"/>
+            </g>
+            <g font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="16" fill="#12161A" text-anchor="middle"><text x="66" y="184">JAN</text><text x="134" y="184">FEB</text><text x="202" y="184">MAR</text><text x="270" y="184">APR</text><text x="338" y="184">MAY</text><text x="406" y="184">JUN</text><text x="474" y="184">JUL</text></g>
+          </svg>
+          <svg class="b-narrow" viewBox="0 0 300 190" role="img" aria-label="Gross margin by month in thousands of dollars: January 182, February 201, March 176, April 214, May 242, June 271, July 288.">
+            <g stroke="rgba(18,22,26,.12)"><path d="M42 10H300M32 60H300M32 110H300"/></g>
+            <path d="M32 160H300" stroke="#12161A" stroke-width="1.5"/>
+            <g font-family="Barlow, sans-serif" font-size="13" fill="#59636C"><text x="0" y="14">$300K</text><text x="0" y="64">200</text><text x="0" y="114">100</text></g>
+            <g fill="#2F5FA7"><rect x="42.9" y="69" width="24" height="91"/><rect x="80.6" y="59.5" width="24" height="100.5"/><rect x="118.3" y="72" width="24" height="88" fill="#E8A317" stroke="#12161A" stroke-width="1.5"/><rect x="156.0" y="53" width="24" height="107"/><rect x="193.7" y="39" width="24" height="121"/><rect x="231.4" y="24.5" width="24" height="135.5"/><rect x="269.1" y="16" width="24" height="144" fill="#A3106E"/></g>
+            <g font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="13" fill="#12161A" text-anchor="middle"><text x="54.9" y="182">JAN</text><text x="92.6" y="182">FEB</text><text x="130.3" y="182">MAR</text><text x="168" y="182">APR</text><text x="205.7" y="182">MAY</text><text x="243.4" y="182">JUN</text><text x="281.1" y="182">JUL</text></g>
+          </svg>
+        </div>
+        <ul class="flags">
+          <li><span><b>March dip ($25K):</b> traced to one client&rsquo;s scope creep on fixed-fee work, repriced at renewal.</span></li>
+          <li><span><b>Hardware line barely making money:</b> 6% margin against 38% blended, flagged for exit before it dragged the quarter.</span></li>
+          <li><span><b>Cash freed:</b> 19 fewer days outstanding, about $470K back in the business, caught by automated AR follow-up.</span></li>
+        </ul>
+      </div>
+      <div class="ba__how" id="see-it">
+        <div>
+          <h3>On Operators Eye, my own platform</h3>
+          <p>The fastest way there. It brings your accountant&rsquo;s package, billing, agreements and ticket data together, checks every figure against its source, and I run it for you.</p>
+          <p><a class="textlink" href="https://operatorseye.com/see-it/">See it work at operatorseye.com</a></p>
+        </div>
+        <div>
+          <h3>Or on the systems you already use</h3>
+          <p>Already invested in tools you like? I build the same visibility on your accounting system, PSA or CRM, and reporting tool.</p>
+          <p><a class="textlink" href="service-dashboards-tools.html">How I build it</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="caveat"><span>Illustrative sample, not a client&rsquo;s numbers or an Operators Eye screen.</span><span class="caveat__links"><a class="textlink" href="sample-dashboard.html">Open the sample dashboard</a><span>Only want the platform? <a class="textlink" href="https://operatorseye.com/">Go straight to operatorseye.com</a></span></span></div>
+  </div>
+</section>
+
+<!-- ============ AI VIRTUAL EMPLOYEES ============ -->
+<section class="sec sec--ink" id="demo" aria-labelledby="demo-h">
+  <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="demo-h">AI virtual employees, launched the right way.</h2>
+      <p>They work around the clock, and I deploy and oversee them so they stay safe and accountable. Pick a task and watch one work it.</p>
+    </div>
+    <div class="mfd" data-mfd>
+      <div class="mfd__ctl">
+        <div class="mfd__status"><span class="mfd__dot" aria-hidden="true"></span>Online, 24/7<span class="mfd__clock" data-clock aria-hidden="true">--:--:--</span></div>
+        <p class="mfd__ask" id="ask">Assign a task</p>
+        <div class="tasks" role="group" aria-labelledby="ask">
+          <button class="task" type="button" data-task="invoices" aria-pressed="false">Reconcile open invoices <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+          <button class="task" type="button" data-task="followups" aria-pressed="false">Draft collection follow-ups <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+          <button class="task" type="button" data-task="risk" aria-pressed="false">Flag at-risk accounts <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+          <button class="task" type="button" data-task="brief" aria-pressed="false">Compile the daily ops brief <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h10M8 3l5 5-5 5"/></svg></button>
+        </div>
+        <p class="mfd__note">Illustrative, with sample data. Real deployments run against your own systems. <a href="ai-ai-virtual-employees.html">What a virtual employee is</a> &middot; <a href="ai.html">How I deploy them</a> &middot; <a href="roi-calculator.html">Estimate the savings</a></p>
+      </div>
+      <div class="mfd__screen">
+        <div class="mfd__bar"><span>Virtual employee:</span><span data-title>Operations</span></div>
+        <div class="mfd__log" data-log aria-live="polite"><div><span class="t">--:--</span><span>Idle. Pick a task to dispatch the virtual employee.</span></div></div>
+        <div class="mfd__out" data-out aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TWO DOORS: SELLING, MSP ============ -->
+<div class="doors">
+  <section class="door" id="selling" aria-labelledby="selling-h">
+    <div class="door__art"><svg viewBox="0 0 400 262" role="img" aria-label="A two-year line from today to the sale: clean numbers, then a business that runs without you, then answers ready for the buyer."><path class="c-grid" d="M40 0V232M80 0V232M120 0V232M160 0V232M200 0V232M240 0V232M280 0V232M320 0V232M360 0V232M0 32H400M0 72H400M0 112H400M0 152H400M0 192H400"/><path d="M0 214C60 204 120 224 190 216C260 208 330 224 400 214V232H0Z" fill="#D2E2C4"/><circle class="c-ring2" cx="358" cy="50" r="26"/><circle class="c-ring" cx="358" cy="50" r="62"/><path class="c-plan" d="M34 212L118 176L206 132L290 92L352 54"/><path class="c-course-halo c-live" pathLength="1" d="M34 212L118 176L206 132L290 92L352 54"/><path class="c-course c-live" pathLength="1" d="M34 212L118 176L206 132L290 92L352 54"/><path class="c-fix" d="M118 167l9 16h-18zM206 123l9 16h-18zM290 83l9 16h-18z"/><circle class="c-start" cx="34" cy="212" r="9"/><text class="c-txt" x="134" y="191" font-size="16" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">CLEAN NUMBERS</text><text class="c-txt" x="192" y="122" font-size="16" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">RUNS WITHOUT YOU</text><text class="c-txt" x="276" y="82" font-size="16" text-anchor="end" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">ANSWERS READY</text><text class="c-txt" x="20" y="192" font-size="16" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">TODAY</text><g transform="translate(364 46) rotate(-32)"><rect x="-22" y="-7" width="46" height="14" fill="#12161A"/><path d="M-15 0h7M-3 0h7M9 0h7" stroke="#F3F5F1" stroke-width="2"/></g><text class="c-txt" x="322" y="30" font-size="20" text-anchor="end" style="fill:#A3106E" paint-order="stroke" stroke="#F3F5F1" stroke-width="5" stroke-linejoin="round">SALE</text><path d="M0 232H400" stroke="#12161A" stroke-width="2"/><path d="M34 232v13M74 232v8M114 232v13M154 232v8M194 232v13M234 232v8M274 232v13M314 232v8M354 232v13M394 232v8" stroke="#12161A" stroke-width="1.5"/><text class="c-txt" x="34" y="258" font-size="14" text-anchor="middle">NOW</text><text class="c-txt" x="194" y="258" font-size="14" text-anchor="middle">ONE YEAR</text><text class="c-txt" x="354" y="258" font-size="14" text-anchor="middle">TWO YEARS</text></svg></div>
+    <h2 id="selling-h">Selling in the next two years? Bring me in now.</h2>
+    <p>A buyer will test every number you show them. Start now and there&rsquo;s time to find the lost profit, organize the business and get diligence-ready numbers before anyone asks.</p>
+    <a class="btn btn--line" href="exit-readiness.html">How exit readiness works <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+  </section>
+  <section class="door door--sand" id="msp" aria-labelledby="msp-h">
+    <div class="door__art"><svg viewBox="0 0 400 262" role="img" aria-label="The work you do narrows on its way to cash. It leaks out as work never billed, agreements that lapsed, prices that drifted, and clients that cost more than they bring in."><path d="M8 44H392V70H310V86H224V102H138V120H52V140H8Z" fill="#2F5FA7"/><path d="M52 120C94 120 90 140 90 162V204H70V162C70 146 64 140 52 140Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M138 102C178 102 174 122 174 142V204H156V142C156 126 150 120 138 120Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M224 86C262 86 258 106 258 124V204H242V124C242 108 236 102 224 102Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M310 70C348 70 344 90 344 108V204H328V108C328 92 322 86 310 86Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M352 44H392V70H352z" fill="#A3106E"/><text class="c-txt" x="8" y="32" font-size="18">WORK YOU DO</text><text class="c-txt" x="392" y="32" font-size="18" text-anchor="end" style="fill:#A3106E">CASH YOU KEEP</text><text class="c-txt" x="80.0" y="226" font-size="14.5" text-anchor="middle">NEVER</text><text class="c-txt" x="80.0" y="243" font-size="14.5" text-anchor="middle">BILLED</text><text class="c-txt" x="165.0" y="226" font-size="14.5" text-anchor="middle">AGREEMENT</text><text class="c-txt" x="165.0" y="243" font-size="14.5" text-anchor="middle">LAPSED</text><text class="c-txt" x="250.0" y="226" font-size="14.5" text-anchor="middle">PRICE</text><text class="c-txt" x="250.0" y="243" font-size="14.5" text-anchor="middle">DRIFTED</text><text class="c-txt" x="336.0" y="226" font-size="14.5" text-anchor="middle">CLIENT COSTS</text><text class="c-txt" x="336.0" y="243" font-size="14.5" text-anchor="middle">TOO MUCH</text></svg></div>
+    <h2 id="msp-h">Run an MSP? Get paid for the work you already do.</h2>
+    <p>I find the profit that leaks out between the ticket and the bank. For the right MSP, I skip the monthly fee: a setup fee, then a share of the extra profit I add.</p>
+    <a class="btn btn--line" href="msp.html">See the MSP offer <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
+  </section>
+</div>
+
 <!-- ============ THE CALL ============ -->
 <section class="call" id="contact" aria-labelledby="call-h">
   <div class="wrap">
@@ -545,9 +459,8 @@
       <p>A confidential conversation about where you&rsquo;re stuck and whether I can help. If I&rsquo;m not the right fit, I&rsquo;ll tell you.</p>
       <div class="call__acts">
         <a class="btn btn--white" href="contact.html" data-where="call-band">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a>
-        <a class="btn btn--clear" href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band">scott@c-leveladvising.com</a></p>
+      <p style="margin:18px 0 0;font-size:1.0625rem">Or email me directly: <a href="mailto:scott@c-leveladvising.com" data-where="call-band">scott@c-leveladvising.com</a>, or <a href="https://www.linkedin.com/in/scott-gordon-7668b12/" target="_blank" rel="noopener">message me on LinkedIn</a>.</p>
     </div>
   </div>
 </section>

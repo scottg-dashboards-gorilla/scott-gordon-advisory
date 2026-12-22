@@ -22,9 +22,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"MSP profit-share offer","description":"For MSPs: I find unbilled work, agreements that stopped billing and drifted prices. A setup fee, then a share of the profit I add, not a monthly fee.","url":"https://www.c-leveladvising.com/msp.html","provider":{"@id":"https://www.c-leveladvising.com/#org"},"areaServed":"United States","audience":{"@type":"BusinessAudience","name":"Managed service providers (MSPs)"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://www.c-leveladvising.com/services.html"},{"@type":"ListItem","position":3,"name":"For MSPs","item":"https://www.c-leveladvising.com/msp.html"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
@@ -61,7 +60,7 @@
       <a href="insights.html">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -72,6 +71,7 @@
       <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li>For MSPs</li></ol>
       <h1 id="page-h">Run an MSP? I&rsquo;ll find the profit you&rsquo;re leaving on the table.</h1>
       <p class="lede">Work that was done but never billed. Agreements that quietly stopped billing. Prices that drifted from the quote. I find it, fix it with your team, and for the right MSP, I get paid from what I find.</p>
+      <p class="page-head__acts"><a class="btn btn--go" href="contact.html" data-where="page-head">Book a 30-minute call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a><a class="textlink" href="#offer">How the offer works</a></p>
     </div>
     <aside class="svc-fit" aria-labelledby="fit-h">
       <div class="checklist__top"><h2 class="checklist__title" id="fit-h">Signs of a leak</h2></div>
@@ -92,17 +92,22 @@
       <h2 id="where-h">Where the profit hides.</h2>
       <p>These are the leaks I look for first, checked against your own billing, agreement and ticket data rather than anyone&rsquo;s memory of it.</p>
     </div>
+    <div class="beside">
+      <div class="beside__fig">
+        <figure class="draw-card"><svg viewBox="0 0 400 262" role="img" aria-label="The work you do narrows on its way to cash. It leaks out as work never billed, agreements that lapsed, prices that drifted, and clients that cost more than they bring in."><path d="M8 44H392V70H310V86H224V102H138V120H52V140H8Z" fill="#2F5FA7"/><path d="M52 120C94 120 90 140 90 162V204H70V162C70 146 64 140 52 140Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M138 102C178 102 174 122 174 142V204H156V142C156 126 150 120 138 120Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M224 86C262 86 258 106 258 124V204H242V124C242 108 236 102 224 102Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M310 70C348 70 344 90 344 108V204H328V108C328 92 322 86 310 86Z" fill="#E8A317" stroke="#12161A" stroke-width="1.5" stroke-linejoin="round"/><path d="M352 44H392V70H352z" fill="#A3106E"/><text class="c-txt" x="8" y="32" font-size="18">WORK YOU DO</text><text class="c-txt" x="392" y="32" font-size="18" text-anchor="end" style="fill:#A3106E">CASH YOU KEEP</text><text class="c-txt" x="80.0" y="226" font-size="14.5" text-anchor="middle">NEVER</text><text class="c-txt" x="80.0" y="243" font-size="14.5" text-anchor="middle">BILLED</text><text class="c-txt" x="165.0" y="226" font-size="14.5" text-anchor="middle">AGREEMENT</text><text class="c-txt" x="165.0" y="243" font-size="14.5" text-anchor="middle">LAPSED</text><text class="c-txt" x="250.0" y="226" font-size="14.5" text-anchor="middle">PRICE</text><text class="c-txt" x="250.0" y="243" font-size="14.5" text-anchor="middle">DRIFTED</text><text class="c-txt" x="336.0" y="226" font-size="14.5" text-anchor="middle">CLIENT COSTS</text><text class="c-txt" x="336.0" y="243" font-size="14.5" text-anchor="middle">TOO MUCH</text></svg></figure>
+        <p>I check the numbers with <a class="textlink" href="https://operatorseye.com/">Operators Eye</a>, my own platform, or with the systems you already run, whichever fits your shop.</p>
+        <p>To check each leak yourself, read <a class="textlink" href="insight-msp-profit-leaks.html">where MSPs lose profit, and how to find it</a>.</p>
+      </div>
     <div class="checklist scope">
-      <div class="checklist__top"><span class="checklist__title">What I check</span><span class="lbl">4 leaks</span></div>
-      <ul>
-        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Work done, never billed</h3><p>Tickets, projects and add-ons that were delivered but never made it onto an invoice.</p></li>
-        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Agreements that stopped billing</h3><p>Contracts your team still services that quietly dropped off the bill.</p></li>
-        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Prices that drifted</h3><p>Invoice prices and quantities that no longer match what was sold, and price changes that never reached every client.</p></li>
-        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Clients and techs that cost more than they bring in</h3><p>I work out true profit by client and by tech, so you can reprice, rescope or step away with the numbers in hand.</p></li>
-      </ul>
+        <div class="checklist__top"><span class="checklist__title">What I check</span></div>
+        <ul>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Work done, never billed</h3><p>Tickets, projects and add-ons that were delivered but never made it onto an invoice.</p></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Agreements that stopped billing</h3><p>Contracts your team still services that quietly dropped off the bill.</p></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Prices that drifted</h3><p>Invoice prices and quantities that no longer match what was sold, and price changes that never reached every client.</p></li>
+          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><h3>Clients and techs that cost more than they bring in</h3><p>I work out true profit by client and by tech, so you can reprice, rescope or step away with the numbers in hand.</p></li>
+        </ul>
+      </div>
     </div>
-    <p style="margin:24px 0 0;max-width:68ch;font-size:1.0625rem;line-height:1.55">I check the numbers with <a class="textlink" href="https://operatorseye.com/">Operators Eye</a>, my own platform, or with the systems you already run, whichever fits your shop.</p>
-    <p style="margin:12px 0 0;max-width:68ch;font-size:1.0625rem;line-height:1.55">To check each leak yourself, read <a class="textlink" href="insight-msp-profit-leaks.html">where MSPs lose profit, and how to find it</a>.</p>
   </div>
 </section>
 
@@ -137,7 +142,7 @@
     <div class="outcomes">
       <div><span class="flag">+9 pts</span><p>Operating margin recovered</p></div>
       <div><span class="flag">70%</span><p>Fewer decisions routed to the founder</p></div>
-      <div><span class="flag">6 wks &rarr; live</span><p>Reporting lag eliminated</p></div>
+      <div><span class="flag">6 wks <svg class="arr" viewBox="0 0 20 20" role="img" aria-label="to"><path d="M2 10h14M11 4.5l5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="3" fill="none"/></svg> live</span><p>Reporting lag eliminated</p></div>
     </div>
     <figure class="quote">
       <svg viewBox="0 0 46 38" aria-hidden="true"><path d="M0 38V22C0 9 7 2 19 0l2 6C14 8 11 12 11 18h8v20zm25 0V22C25 9 32 2 44 0l2 6c-7 2-10 6-10 12h8v20z"/></svg>

@@ -22,9 +22,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","datePublished":"2026-12-15","dateModified":"2026-12-15","headline":"What does an AI virtual employee really cost?","description":"What an AI virtual employee really costs once you count setup, oversight and fixes, how that compares to a hire, and how to estimate your savings.","url":"https://www.c-leveladvising.com/insight-ai-virtual-employee-cost.html","author":{"@id":"https://www.c-leveladvising.com/#scott","name":"Scott Gordon"},"publisher":{"@id":"https://www.c-leveladvising.com/#org","name":"C-Level Advising"},"image":"https://www.c-leveladvising.com/og-image.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.c-leveladvising.com/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.c-leveladvising.com/insights.html"},{"@type":"ListItem","position":3,"name":"What does an AI virtual employee really cost?","item":"https://www.c-leveladvising.com/insight-ai-virtual-employee-cost.html"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <noscript><style>@media (max-width:1120px){.site-head{position:static}.menu-btn{display:none}.site-head__row{height:auto;flex-wrap:wrap}.mark,.head-book{min-height:60px}.nav{display:flex;order:3;width:100%;flex-wrap:wrap;margin:0;padding:4px 0 8px;border-top:1px solid var(--rule)}.nav a{min-height:44px;padding:0 14px 0 0}.nav a[aria-current]::after{display:none}.nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--magenta);text-decoration-thickness:3px;text-underline-offset:6px}}</style></noscript>
 <style>
@@ -49,7 +48,7 @@
       <a href="insights.html" aria-current="true">Insights</a>
     </nav>
     <a class="head-book" href="contact.html">Book <span class="long">a call</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4"/></svg><span class="t">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2.4"><path class="m" d="M3 6h18M3 12h18M3 18h18"/><path class="x" d="M5 5l14 14M19 5L5 19"/></svg><span class="t">Menu</span></button>
   </div>
 </header>
 
@@ -67,18 +66,18 @@
 
 <section class="sec" aria-label="Article">
   <div class="leg" aria-hidden="true"><span class="leg__fix"></span></div>
-  <div class="wrap">
+  <div class="wrap art">
     <div class="prose">
-      <h2>The short answer</h2>
+      <h2 id="the-short-answer">The short answer</h2>
       <p>There&rsquo;s no standard price, because the price depends on the job. Software vendors publish what their platforms charge. The price list leaves out the cost of setting an agent up around your systems, checking its work and fixing its mistakes, and those costs often decide whether it pays off. Count all of them, then compare the total with what the same work costs you today.</p>
-      <h2>What the software costs</h2>
+      <h2 id="what-the-software-costs">What the software costs</h2>
       <p>Some platforms charge for use: so much per conversation, per action or per credit. Here are two published US examples, as listed in December 2026:</p>
       <ul>
         <li><strong>Microsoft Copilot Studio.</strong> A pack of 25,000 Copilot Credits is $200 a month, billed annually, or you can pay $0.01 a credit as you go, according to <a class="textlink" href="https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio">Microsoft&rsquo;s licensing guide</a>. Unused credits in a pack don&rsquo;t roll over to the next month. How many credits a job uses depends on what the agent does.</li>
         <li><strong>Salesforce Agentforce.</strong> Either $2 a conversation, a rate aimed at customer-facing agents, or $0.10 for a standard action (20 credits at $500 per 100,000), according to <a class="textlink" href="https://www.salesforce.com/agentforce/pricing/">Salesforce&rsquo;s pricing page</a>. Salesforce notes that its prices can change.</li>
       </ul>
       <p>These are examples of how vendors charge, not recommendations. With pricing like this, volume drives the bill. At $0.10 an action, a job that takes 10 actions and runs 500 times a month costs $500 a month. Run it 5,000 times a month and it costs $5,000. So ask a vendor what one finished piece of work costs, not what one credit costs.</p>
-      <h2>What the price list leaves out</h2>
+      <h2 id="what-the-price-list-leaves-out">What the price list leaves out</h2>
       <ul>
         <li><strong>Setup.</strong> Mapping the job, connecting it to your systems, writing down what it may and may not do, and testing it on real cases before anyone relies on it.</li>
         <li><strong>Data cleanup.</strong> If two systems disagree on a number, fix that first. An agent working from bad data makes the same mistake faster.</li>
@@ -87,7 +86,7 @@
         <li><strong>Upkeep.</strong> Your systems, prices and policies change, and the agent&rsquo;s instructions have to change with them. Someone has to own that.</li>
       </ul>
       <p>For a sense of scale, a small-business owner in the UK <a class="textlink" href="https://www.lilachbullock.com/ai-employee-real-cost-small-business/">kept a log for 90 days</a> of an AI agent that screened sales leads on their website. Of the 214 it handled, 38 needed correcting afterward. Corrections and retraining took about five hours a month, on top of the subscription, and the owner decided it wasn&rsquo;t cheaper than part-time help. After they limited it to simpler work, correction time fell to about an hour a month. It&rsquo;s one person&rsquo;s log, not a benchmark, but it shows where the hours go.</p>
-      <h2>What the same work costs with a person</h2>
+      <h2 id="what-the-same-work-costs-with-a-person">What the same work costs with a person</h2>
       <p>The other half of the comparison is the full cost of the person doing the work now, and wages are only part of it. For office and administrative jobs in private industry, Bureau of Labor Statistics (BLS) figures for June 2026 put <a class="textlink" href="https://www.bls.gov/news.release/archives/ecec_09092026.htm">wages at 68.7% of total compensation and paid leave at 7.5%</a>, or 76.2% together. The other 23.8% is insurance, retirement, bonuses and overtime, and payroll taxes and other costs the law requires.</p>
       <p>The table divides median pay by that 76.2%, because annual pay already includes paid leave. The result is a rough full cost for three jobs common in services firms. The last column is what 15 hours a week of that work costs in a year, out of a 40-hour week. In each case the agent would do the prep, and a person approves anything a client will see.</p>
       <div class="sc-wrap" role="region" aria-label="What the same work costs with a person, scrollable table" tabindex="0">
@@ -103,13 +102,13 @@
       <p class="cmp-note">Illustrative. Full cost is median pay divided by 0.762, rounded to the nearest $100. Pay is for May 2025 and the compensation split is for June 2026. <a class="textlink" href="https://www.bls.gov/news.release/archives/ecec_09092026.htm">Smaller firms usually spend less on benefits</a>, so your own payroll numbers are better.</p>
       <p>The table leaves out recruiting, the months a new person takes to get up to speed, turnover, and cover for nights and weekends. Those make a hire cost more.</p>
       <p>It also leaves out something that cuts the other way. An agent that takes over part of someone&rsquo;s week doesn&rsquo;t cut your payroll by itself. You save money only when you avoid a hire, cut overtime or outside help, or put those hours into work that earns more. Decide which one you&rsquo;re counting on before you start.</p>
-      <h2>Work out the checking hours first</h2>
+      <h2 id="work-out-the-checking-hours-first">Work out the checking hours first</h2>
       <p>Checking is easy to leave out of the budget, and it adds up. Say an agent takes over a job that uses 15 hours a week, and someone on the same pay spends three hours a week checking its work. The checking alone costs a fifth of what the job costs today.</p>
       <p>For the collections work in the table, checking for three hours a week comes to about $4,600 a year. If the person checking is a controller or an account manager, it&rsquo;s more.</p>
       <p>That can be worth it while the agent is proving itself. It&rsquo;s a problem if the hours never come down. Agree up front how many hours of checking you&rsquo;ll accept, and by when.</p>
       <h3>One job, added up</h3>
       <p>Say the collections work costs about $23,100 a year today. Checking for three hours a week takes about $4,600 of that, and suppose the software runs $500 a month, or $6,000 a year. That leaves about $12,500 to cover setup, fixes and upkeep before you&rsquo;ve saved anything.</p>
-      <h2>Where the math works, and where it doesn&rsquo;t</h2>
+      <h2 id="where-the-math-works-and-where-it-doesnt">Where the math works, and where it doesn&rsquo;t</h2>
       <p>It works best on jobs that repeat in volume, have a clear output and run on clean data. In one <a class="textlink" href="case-virtual-employee-deployment.html">five-month engagement with a B2B services firm</a>, two roles were fully offloaded at about a fifth of the cost of a hire. That is one client&rsquo;s result, not a promise.</p>
       <p>It usually doesn&rsquo;t work when:</p>
       <ul>
@@ -121,7 +120,7 @@
         <li><strong>A simple rule would do.</strong> If the job is always "when this happens, do that," an ordinary automation is cheaper to run and easier to check.</li>
       </ul>
       <p>If you&rsquo;re not sure which kind of job you have, <a class="textlink" href="ai-ai-virtual-employees.html">this guide to AI virtual employees</a> compares them with chatbots and automation tools, and has a short readiness check.</p>
-      <h2>How to estimate yours</h2>
+      <h2 id="how-to-estimate-yours">How to estimate yours</h2>
       <ol>
         <li>Pick one job. Write down what comes in, what goes out and who will check it.</li>
         <li>Count the hours it takes now, in a normal month.</li>
@@ -132,10 +131,10 @@
         <li>Compare the two. Then run it again with double the checking hours. If it only works in the best case, it isn&rsquo;t ready.</li>
       </ol>
       <p>For a faster first pass, the <a class="textlink" href="roi-calculator.html">ROI calculator</a> needs three numbers. It assumes everything, including deployment, oversight and running costs, comes to about a fifth of the labor the agent replaces. That&rsquo;s an assumption, not a quote. In the example above, three hours of checking a week uses up that whole fifth before you pay for software or setup. If your job looks like that, the calculator will show too much savings, so use the steps above instead.</p>
-      <h2>Getting a real number</h2>
+      <h2 id="getting-a-real-number">Getting a real number</h2>
       <p>I don&rsquo;t publish prices, because the right scope depends on the business. The <a class="textlink" href="service-safe-ai-launch.html">AI agents and automation</a> page covers what&rsquo;s included, from finding the right job to ongoing oversight.</p>
       <p>It starts with a thirty-minute call. Tell me where the repetitive work piles up and I&rsquo;ll tell you honestly whether a virtual employee fits. <a class="textlink" href="contact.html">Book a call</a>.</p>
-      <h2>Questions people ask</h2>
+      <h2 id="questions-people-ask">Questions people ask</h2>
       <h3>Is an AI virtual employee cheaper than hiring someone?</h3>
       <p>It can be, for repetitive, high-volume work with a clear output and light checking. For low-volume work, or work that&rsquo;s mostly judgment, usually not. Run the numbers on one job before you decide.</p>
       <h3>What does one cost per month?</h3>
@@ -145,6 +144,10 @@
       <h3>What should you ask a vendor?</h3>
       <p>Ask what happens when you go over your plan, whether unused credits expire, who builds and maintains the connections to your systems, and what it takes to leave.</p>
     </div>
+    <aside class="art-side">
+      <nav aria-label="On this page"><span class="lbl">On this page</span><ol><li><a href="#the-short-answer">The short answer</a></li><li><a href="#what-the-software-costs">What the software costs</a></li><li><a href="#what-the-price-list-leaves-out">What the price list leaves out</a></li><li><a href="#what-the-same-work-costs-with-a-person">What the same work costs with a person</a></li><li><a href="#work-out-the-checking-hours-first">Work out the checking hours first</a></li><li><a href="#where-the-math-works-and-where-it-doesnt">Where the math works, and where it doesn&rsquo;t</a></li><li><a href="#how-to-estimate-yours">How to estimate yours</a></li><li><a href="#getting-a-real-number">Getting a real number</a></li><li><a href="#questions-people-ask">Questions people ask</a></li></ol></nav>
+      <div class="art-side__call"><p>Want this in your business? Thirty minutes, no deck.</p><a class="btn btn--go" href="contact.html" data-where="article-side">Book a call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></a></div>
+    </aside>
   </div>
 </section>
 
