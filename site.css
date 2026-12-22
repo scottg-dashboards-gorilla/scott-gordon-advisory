@@ -179,7 +179,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px}
 .lg{display:inline-flex;align-items:center;gap:6px;font:600 .8125rem/1.2 var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
 .lg svg{width:26px;height:12px;flex:none}
-@media (max-width:1180px){.hero__grid{grid-template-columns:1fr;grid-template-areas:"copy" "chart" "crew";grid-template-rows:auto;row-gap:36px}.hero .crew{margin-top:0;max-width:640px}.hero__sub{max-width:52ch}}
+@media (max-width:1180px){.hero__grid{grid-template-columns:1fr;grid-template-areas:"copy" "chart" "crew";grid-template-rows:auto;row-gap:36px}.hero .crew{margin-top:0}.hero__sub{max-width:52ch}}
 @media (max-width:560px){.brief{grid-template-columns:1fr 1fr}.brief > div:nth-child(2){display:none}.brief > div{padding:8px 12px}.brief .v{font-size:1.125rem}}
 
 /* chart drawing */
@@ -240,6 +240,8 @@ a[href^="mailto:"]{white-space:nowrap}
 .work__duo .lbl{font-size:1rem;color:var(--ink)}
 .work__duo svg{margin:auto}
 .work__now{background:#ECE7DA;border-right:2px solid var(--ink)}
+/* small laptops: keep the words inside drawings at 12px or more */
+@media (min-width:901px) and (max-width:1120px){.work__art .c-sub,.pipe .c-sub{font-size:17.5px}.beside .c-txt{font-size:17.5px}}
 @media (max-width:1000px){
   .work{grid-template-columns:minmax(0,1fr)}
   .work__item,.work__item--lead{border-right:0;border-bottom:2px solid var(--ink)}
@@ -511,7 +513,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .foot__base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:40px;padding-top:18px;border-top:1px solid rgba(243,245,241,.2);font-size:.9375rem;color:rgba(243,245,241,.62)}
 .site-foot ::selection{background:var(--magenta)}
 .site-foot :focus-visible{outline-color:#F08CCB}
-@media (max-width:1000px){.foot__grid{grid-template-columns:1fr 1fr}.foot__grid > div:first-child{grid-column:1/-1}}
+@media (max-width:1100px){.foot__grid{grid-template-columns:1fr 1fr}.foot__grid > div:first-child{grid-column:1/-1}}
 
 /* ---------- interior pages ---------- */
 .crumbs{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 18px;padding:0;list-style:none;font:600 .875rem/1.2 var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
