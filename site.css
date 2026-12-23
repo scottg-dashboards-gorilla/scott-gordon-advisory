@@ -518,6 +518,7 @@ a[href^="mailto:"]{white-space:nowrap}
 .foot__col li{margin:0}
 .foot__col a{display:inline-flex;align-items:center;min-height:44px;padding:6px 0}
 .foot__base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:40px;padding-top:18px;border-top:1px solid rgba(243,245,241,.2);font-size:.9375rem;color:rgba(243,245,241,.62)}
+.foot__base a{display:inline-block;padding:12px 4px;margin:-12px -4px;text-decoration:underline}
 .site-foot ::selection{background:var(--magenta)}
 .site-foot :focus-visible{outline-color:#F08CCB}
 @media (max-width:1100px){.foot__grid{grid-template-columns:1fr 1fr}.foot__grid > div:first-child{grid-column:1/-1}}

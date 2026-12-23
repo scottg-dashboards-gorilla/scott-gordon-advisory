@@ -98,7 +98,7 @@
           <div class="hp" aria-hidden="true"><label for="c-hp">Leave this field empty</label><input id="c-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
           <input type="hidden" name="_subject" value="30-minute call request">
           <button class="btn btn--go ask__send" type="submit">Request the call <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></button>
-          <p class="ask__tip">This comes straight to me, and I&rsquo;ll reply with times that work.</p>
+          <p class="ask__tip">This comes straight to me, and I&rsquo;ll reply within two business days with times that work.</p>
         </form>
         <p class="form-msg ask__msg" id="callMsg" role="status" tabindex="-1"></p>
       </div>
@@ -114,7 +114,7 @@
       <p>No pressure and no pitch deck. Just a clear sense of whether working together makes sense.</p>
     </div>
     <ol class="legs-list">
-      <li><h3>I reply with times</h3><p>Your request comes straight to me. I write back with a few times, and you pick one.</p></li>
+      <li><h3>I reply with times</h3><p>Your request comes straight to me. I write back within two business days with a few times, and you pick one.</p></li>
       <li><h3>A real conversation</h3><p>You tell me where you&rsquo;re stuck. I ask the questions that surface what&rsquo;s underneath, and tell you straight whether I can help.</p></li>
       <li><h3>A clear next step</h3><p>A concrete sense of what working together would look like, and nothing you have to decide on the call.</p></li>
     </ol>
@@ -181,7 +181,7 @@
         <li><a href="about.html">About Scott</a></li>
       </ul></div>
     </div>
-    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon</span><span>Based in the US, working with owners nationwide.</span></div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> C&#8209;Level Advising &middot; Scott Gordon &middot; <a href="privacy.html">Privacy</a></span><span>Based in the US, working with owners nationwide.</span></div>
   </div>
 </footer>
 <script>
@@ -202,7 +202,7 @@
       .then(function(){
         form.hidden=true;
         msg.className='form-msg ask__msg is-ok';
-        msg.innerHTML='<b>Got it. Thank you.</b>Your request came straight to me. I&rsquo;ll reply by email with a few times, and you pick one.';
+        msg.innerHTML='<b>Got it. Thank you.</b>Your request came straight to me. I&rsquo;ll reply by email within two business days with a few times, and you pick one.';
         msg.focus();
         if(window.claTrack)window.claTrack('call_request',{page_path:location.pathname});
       })
